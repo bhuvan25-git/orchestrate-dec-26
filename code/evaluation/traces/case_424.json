@@ -1,0 +1,24 @@
+{
+  "case_id": "case_424",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_424",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_157\",\"scope\":{\"scope_id\":\"scope_165\"},\"allocation_usd\":120.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_165\"},\"spend_usd\":544.24,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_157\",\"scope\":{\"scope_id\":\"scope_165\"},\"spend_usd\":544.24,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":7.07,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_166\"},\"spend_usd\":462.6,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":7.07,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_424\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Added an opening copy line ('Start here if you are planning AI factory infrastructure.') to the existing control copy in Arm B.\",\"held_fixed\":\"Audience eligibility, platform and placement, delivery dates, media asset (`media/nvidia/ai-factory-build-1713723466935127.jpg`), offer, original body copy, CTA label ('Learn more'), and total arm spend ($544.24).\",\"finding\":\"Arm B (ad_157) achieved 108 unique confirmed AI factory guide downloads at a cost per outcome of $5.04 and a failed guide delivery rate of 7.07% (meeting the <=8% limit), outperforming Arm A (ad_46), which yielded 52 downloads at $10.47 per outcome with a 7.14% failed delivery rate (also meeting the limit).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_424\",\"detail\":\"Campaign 10 request details and success criteria for unique confirmed AI factory guide downloads with $120 budget.\"},{\"source_id\":\"scope_165\",\"detail\":\"Eligible scope in the Northeast with max spend USD 120.0.\"},{\"source_id\":\"delivery_581\",\"detail\":\"Control ad (ad_46) performance in Northeast: $544.24 spend, 52 qualifying outcomes, $10.47 CPO, 7.14% secondary metric (passes limit).\"},{\"source_id\":\"delivery_582\",\"detail\":\"Treatment ad (ad_157) performance in Northeast: $544.24 spend, 108 qualifying outcomes, $5.04 CPO, 7.07% secondary metric (passes limit).\"},{\"source_id\":\"ab-test_424\",\"detail\":\"Completed A/B test proving the effectiveness of the creative edit adding the opening hook line.\"}]",
+    "rationale": "We can claim that adding the opening copy line 'Start here if you are planning AI factory infrastructure.' significantly improved performance, doubling unique confirmed AI factory guide downloads from 52 to 108 and halving cost per outcome from $10.47 to $5.04 while maintaining a compliant failed guide delivery rate (7.07% vs <=8% limit). We allocated the entire $120 campaign budget to ad_157 (Arm B) in scope_165 (Northeast) up to its effective max spend limit. Scope_166 (West Coast) is ineligible (`scope_eligible: false`), so no budget was allocated there."
+  }
+}

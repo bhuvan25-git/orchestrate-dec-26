@@ -1,0 +1,24 @@
+{
+  "case_id": "case_385",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_385",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_891\"},\"allocation_usd\":65.0}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_890\"},\"spend_usd\":1435.56,\"qualifying_outcomes\":252,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.12,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_891\"},\"spend_usd\":1435.56,\"qualifying_outcomes\":180,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.45,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1679\",\"detail\":\"Ad ad_97 in scope_890 is not bookable with an effective max spend of USD 0.0 due to local inventory/operations approval limits.\"},{\"source_id\":\"delivery_1680\",\"detail\":\"Ad ad_98 in scope_891 is bookable, meets the secondary uninstall rate limit (6.45% <= 10%), and has an effective max spend of USD 65.0.\"}]",
+    "rationale": "We allocated USD 65.0 to ad_98 in scope_891 (Texas), which is the only qualifying and bookable placement under the current operational limits (`effective_max_spend_usd` of USD 65.0). Scope_890 (Colorado) is unbookable with an effective max spend of USD 0.0 due to updated local stock restrictions. The remaining USD 65.0 of the client's USD 130 budget cannot be allocated because no further bookable capacity exists."
+  }
+}

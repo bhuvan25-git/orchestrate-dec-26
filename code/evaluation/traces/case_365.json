@@ -1,0 +1,24 @@
+{
+  "case_id": "case_365",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-06",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_365",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_877\"},\"allocation_usd\":160.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_877\"},\"spend_usd\":1609.58,\"qualifying_outcomes\":336,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":6.38,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_878\"},\"spend_usd\":1609.58,\"qualifying_outcomes\":252,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.39,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.59,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_877\",\"detail\":\"Scope 877 (Northeast, tablet/iPadOS) is eligible with a max spend of USD 160.\"},{\"source_id\":\"scope_878\",\"detail\":\"Scope 878 (Midwest, mobile/Android) has an ad limit max spend of USD 80.\"},{\"source_id\":\"delivery_1662\",\"detail\":\"Ad 127 in scope 877 is confirmed, meets secondary limit (6.38% <= 10%), and is bookable up to USD 160.\"},{\"source_id\":\"delivery_1663\",\"detail\":\"Ad 128 in scope 878 is bookable up to USD 80.\"}]",
+    "rationale": "We allocate the full USD 160 campaign budget to ad_127 in scope_877 (Northeast), which achieves a confirmed cost per outcome of USD 4.79 and a secondary substitution rate of 6.38% (meeting the <=10% limit) up to its effective max spend of USD 160. Scope_878 (Midwest) is capped at USD 80 by its ad limit and yields a higher cost per outcome (USD 6.39); prioritizing scope_877 maximizes outcomes within the available USD 160 budget."
+  }
+}

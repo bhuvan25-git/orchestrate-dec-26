@@ -1,0 +1,24 @@
+{
+  "case_id": "case_352",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_352",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_299\"},\"allocation_usd\":69.0},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_300\"},\"allocation_usd\":75.0}]",
+    "unallocated_budget_usd": "71",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_299\"},\"spend_usd\":93.0,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.55,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_300\"},\"spend_usd\":93.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.84,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_299\"},\"spend_usd\":93.0,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":13.11,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"creative_brief\":\"Create a new creative concept (or adapt ad_29/ad_28) targeting smaller households or flexible line tiers (e.g., 1 to 3 lines) with clear eligibility checks for partial household switches, addressing interest from households with fewer than four eligible phones while maintaining clarity on number transfer terms.\"}]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"4-Line Offer (Baseline)\",\"Flexible Household Offer (<4 Lines)\"],\"varied\":\"Household line requirement / eligibility messaging (testing 1-3 lines vs. strict 4-line requirement)\",\"held_fixed\":\"Platform (Facebook feed), region (Dallas–Fort Worth), channel, and brand (AT&T)\",\"decision_rule\":\"Switch to the flexible household offer if cost per qualifying outcome is lower and the number transfer failure rate remains under the 10% secondary limit.\",\"estimated_cost_usd\":71.0,\"available_for_test_usd\":71.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_768\",\"detail\":\"Dallas-Fort Worth delivery for ad_28 spent $93.00, achieving 26 qualifying outcomes at $3.58 cost per outcome with a 7.55% transfer failure rate, meeting secondary limits.\"},{\"source_id\":\"delivery_769\",\"detail\":\"Houston delivery for ad_29 spent $93.00, achieving 21 qualifying outcomes at $4.43 cost per outcome with a 7.84% transfer failure rate, meeting secondary limits.\"},{\"source_id\":\"delivery_770\",\"detail\":\"Dallas-Fort Worth delivery for ad_29 failed secondary limit with 13.11% transfer failure rate and is marked as not bookable.\"},{\"source_id\":\"ad-limit_28\",\"detail\":\"Signed placement clearance caps ad_28 spend in scope_299 at $69.00.\"},{\"source_id\":\"scope_300\",\"detail\":\"Houston scope_300 max spend is $75.00.\"}]",
+    "rationale": "To address AT&T's interest in qualifying households with fewer than four phones earlier, a test is proposed in Dallas-Fort Worth utilizing the remaining balance of $71.00 after funding approved rollout placements up to their applicable caps ($69.00 for ad_28 in Dallas-Fort Worth and $75.00 for ad_29 in Houston). Delivery 770 in Dallas-Fort Worth for ad_29 exceeded the 10% secondary limit (13.11%) and is excluded as not bookable. The $71.00 test budget fully supports a test arm meeting the $32 minimum media per arm requirement by decision deadline 2026-03-15."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_419",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-28",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_419",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_906\"},\"allocation_usd\":60.0},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_907\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "25",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_906\"},\"spend_usd\":224.19,\"qualifying_outcomes\":63,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.46,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_906\"},\"spend_usd\":224.19,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.38,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_907\"},\"spend_usd\":238.2,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.73,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1702\",\"detail\":\"ad_01 in scope_906 achieved cost_per_outcome of $3.56 with a 9.46% rejection rate, meeting the limit and max spend cap of $60.0.\"},{\"source_id\":\"delivery_1704\",\"detail\":\"ad_05 in scope_907 achieved cost_per_outcome of $6.62 with a 9.73% rejection rate, meeting the limit and max spend cap of $35.0.\"}]",
+    "rationale": "Fund variant ad_01 in New York City (scope_906) up to its maximum spend cap of $60.00 as it achieved the lowest cost per confirmed eligible kit request ($3.56). Fund variant ad_05 in Chicago (scope_907) up to its maximum spend cap of $35.00 as the only qualifying placement in that market ($6.62 per outcome). Both placements meet the secondary rejection rate limit (<=12%). The remaining $25.00 of the $120.00 budget is unallocated because all eligible bookable placement caps have been reached."
+  }
+}

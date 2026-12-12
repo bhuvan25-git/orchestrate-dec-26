@@ -1,0 +1,24 @@
+{
+  "case_id": "case_350",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_350",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1249\"},\"allocation_usd\":160.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1249\"},\"spend_usd\":960.57,\"qualifying_outcomes\":273,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1249\"},\"spend_usd\":960.57,\"qualifying_outcomes\":221,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.94,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1250\"},\"spend_usd\":1131.26,\"qualifying_outcomes\":403,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.56,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1248\"},\"spend_usd\":907.14,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2195\",\"detail\":\"Past campaign report for scope_1248 (Atlanta) with delivery date 2026-06-03 showing unavailable/null primary and secondary metrics, indicating it does not provide a usable benchmark for this client review.\"},{\"source_id\":\"scope_1249\",\"detail\":\"Eligible scope in Atlanta with max_spend_usd 160.0.\"},{\"source_id\":\"delivery_2192\",\"detail\":\"ad_81 in scope_1249 with confirmed cost_per_outcome of 3.52 USD and valid secondary substitution_rate of 6.25% meeting the <=10% limit (is_bookable: true).\"},{\"source_id\":\"delivery_2193\",\"detail\":\"ad_82 in scope_1249 with higher cost_per_outcome of 4.35 USD.\"}]",
+    "rationale": "Reference extract delivery_2195 has unavailable/null metrics and does not serve as a usable benchmark for this client. For fulfilled first grocery orders, allocate the remaining budget of USD 160 to the best qualifying bookable placement in eligible scope_1249 (`ad_81`), which achieved a confirmed cost per outcome of $3.52 and a substitution rate of 6.25% (meeting the <=10% limit)."
+  }
+}

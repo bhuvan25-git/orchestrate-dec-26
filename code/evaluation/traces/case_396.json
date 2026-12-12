@@ -1,0 +1,24 @@
+{
+  "case_id": "case_396",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_396",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_898\"},\"allocation_usd\":60.0},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_899\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "25",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_898\"},\"spend_usd\":478.38,\"qualifying_outcomes\":133,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.06,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_898\"},\"spend_usd\":478.38,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.84,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_899\"},\"spend_usd\":508.27,\"qualifying_outcomes\":70,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":4.84,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1693\",\"detail\":\"Ad ad_46 in scope_898 achieved confirmed cost per outcome of $3.60 and failed delivery rate of 6.06% (meets limit).\"},{\"source_id\":\"delivery_1694\",\"detail\":\"Ad ad_47 in scope_898 achieved confirmed cost per outcome of $5.26 and failed delivery rate of 5.84%.\"},{\"source_id\":\"delivery_1695\",\"detail\":\"Ad ad_47 in scope_899 achieved confirmed cost per outcome of $7.26 and failed delivery rate of 4.84%.\"},{\"source_id\":\"ad-limit_318\",\"detail\":\"Max spend limit of $60.00 for ad_46 in scope_898.\"},{\"source_id\":\"ad-limit_319\",\"detail\":\"Max spend limit of $60.00 for ad_47 in scope_898.\"}]",
+    "rationale": "We fund ad_46 in scope_898 (Northeast) up to its $60.00 limit because it achieved the best cost per unique confirmed AI factory guide download ($3.60) while meeting secondary limits. We also fund ad_47 in scope_899 (West Coast) up to its $35.00 limit ($7.26 CPO, meeting limits), utilizing a total of $95.00 of the $120.00 budget. The remaining $25.00 is unallocated due to strict scope maximum spend caps ($60.00 for scope_898 and $35.00 for scope_899)."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_383",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_383",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1417\"},\"allocation_usd\":70.0},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1418\"},\"allocation_usd\":50.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1417\"},\"spend_usd\":456.88,\"qualifying_outcomes\":216,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.97,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1418\"},\"spend_usd\":456.88,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.79,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_86\",\"recommendation_type\":\"copy_edit\",\"rationale\":\"To address the draft creative question of whether stating PIN-code eligibility reduces mismatched clicks, update ad_86 copy to explicitly reference checking delivery PIN-code eligibility upfront, similar to ad_171.\",\"reference\":\"ad_171 copy: 'Check delivery for your PIN code before browsing the first-order offer.'\"}]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"ad_86 (Control)\",\"ad_171 (Variant with explicit PIN-code check copy)\"],\"varied\":\"Ad copy mentioning PIN-code eligibility explicitly\",\"held_fixed\":\"Creative image (pet-accessory vs apparel or holding media constant), target audience/scope, and placement\",\"decision_rule\":\"Select the variant that achieves a lower cost per qualifying first paid delivered eligible app order while keeping the delivery failure rate <= 10%.\",\"estimated_cost_usd\":50.0,\"available_for_test_usd\":330.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2422\",\"detail\":\"ad_85 in scope_1417 (Hyderabad) meets limits, confirmed primary cost $2.12 and secondary failure rate 7.97% <= 10%, bookable up to effective max spend $70.0.\"},{\"source_id\":\"delivery_2423\",\"detail\":\"ad_86 in scope_1418 (Pune) meets limits, confirmed primary cost $2.72 and secondary failure rate 7.79% <= 10%, bookable up to effective max spend $50.0.\"},{\"source_id\":\"ad-limit_558\",\"detail\":\"Shared spend clearance cap published 2026-11-16 sets ad_85 max spend to $70.0.\"},{\"source_id\":\"ad-limit_559\",\"detail\":\"Shared spend clearance cap published 2026-11-16 sets ad_86 max spend to $50.0.\"}]",
+    "rationale": "The client has $120 remaining in budget, exactly matching the combined effective max spend of $70.0 for ad_85 in scope_1417 (Hyderabad) and $50.0 for ad_86 in scope_1418 (Pune). Both placements are fully eligible, bookable, and satisfy secondary delivery failure rate limits (< 10%). Thus, the full $120 is allocated across these two placements with $0 unallocated. To test whether stating PIN-code eligibility reduces mismatched clicks for the second variant (ad_86), we propose a test comparing ad_86 against an explicit PIN-code copy variant (such as ad_171), fitting within the $330 testing allowance and decision deadline."
+  }
+}

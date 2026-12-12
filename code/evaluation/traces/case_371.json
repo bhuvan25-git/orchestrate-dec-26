@@ -1,0 +1,24 @@
+{
+  "case_id": "case_371",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_371",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"allocation_usd\":155.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"spend_usd\":600.88,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":14.29,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1261\"},\"spend_usd\":600.88,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":14.06,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1262\"},\"spend_usd\":707.68,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.38,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"reference\":\"Ford Pro UK peer ad media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg featuring the tagline 'DO MORE. BOOK A 72HR TEST DRIVE.' and industry award badges ('PICK-UP OF THE YEAR')\",\"rationale\":\"Inspired by Ford Pro UK's successful peer creative approach emphasizing extended test drive durations and industry validation, we propose testing a creative variant highlighting a '48-hour extended test drive' and highlighting business utility/awards to increase engagement.\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Standard Test Drive\",\"Extended 48-Hour Test Drive\"],\"varied\":\"Test drive duration and messaging inspired by Ford Pro UK peer creative\",\"held_fixed\":\"Target audience (Greater London owner-operators), platform (Facebook), and incentive\",\"decision_rule\":\"Adopt the extended test drive creative if cost per attended eligible test drive improves by at least 10% while maintaining a dealer no-show rate <= 18%.\",\"estimated_cost_usd\":200.0,\"available_for_test_usd\":420.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1261\",\"detail\":\"Greater London scope is eligible with a max spend of USD 155.0.\"},{\"source_id\":\"scope_1262\",\"detail\":\"West Midlands scope is not eligible (eligible = 0, max spend 0.0).\"},{\"source_id\":\"delivery_2208\",\"detail\":\"Ad variant ad_75 in Greater London achieved USD 5.01 cost per outcome with a dealer no-show rate of 14.29% (meeting the <= 18% limit) and is bookable.\"},{\"source_id\":\"delivery_2209\",\"detail\":\"Ad variant ad_76 in Greater London achieved USD 6.83 cost per outcome with a dealer no-show rate of 14.06% and is bookable.\"}]",
+    "rationale": "We allocated the entire USD 155 budget to ad_75 in scope_1261 (Greater London), as it is eligible, bookable, and outperformed ad_76 with a lower cost per outcome of USD 5.01 while comfortably meeting the dealer no-show limit (14.29% vs 18% max). West Midlands (scope_1262) is ineligible and excluded. Regarding Ford Pro UK, we cannot use peer ads directly as ad sources or set direct engagement targets from them, but their creative approach of promoting extended test drives inspires our proposed creative test. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business."
+  }
+}

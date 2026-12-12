@@ -1,0 +1,24 @@
+{
+  "case_id": "case_380",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_380",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_521\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_521\"},\"spend_usd\":538.79,\"qualifying_outcomes\":56,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"value\":88.33,\"status\":\"confirmed\",\"limit\":85.0,\"operator\":\">=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_521\"},\"spend_usd\":538.79,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"value\":81.67,\"status\":\"confirmed\",\"limit\":85.0,\"operator\":\">=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_522\"},\"spend_usd\":538.79,\"qualifying_outcomes\":161,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":85.0,\"operator\":\">=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_521\",\"detail\":\"Greater London YouTube in-feed scope is eligible with max spend USD 135.0.\"},{\"source_id\":\"delivery_1107\",\"detail\":\"ad_21 in scope_521 is bookable (is_bookable: true), meets secondary limit (88.33% >= 85%), and has confirmed status.\"},{\"source_id\":\"delivery_1108\",\"detail\":\"ad_23 in scope_521 fails secondary limit (81.67% < 85%) and is not bookable (is_bookable: false).\"},{\"source_id\":\"delivery_1109\",\"detail\":\"Dublin scope_522 is ineligible (scope_eligible: false) and secondary metric is unavailable.\"}]",
+    "rationale": "Ad variant ad_21 is the only eligible, bookable cut in Greater London (scope_521) that successfully meets the approved poster share secondary limit of 88.33% (>= 85%). Ad variant ad_23 fails the secondary limit at 81.67% and is not bookable. Therefore, the full remaining budget of USD 135 is allocated to ad_21 up to its effective max spend cap."
+  }
+}

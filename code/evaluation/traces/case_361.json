@@ -1,0 +1,24 @@
+{
+  "case_id": "case_361",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_361",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_513\"},\"allocation_usd\":120.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_513\"},\"spend_usd\":708.62,\"qualifying_outcomes\":187,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_513\"},\"spend_usd\":708.62,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.37,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_514\"},\"spend_usd\":885.72,\"qualifying_outcomes\":253,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_513\",\"detail\":\"Eligible scope in Hyderabad with max spend USD 120.0.\"},{\"source_id\":\"scope_514\",\"detail\":\"Ineligible scope in Pune (scope_eligible: false).\"},{\"source_id\":\"delivery_1095\",\"detail\":\"Ad variant ad_85 in Hyderabad achieved cost per outcome of USD 3.79 and a delivery failure rate of 10.0% (meets limit <= 10%).\"},{\"source_id\":\"delivery_1096\",\"detail\":\"Ad variant ad_86 in Hyderabad achieved cost per outcome of USD 5.37 and a delivery failure rate of 8.0%.\"}]",
+    "rationale": "Ad variant ad_85 in scope_513 (Hyderabad) is the best qualifying placement, achieving a lower cost per outcome of USD 3.79 compared to ad_86 (USD 5.37), while meeting the first-order delivery failure rate limit of 10.0% (exactly 10.0% with 87 failures out of 870 orders). Scope_514 (Pune) is excluded as it is not eligible (scope_eligible: false). Therefore, the full remaining budget of USD 120.0 is allocated to ad_85 up to its effective maximum spend limit."
+  }
+}

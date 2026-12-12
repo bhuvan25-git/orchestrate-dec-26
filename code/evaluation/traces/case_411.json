@@ -1,0 +1,24 @@
+{
+  "case_id": "case_411",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_411",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_171\",\"scope\":{\"scope_id\":\"scope_202\"},\"allocation_usd\":120.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_202\"},\"spend_usd\":640.8,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_171\",\"scope\":{\"scope_id\":\"scope_202\"},\"spend_usd\":640.8,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_203\"},\"spend_usd\":544.62,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":9.28,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_411\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Added an opening line to the existing ad copy ('Check delivery for your PIN code before browsing the first-order offer.').\",\"held_fixed\":\"Audience eligibility (New Flipkart app shoppers in Hyderabad), platform and placement (Google Display, mobile, iOS), delivery dates (2026-07-17), media asset (apparel image), offer, original body copy, CTA label ('Shop Now'), and total arm spend ($640.80).\",\"finding\":\"Arm B (ad_171) successfully outperformed Arm A (ad_85) by lowering cost per completed first app order from $7.63 to $3.81 (168 vs. 84 qualifying outcomes) while maintaining a safe delivery failure rate of 9.09% (meeting the <=10% secondary limit).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_411\",\"detail\":\"A/B test comparing control ad_85 (Arm A) and treatment ad_171 (Arm B) on 2026-07-17 in Hyderabad.\"},{\"source_id\":\"delivery_638\",\"detail\":\"Performance for ad_171 in scope_202 showing 168 outcomes at $3.81 cost per outcome and 9.09% delivery failure rate.\"},{\"source_id\":\"scope_202\",\"detail\":\"Eligible scope in Hyderabad with $120.0 max spend limit.\"}]",
+    "rationale": "We can claim that adding the PIN-code delivery check opening line ('Check delivery for your PIN code before browsing the first-order offer.') cut the cost per first paid delivered eligible app order in half from $3.81 to $7.63 (doubling outcomes from 84 to 168) while keeping delivery failure at 9.09% (meeting the <=10% limit). We can repeat this winning creative edit (ad_171) in scope_202 by allocating the full remaining budget of $120.0 to ad_171."
+  }
+}

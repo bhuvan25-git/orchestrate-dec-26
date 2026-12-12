@@ -1,0 +1,24 @@
+{
+  "case_id": "case_366",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_366",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "145",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_517\"},\"spend_usd\":518.6,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.87,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_517\"},\"spend_usd\":615.8,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.55,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_518\"},\"spend_usd\":259.3,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":25.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":8.22,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1101\",\"detail\":\"Ad ad_28 under scope_517 has effective_max_spend_usd of 0.0 and is not bookable (primary status is pending).\"},{\"source_id\":\"delivery_1102\",\"detail\":\"Ad ad_29 under scope_517 has effective_max_spend_usd of 0.0 and is not bookable.\"},{\"source_id\":\"delivery_1103\",\"detail\":\"Ad ad_28 under scope_518 has scope_eligible false and is not bookable.\"}]",
+    "rationale": "No placements are currently bookable (`is_bookable` is false for all delivery lines due to zero effective max spend or pending status), so no budget can be allocated at this time, leaving the full USD 145 unallocated. Per the account note, a follow-up creative test for ad_28 is not recommended because the current cohort does not have a settled count of zero (ad_28's outcome report shows null/pending rather than a settled zero count, and its effective spend ceiling is currently zero)."
+  }
+}

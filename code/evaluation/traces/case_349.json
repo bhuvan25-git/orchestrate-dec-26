@@ -1,0 +1,24 @@
+{
+  "case_id": "case_349",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_349",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_507\"},\"allocation_usd\":140.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_507\"},\"spend_usd\":631.08,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"unit\":\"percent\",\"value\":77.5,\"status\":\"confirmed\",\"limit\":80.0,\"operator\":\">=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_507\"},\"spend_usd\":631.08,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"unit\":\"percent\",\"value\":80.0,\"status\":\"confirmed\",\"limit\":80.0,\"operator\":\">=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_508\"},\"spend_usd\":631.08,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":80.0,\"operator\":\">=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_507\",\"detail\":\"Eligible US scope with max spend USD 140.0.\"},{\"source_id\":\"scope_508\",\"detail\":\"Ineligible DE scope (scope_eligible = false).\"},{\"source_id\":\"delivery_1086\",\"detail\":\"ad_24 on scope_507 has cost per outcome USD 5.01, but secondary metric intended_audience_share_of_delivered_guides is 77.5%, failing the >= 80% limit (meets_limit = false, is_bookable = false).\"},{\"source_id\":\"delivery_1087\",\"detail\":\"ad_25 on scope_507 has cost per outcome USD 7.01, and secondary metric intended_audience_share_of_delivered_guides is 80.0%, meeting the >= 80% limit (meets_limit = true, is_bookable = true).\"},{\"source_id\":\"delivery_1088\",\"detail\":\"ad_24 on scope_508 has secondary metric unavailable (status = unavailable, meets_limit = null, is_bookable = false).\"}]",
+    "rationale": "We allocate the full remaining budget of USD 140.0 to ad_25 under scope_507. Although ad_24 achieved a lower cost per outcome (USD 5.01 vs USD 7.01), its delivered guides failed the audience audit with an intended audience share of 77.5% (below the required 80.0% threshold, making it not bookable). Ad_25 successfully met the audience audit limit at exactly 80.0% and is fully bookable, qualifying as the sole eligible placement to maximize outcomes while satisfying the secondary constraint."
+  }
+}

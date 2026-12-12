@@ -1,0 +1,24 @@
+{
+  "case_id": "case_317",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_317",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"},\"allocation_usd\":145.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_148\"},\"spend_usd\":475.56,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":8.57,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"},\"spend_usd\":475.56,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":8.73,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_149\"},\"spend_usd\":404.24,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":8.51,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_317\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line in ad copy (“Check all four devices before you start switching your household.” vs. control opening line).\",\"held_fixed\":\"Audience eligibility, platform and placement, delivery dates, media asset (`media/att/bring-your-phone-still-1448495016928983.jpg`), offer, original body copy, CTA label (“Shop Now”), and total arm spend.\",\"finding\":\"Arm B (ad_151) achieved 108 qualifying households at a cost per outcome of $4.40 with a transfer failure rate of 8.73% (meeting the <=10% limit), outperforming Arm A (ad_28), which achieved 52 qualifying households at $9.15 per outcome with an 8.57% transfer failure rate.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_317\",\"detail\":\"Request for budget allocation and performance analysis regarding four-line household switches.\"},{\"source_id\":\"scope_148\",\"detail\":\"Dallas-Fort Worth scope is eligible with max spend USD 145.0.\"},{\"source_id\":\"scope_149\",\"detail\":\"Houston scope is ineligible (eligible = 0).\"},{\"source_id\":\"delivery_555\",\"detail\":\"Control ad_28 in Dallas-Fort Worth: USD 475.56 spend, 52 qualifying outcomes, $9.15 cost per outcome, secondary failure rate 8.57% (meets limit).\"},{\"source_id\":\"delivery_556\",\"detail\":\"Treatment ad_151 in Dallas-Fort Worth: USD 475.56 spend, 108 qualifying outcomes, $4.40 cost per outcome, secondary failure rate 8.73% (meets limit).\"},{\"source_id\":\"ab-test_317\",\"detail\":\"Completed A/B test confirming that adding the pre-check opening line to ad copy significantly improved cost per outcome from $9.15 to $4.40.\"}]",
+    "rationale": "The account team can claim that adding the opening line 'Check all four devices before you start switching your household.' to the ad copy improved performance, lowering the cost per qualifying household from $9.15 (Arm A / ad_28) to $4.40 (Arm B / ad_151) while maintaining a number transfer failure rate below the 10% limit (8.73%). This edit can be repeated on eligible bookable placements in Dallas-Fort Worth (scope_148). Accordingly, the remaining campaign budget of USD 145 is fully allocated to ad_151 up to its effective max spend cap of USD 145.00."
+  }
+}

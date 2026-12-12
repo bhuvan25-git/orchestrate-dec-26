@@ -1,0 +1,24 @@
+{
+  "case_id": "case_332",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_332",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1411\"},\"allocation_usd\":70.0},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1412\"},\"allocation_usd\":50.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1411\"},\"spend_usd\":464.12,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":3.03,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1412\"},\"spend_usd\":464.12,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.26,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"ad_46\",\"ad_47\"],\"varied\":\"Audience framing and sizing guide visual/copy focus ('Should the sizing guide show its audience more explicitly?')\",\"held_fixed\":\"Campaign objective, platform, channel, device, and landing page destination\",\"decision_rule\":\"Select the ad variant that achieves a lower cost per unique confirmed AI factory guide download while keeping the failed guide delivery rate at or below 8.0%.\",\"estimated_cost_usd\":120.0,\"available_for_test_usd\":120.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1411\",\"detail\":\"Northeast scope eligible with max spend $120.\"},{\"source_id\":\"scope_1412\",\"detail\":\"West Coast scope eligible with max spend $85.\"},{\"source_id\":\"ad-limit_546\",\"detail\":\"Ad_46 effective max spend $70.0 based on clearance effective 2026-08-18.\"},{\"source_id\":\"ad-limit_547\",\"detail\":\"Ad_47 effective max spend $50.0 based on clearance effective 2026-08-18.\"},{\"source_id\":\"delivery_2416\",\"detail\":\"Ad_46 confirmed primary metric $4.83 per outcome, secondary metric 3.03% (passes limit).\"},{\"source_id\":\"delivery_2417\",\"detail\":\"Ad_47 confirmed primary metric $6.45 per outcome, secondary metric 5.26% (passes limit).\"}]",
+    "rationale": "With a remaining budget of $120.0, we allocate the maximum allowed amounts to both qualifying placements: $70.0 to ad_46 (scope_1411) and $50.0 to ad_47 (scope_1412), fully exhausting the $120.0 budget while respecting the current signed spend clearance limits of $70 and $50 effective on 2026-08-18. Both ads meet the secondary limit for failed guide delivery rate (<= 8.0%). A proposed A/B test between ad_46 and ad_47 is outlined to address the draft creative question regarding audience sizing visibility within the budget and deadline."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_339",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_339",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_498\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_498\"},\"spend_usd\":1368.15,\"qualifying_outcomes\":390,\"primary\":{\"name\":\"net_value\",\"value\":8771.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.34,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_498\"},\"spend_usd\":1368.15,\"qualifying_outcomes\":300,\"primary\":{\"name\":\"net_value\",\"value\":6431.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.33,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_499\"},\"spend_usd\":1368.15,\"qualifying_outcomes\":465,\"primary\":{\"name\":\"net_value\",\"value\":10721.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.49,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_498\",\"detail\":\"Scope 498 (US Northeast, Instagram Feed, Mobile iOS) is eligible and bookable with max spend USD 125.0.\"},{\"source_id\":\"scope_499\",\"detail\":\"Scope 499 (Toronto, Canada) is ineligible (`eligible: 0`, `scope_eligible: false`), so no budget can be allocated there.\"},{\"source_id\":\"delivery_1072\",\"detail\":\"Ad variant ad_50 on scope_498 generated confirmed net value of USD 8,771.85 and meets the late gift delivery rate limit (5.34% <= 8%).\"},{\"source_id\":\"delivery_1073\",\"detail\":\"Ad variant ad_51 on scope_498 generated confirmed net value of USD 6,431.85.\"}]",
+    "rationale": "The discrepancy between playset carts/orders placed and the final result is due to the funnel stages: initial orders placed (e.g., 1,703 for ad_50 in scope_498) filter down to retained, eligible playset orders after returns, cancellations, and the return window (390 qualifying outcomes). For the remaining $125 budget, scope_498 is the only eligible and bookable scope (`scope_499` is ineligible in Toronto). Within scope_498, ad_50 outperforms ad_51 with a net value of $8,771.85 versus $6,431.85 while successfully meeting the late gift delivery rate limit (5.34% <= 8%). Therefore, the full $125 budget is allocated to ad_50 on scope_498."
+  }
+}

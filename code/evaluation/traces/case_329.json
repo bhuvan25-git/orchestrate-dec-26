@@ -1,0 +1,24 @@
+{
+  "case_id": "case_329",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_329",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_493\"},\"allocation_usd\":150.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_493\"},\"spend_usd\":335.76,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_494\"},\"spend_usd\":335.76,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_495\"},\"spend_usd\":335.76,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.07,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1066\",\"detail\":\"Scope 493 (Parbhani) has ad_72 bookable with cost_per_outcome of 2.80 USD and effective max spend of 150.0 USD.\"},{\"source_id\":\"outcome-report_2208\",\"detail\":\"Parlour directions taps: 325 taps recorded in Parbhani.\"},{\"source_id\":\"outcome-report_2209\",\"detail\":\"Verified eligible in-store purchases: 120 purchases recorded in Parbhani, explaining the discrepancy between navigation interest (taps) and final verified store transactions.\"}]",
+    "rationale": "The discrepancy between parlour direction taps (325) and final verified in-store purchases (120) arises from user drop-off between digital intent (navigation interest) and actual physical store visits with verified campaign receipts. Scope 493 (Parbhani) is the only eligible, bookable scope with a confirmed primary metric and valid secondary rate (8.0% <= 10% limit). Therefore, the entire remaining $150 budget is allocated to ad_72 in scope_493."
+  }
+}

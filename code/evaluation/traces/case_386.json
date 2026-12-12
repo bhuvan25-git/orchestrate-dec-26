@@ -1,0 +1,24 @@
+{
+  "case_id": "case_386",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-21",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_386",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "140",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1419\"},\"spend_usd\":434.05,\"qualifying_outcomes\":125,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"unit\":\"percent\",\"value\":0.0,\"status\":\"confirmed\",\"limit\":2.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_1420\"},\"spend_usd\":434.05,\"qualifying_outcomes\":95,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"unit\":\"percent\",\"value\":0.0,\"status\":\"confirmed\",\"limit\":2.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1419\",\"detail\":\"US Eastern scope is eligible but has effective max spend USD 0.0 and is not bookable.\"},{\"source_id\":\"scope_1420\",\"detail\":\"US Pacific scope is eligible but has effective max spend USD 0.0 and is not bookable.\"},{\"source_id\":\"delivery_2424\",\"detail\":\"ad_107 in scope_1419 has effective_max_spend_usd: 0.0 and is_bookable: false.\"},{\"source_id\":\"delivery_2425\",\"detail\":\"ad_108 in scope_1420 has effective_max_spend_usd: 0.0 and is_bookable: false.\"}]",
+    "rationale": "The client has $140 left in the campaign budget, but all qualifying placements (ad_107 and ad_108) currently have an effective max spend of $0.0 (`is_bookable` is false), meaning no budget can be allocated to them for next week's rollout. Consequently, the entire $140 remains unallocated. Regarding testing the second variant later, no completed A/B tests or active test allocations are currently eligible for rollout under the strict verification and bookability criteria."
+  }
+}

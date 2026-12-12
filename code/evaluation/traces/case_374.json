@@ -1,0 +1,24 @@
+{
+  "case_id": "case_374",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_374",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_305\"},\"allocation_usd\":88.0},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_306\"},\"allocation_usd\":82.0}]",
+    "unallocated_budget_usd": "37",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_305\"},\"spend_usd\":100.0,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":6.38,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_306\"},\"spend_usd\":100.0,\"qualifying_outcomes\":14,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":6.82,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_305\"},\"spend_usd\":100.0,\"qualifying_outcomes\":27,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":12.73,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_153\",\"action\":\"propose_test\",\"description\":\"Test leading with explicit compatibility instructions in ad copy ('Check your iPhone model before choosing a Stack Leatherette color') against standard fit-and-finish messaging (`ad_33`) to evaluate impact on return rates and cost per retained order.\",\"reference\":\"ad_153 ad_copy vs ad_33 ad_copy\"}]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"Control (ad_33: standard fit and finish copy)\",\"Variant (ad_153: explicit compatibility check leading copy)\"],\"varied\":\"Ad copy and headline focus on checking phone model before selecting color (ad_153 vs ad_33).\",\"held_fixed\":\"Targeting (Mumbai scope_305), visual media assets, platform, and bidding strategy.\",\"decision_rule\":\"Switch rollout preference to the compatibility-first variant if it lowers cost per retained eligible order while maintaining or reducing eligible case return rate <= 10%.\",\"estimated_cost_usd\":56.0,\"available_for_test_usd\":37.0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_305\",\"detail\":\"Mumbai scope eligible with max spend USD 106.\"},{\"source_id\":\"scope_306\",\"detail\":\"Delhi NCR scope eligible with max spend USD 82.\"},{\"source_id\":\"delivery_777\",\"detail\":\"ad_33 in Mumbai meets limit with cost per outcome of USD 5.00 and return rate of 6.38%, effective max spend USD 88.\"},{\"source_id\":\"delivery_778\",\"detail\":\"ad_34 in Delhi NCR meets limit with cost per outcome of USD 7.14 and return rate of 6.82%, effective max spend USD 82.\"},{\"source_id\":\"delivery_779\",\"detail\":\"ad_34 in Mumbai exceeds return rate limit (12.73%), making it not bookable.\"},{\"source_id\":\"ad_153\",\"detail\":\"Ad copy leads with checking iPhone model before choosing a Stack Leatherette color.\"}]",
+    "rationale": "Funded approved rollout placements in Mumbai (ad_33) up to its effective cap of $88 and Delhi NCR (ad_34) up to its cap of $82, totaling $170 in rollout allocations. This leaves $37 unallocated from the $207 total budget. A proposed A/B test in Mumbai comparing standard copy (`ad_33`) against compatibility-first copy (`ad_153`) requires at least $40 in media spend plus a $16 setup fee ($56 total), which exceeds the remaining $37 balance and therefore does not fit the budget constraint."
+  }
+}

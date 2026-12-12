@@ -1,0 +1,24 @@
+{
+  "case_id": "case_415",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_415",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_166\",\"scope\":{\"scope_id\":\"scope_185\"},\"allocation_usd\":145.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_185\"},\"spend_usd\":584.94,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.96,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":7.29,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_166\",\"scope\":{\"scope_id\":\"scope_185\"},\"spend_usd\":584.94,\"qualifying_outcomes\":138,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.6,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_186\"},\"spend_usd\":497.22,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.96,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.54,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_415\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line of ad copy (Control ad_67: \\\"Getting together over the holidays? ...\\\"; Treatment ad_166: \\\"Check participating retailers for the featured multipack before the holidays. ...\\\")\",\"held_fixed\":\"Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend ($584.94).\",\"finding\":\"Arm B (ad_166) outperformed Arm A (ad_67) on primary and secondary metrics in Greater London: cost per fulfilled featured multipack order was $4.24 for ad_166 (138 outcomes) versus $6.96 for ad_67 (84 outcomes). Both met the stock-related cancellation rate limit of <=8% (ad_166 at 6.6% with 42/636; ad_67 at 7.29% with 42/576).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_415\",\"detail\":\"Request for budget allocation and A/B report review for fulfilled featured multipack orders in Greater London under campaign_15.\"},{\"source_id\":\"scope_185\",\"detail\":\"Greater London Instagram mobile iOS scope eligible with max spend USD 145.0.\"},{\"source_id\":\"delivery_612\",\"detail\":\"Treatment ad_166 delivery in Greater London yielding 138 qualifying outcomes at $4.24 cost per outcome and 6.6% secondary cancellation rate.\"},{\"source_id\":\"delivery_611\",\"detail\":\"Control ad_67 delivery in Greater London yielding 84 qualifying outcomes at $6.96 cost per outcome and 7.29% secondary cancellation rate.\"},{\"source_id\":\"ab-test_415\",\"detail\":\"Completed A/B test confirming ad_166 superior performance over ad_67 in Greater London.\"}]",
+    "rationale": "Yes, the team can apply the winning creative edit (ad_166) in Greater London. The A/B test (ab-test_415) demonstrates that treatment ad_166 achieved a superior cost per fulfilled featured multipack order ($4.24 across 138 outcomes) compared to control ad_67 ($6.96 across 84 outcomes), while successfully meeting the stock-related cancellation rate limit of <=8% (6.6%). Accordingly, the remaining campaign budget of USD 145.00 is fully allocated to bookable placement ad_166 in scope_185 up to its effective max spend."
+  }
+}

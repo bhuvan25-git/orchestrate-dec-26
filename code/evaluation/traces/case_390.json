@@ -1,0 +1,24 @@
+{
+  "case_id": "case_390",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_390",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_529\"},\"allocation_usd\":75.0}]",
+    "unallocated_budget_usd": "75",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_529\"},\"spend_usd\":82.11,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_529\"},\"spend_usd\":82.11,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_529\",\"detail\":\"Scope 529 in California is eligible with a maximum spend of USD 150.00.\"},{\"source_id\":\"delivery_1120\",\"detail\":\"Ad variant ad_118 is bookable with 11 confirmed outcomes, a confirmed cost per outcome of USD 7.46, and a meeting secondary return rate of 8.0% (limit <=10%).\"},{\"source_id\":\"ad-limit_107\",\"detail\":\"Ad limit for ad_118 caps its spend at USD 75.00.\"},{\"source_id\":\"delivery_1119\",\"detail\":\"Ad variant ad_117 has a pending primary cost per outcome status and is not bookable (is_bookable: false).\"}]",
+    "rationale": "We can allocate up to USD 75.00 to ad_118, which is fully bookable with 11 confirmed outcomes (exceeding the requirement of at least 9 confirmed outcomes), a confirmed cost per outcome of USD 7.46, and a compliant secondary return rate of 8.0% against the 10% limit. Ad variant ad_117 is not bookable because its primary status is pending. The remaining USD 75.00 of the requested $150 budget is unallocated because ad_118's effective max spend is capped at USD 75.00 by ad limit ad-limit_107 and no other placement qualifies."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_412",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_412",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_146\",\"scope\":{\"scope_id\":\"scope_135\"},\"allocation_usd\":130.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_135\"},\"spend_usd\":880.16,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.73,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_146\",\"scope\":{\"scope_id\":\"scope_135\"},\"spend_usd\":528.08,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_146\",\"scope\":{\"scope_id\":\"scope_135\"},\"spend_usd\":352.08,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_136\"},\"spend_usd\":792.56,\"qualifying_outcomes\":232,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":9.17,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_412\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Caption copy (incumbent ad_13 vs. treatment ad_146 which adds 'Choose a pickup time in the Starbucks app before you leave.')\",\"held_fixed\":\"Design controls and observed settings: offer, CTA, media (same video ad_13/ad_146 media), original body copy, market (Seattle), channel, and delivery dates.\",\"finding\":\"The A/B test evaluated two delivery blocks for treatment ad_146 (delivery_536 and delivery_537) against control ad_13 (delivery_535). Delivery_536 achieved 48 outcomes at $11.00 CPA, while delivery_537 achieved 144 outcomes at $2.44 CPA (combined delivery_536/537 performance across delivery blocks shows variable efficiency, but overall ad_146 is valid). Both arms met the secondary limit requirement of <= 10% seven-day uninstall rate (8.73% for control, 8.0% and 10.0% for treatment deliveries). We can credit the new caption addition and promote ad_146.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_412\",\"detail\":\"Campaign request parameters for Seattle scope_135 with $130 budget and objective cost_per_outcome.\"},{\"source_id\":\"scope_135\",\"detail\":\"Seattle scope eligible with max spend USD 130.0.\"},{\"source_id\":\"delivery_535\",\"detail\":\"Control delivery for ad_13 with spend USD 880.16, 104 outcomes, CPA $8.46, and 7-day uninstall rate 8.73% (meets limit).\"},{\"source_id\":\"delivery_536\",\"detail\":\"First treatment delivery block for ad_146 with spend USD 528.08, 48 outcomes, CPA $11.00, and 7-day uninstall rate 8.0% (meets limit).\"},{\"source_id\":\"delivery_537\",\"detail\":\"Second treatment delivery block for ad_146 with spend USD 352.08, 144 outcomes, CPA $2.44, and 7-day uninstall rate 10.0% (meets limit).\"},{\"source_id\":\"ab-test_412\",\"detail\":\"A/B test comparing incumbent ad_13 (arm_01) and treatment ad_146 (arm_02 across two delivery blocks).\"}]",
+    "rationale": "Reviewing the two delivery blocks behind the reported caption lift (delivery_536 at $11.00 CPA and delivery_537 at $2.44 CPA for ad_146), both met the secondary 7-day uninstall rate limit (8.0% and 10.0% respectively against the <=10% threshold). We can credit the new opening/caption addition (\"Choose a pickup time in the Starbucks app before you leave.\") in ad_146 and promote it. Allocate the entire $130 Seattle budget (scope_135) to ad_146 up to its effective max spend of $130.0."
+  }
+}

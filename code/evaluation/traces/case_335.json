@@ -1,0 +1,24 @@
+{
+  "case_id": "case_335",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_335",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_853\"},\"allocation_usd\":75.0}]",
+    "unallocated_budget_usd": "75",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_852\"},\"spend_usd\":530.74,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":5.71,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_853\"},\"spend_usd\":530.74,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.89,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_852\",\"detail\":\"Mumbai scope has max spend of 150.0 USD.\"},{\"source_id\":\"scope_853\",\"detail\":\"Delhi NCR scope has max spend of 150.0 USD.\"},{\"source_id\":\"delivery_1619\",\"detail\":\"Ad ad_33 in Mumbai scope has effective max spend of 0.0 USD and is not bookable (is_bookable: false).\"},{\"source_id\":\"delivery_1620\",\"detail\":\"Ad ad_34 in Delhi NCR scope is bookable with an effective max spend of 75.0 USD, meeting secondary return rate limit (7.14% <= 10%).\"}]",
+    "rationale": "Out of the total requested budget of 150.0 USD, Mumbai placement ad_33 has an effective max spend of 0.0 USD and is not bookable due to updated local operations approval. Delhi NCR placement ad_34 is bookable with an effective max spend of 75.0 USD and meets the secondary return rate limit of 7.14% (<= 10%). Therefore, 75.0 USD is allocated to ad_34 in Delhi NCR, leaving 75.0 USD unallocated due to capacity and eligibility constraints."
+  }
+}

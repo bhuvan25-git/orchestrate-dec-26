@@ -4,11 +4,11 @@
       "provider": "google",
       "model": "gemini-3.5-flash-lite",
       "stage": "agent",
-      "calls": 223,
-      "input_tokens": 1238785,
-      "output_tokens": 136076,
-      "cached_tokens": 11794,
-      "estimated_cost_usd": 0.133732
+      "calls": 315,
+      "input_tokens": 1764235,
+      "output_tokens": 195429,
+      "cached_tokens": 24453,
+      "estimated_cost_usd": 0.190946
     }
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_343",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_343",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_500\"},\"allocation_usd\":160.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_500\"},\"spend_usd\":683.04,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"value\":-823.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_500\"},\"spend_usd\":683.04,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"net_value\",\"value\":-785.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.23,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_501\"},\"spend_usd\":683.04,\"qualifying_outcomes\":216,\"primary\":{\"name\":\"net_value\",\"value\":-855.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.29,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_500\",\"detail\":\"Atlanta US scope is eligible with max spend USD 160.\"},{\"source_id\":\"ad-limit_755\",\"detail\":\"Ad 81 contribution is $6.10 per order before incentive ($0.80), yielding net contribution of $5.30. Historical outcomes: 176 out of $683.04 spend = 0.25766 outcomes/USD. Reservation price $160 * 0.25766 = 41 whole outcomes. Total contribution = 41 * $5.30 = $217.30. Minus $160 reservation price = $57.30 net value.\"},{\"source_id\":\"ad-limit_757\",\"detail\":\"Ad 82 contribution is $9.40 per order before incentive ($0.80), yielding net contribution of $8.60. Historical outcomes: 128 out of $683.04 spend = 0.18741 outcomes/USD. Reservation price $160 * 0.18741 = 29 whole outcomes. Total contribution = 29 * $8.60 = $249.40. Minus $160 reservation price = $89.40 net value.\"},{\"source_id\":\"secondary-report_1144\",\"detail\":\"Ad 81 substitution rate is 8.0% (meets limit <= 10%).\"},{\"source_id\":\"secondary-report_1145\",\"detail\":\"Ad 82 substitution rate is 7.23% (meets limit <= 10%).\"}]",
+    "rationale": "Both ad reservations in scope_500 are eligible and meet the secondary substitution rate limit (< 10%). Ad 81 projects 41 qualifying outcomes ($6.10 contribution - $0.80 incentive = $5.30 per order; $217.30 total contribution - $160 reservation = $57.30 net value). Ad 82 projects 29 qualifying outcomes ($9.40 contribution - $0.80 incentive = $8.60 per order; $249.40 total contribution - $160 reservation = $89.40 net value). Because Ad 82 provides higher net value ($89.40 vs $57.30), the entire $160 budget is allocated to Ad 82."
+  }
+}

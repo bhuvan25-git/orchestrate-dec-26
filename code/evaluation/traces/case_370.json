@@ -1,0 +1,24 @@
+{
+  "case_id": "case_370",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_370",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "160",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_883\"},\"spend_usd\":679.84,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.94,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_884\"},\"spend_usd\":679.84,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":4.88,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_883\",\"detail\":\"California scope where ad_41 effective_max_spend_usd is 0.0 due to zero remaining inventory capacity.\"},{\"source_id\":\"scope_884\",\"detail\":\"Texas scope where ad_42 effective_max_spend_usd is 0.0 due to zero remaining inventory capacity.\"},{\"source_id\":\"ad-limit_309\",\"detail\":\"Ad limit for ad_41 setting max spend to 0.0 because local availability is exhausted and cannot be transferred.\"},{\"source_id\":\"ad-limit_311\",\"detail\":\"Ad limit for ad_42 setting max spend to 0.0 (despite scope max spend of 80.0).\"}]",
+    "rationale": "No additional spend can be used for retained Fold8 switcher orders before the cutoff because both eligible placements (ad_41 in California and ad_42 in Texas) have an effective maximum spend of USD 0.0 due to updated operations approvals and exhausted local inventory capacity (`is_bookable` is false). Consequently, the entire USD 160 budget remains unallocated."
+  }
+}

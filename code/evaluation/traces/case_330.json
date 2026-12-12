@@ -1,0 +1,24 @@
+{
+  "case_id": "case_330",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-10",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_330",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_848\"},\"allocation_usd\":67.0}]",
+    "unallocated_budget_usd": "68",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_848\"},\"spend_usd\":905.5,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":4.08,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_848\"},\"spend_usd\":905.5,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":5.26,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_849\"},\"spend_usd\":962.1,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":6.12,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1613\",\"detail\":\"Ad variant ad_21 in scope_848 (Greater London) achieved 140 confirmed claims at $6.47 cost per outcome, meeting the secondary limit with a 4.08% rejected rate.\"},{\"source_id\":\"delivery_1614\",\"detail\":\"Ad variant ad_23 in scope_848 had a higher cost per outcome of $11.32.\"},{\"source_id\":\"delivery_1615\",\"detail\":\"Ad variant ad_23 in scope_849 (West Midlands) had a cost per outcome of $19.24.\"},{\"source_id\":\"ad-limit_278\",\"detail\":\"Ad limit for ad_21 in scope_848 sets effective maximum spend at USD 67.0.\"}]",
+    "rationale": "The latest performance deck and delivery reports credit ad variant ad_21 (`delivery_1613`) as the top-performing creative in Greater London (`scope_848`), achieving a superior cost per outcome of $6.47 compared to ad_23's $11.32. Ad_21 is fully eligible, bookable, and meets the secondary limit (4.08% <= 8%). We allocate the maximum available budget of USD 67.0 to ad_21 in scope_848. Scope_849's placement for ad_23 has a higher cost per outcome ($19.24) and exceeds the campaign's cost efficiency goals, so it is not funded. The remaining USD 68.0 of the USD 135 budget is left unallocated because no other qualifying bookable placements remain within efficient spending thresholds."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_360",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_360",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "145",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_511\"},\"spend_usd\":786.76,\"qualifying_outcomes\":312,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_511\"},\"spend_usd\":786.76,\"qualifying_outcomes\":247,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_512\"},\"spend_usd\":983.45,\"qualifying_outcomes\":390,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":7.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_511\",\"detail\":\"Scope 511 (Greater London, YouTube in-feed, iOS) has effective max spend of 0.0 and is not bookable.\"},{\"source_id\":\"scope_512\",\"detail\":\"Scope 512 (West Midlands) is ineligible (eligible = 0).\"},{\"source_id\":\"delivery_1092\",\"detail\":\"Ad ad_67 on scope_511 failed the secondary limit requirement (stock_related_cancellation_rate 9.0% > 8.0%), so meets_limit is false and effective_max_spend_usd is 0.0.\"},{\"source_id\":\"delivery_1093\",\"detail\":\"Ad ad_68 on scope_511 met the secondary limit (6.0% <= 8.0%), but scope_max_spend_usd / effective_max_spend_usd is 0.0.\"}]",
+    "rationale": "No placements qualify for budget allocation because all eligible scopes have an effective max spend of 0.0 or lack bookable placement options that meet both the secondary cancellation rate limit (<= 8%) and positive spending capacity. Consequently, the entire $145 budget remains unallocated."
+  }
+}

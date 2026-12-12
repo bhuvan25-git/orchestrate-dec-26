@@ -1,0 +1,24 @@
+{
+  "case_id": "case_422",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_422",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "120",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_547\"},\"spend_usd\":83.53,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.52,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_547\"},\"spend_usd\":83.53,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.88,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_547\",\"detail\":\"Scope 547 in New York City has max_spend_usd set to null, but all qualifying placements currently have effective_max_spend_usd equal to 0.0.\"},{\"source_id\":\"delivery_1146\",\"detail\":\"Delivery line for ad_01 has effective_max_spend_usd of 0.0 and is_bookable is false.\"},{\"source_id\":\"delivery_1147\",\"detail\":\"Delivery line for ad_05 has effective_max_spend_usd of 0.0 and is_bookable is false.\"}]",
+    "rationale": "No budget can be committed today because all available placements in scope_547 have an effective maximum spend of USD 0.0 (`is_bookable` is false). Consequently, the full USD 120 remains unallocated."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_334",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-10",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_334",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_850\"},\"allocation_usd\":67.0},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_851\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "33",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_850\"},\"spend_usd\":1119.43,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":4.08,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_850\"},\"spend_usd\":1119.43,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":5.26,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_851\"},\"spend_usd\":1189.5,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":18.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":6.12,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1616\",\"detail\":\"Ad variant ad_21 in scope_850 achieved cost per outcome of USD 10.76 with 4.08% rejected claim rate.\"},{\"source_id\":\"delivery_1617\",\"detail\":\"Ad variant ad_23 in scope_850 achieved cost per outcome of USD 6.15 (182 confirmed outcomes) with 5.26% rejected claim rate.\"},{\"source_id\":\"delivery_1618\",\"detail\":\"Ad variant ad_23 in scope_851 achieved cost per outcome of USD 18.30 with 6.12% rejected claim rate and max spend limit of USD 35.0.\"},{\"source_id\":\"ad-limit_280\",\"detail\":\"Max spend limit for ad_21 in scope_850 is USD 67.0.\"},{\"source_id\":\"ad-limit_281\",\"detail\":\"Max spend limit for ad_23 in scope_850 is USD 67.0.\"}]",
+    "rationale": "Ad variant `ad_23` should be funded as it generated the best performance (lowest cost per confirmed free-gift claim of USD 6.15 in Greater London / scope_850 and USD 18.30 in West Midlands / scope_851), well within the secondary metric limit of <= 8% rejected claim rate. We allocate up to the maximum effective spend for each approved market: USD 67.0 for scope_850 and USD 35.0 for scope_851 (totaling USD 102.0). The remaining USD 33.0 of the USD 135.0 budget is left unallocated due to strict market spending caps (`effective_max_spend_usd`)."
+  }
+}

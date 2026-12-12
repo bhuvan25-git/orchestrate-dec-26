@@ -1,0 +1,24 @@
+{
+  "case_id": "case_346",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_346",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_504\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_504\"},\"spend_usd\":899.19,\"qualifying_outcomes\":207,\"primary\":{\"name\":\"net_value\",\"value\":-1520.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_504\"},\"spend_usd\":899.19,\"qualifying_outcomes\":153,\"primary\":{\"name\":\"net_value\",\"value\":-1358.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_505\"},\"spend_usd\":899.19,\"qualifying_outcomes\":252,\"primary\":{\"name\":\"net_value\",\"value\":-1655.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.63,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_504\",\"detail\":\"Eligible scope in California, US for Google Display mobile iOS (25-34).\"},{\"source_id\":\"delivery_1081\",\"detail\":\"ad_92 performance: spend $899.19, 207 qualifying outcomes, net value -$1520.19, return rate 7.14% (meets limit). Contribution per order $17.80.\"},{\"source_id\":\"delivery_1082\",\"detail\":\"ad_93 performance: spend $899.19, 153 qualifying outcomes, net value -$1358.19, return rate 7.00% (meets limit). Contribution per order $27.85.\"},{\"source_id\":\"ad-limit_752\",\"detail\":\"ad_92 terms: $125 reservation, contribution $17.80/order before incentive.\"},{\"source_id\":\"ad-limit_754\",\"detail\":\"ad_93 terms: $125 reservation, contribution $27.85/order before incentive.\"}]",
+    "rationale": "We evaluated both eligible California bookings (`ad_92` and `ad_93`) under scope `scope_504`, checking that both meet the return rate limit of <=10% (7.14% and 7.00% respectively). For ad_92 (`ad_173`), historical efficiency is 207 outcomes / $899.19 = 0.230206 outcomes/USD; projecting whole qualifying outcomes for a $125 reservation gives floor(125 * 0.230206) = 28 outcomes. Net contribution calculation: 28 * ($17.80 - $3.00) - $125 = 28 * $14.80 - $125 = $414.40 - $125 = +$289.40. For ad_93 (`ad_218`), historical efficiency is 153 / $899.19 = 0.170153 outcomes/USD; projecting whole qualifying outcomes for a $125 reservation gives floor(125 * 0.170153) = 21 outcomes. Net contribution calculation: 21 * ($27.85 - $3.00) - $125 = 21 * $24.85 - $125 = $521.85 - $125 = +$396.85. Both alternatives offer positive net value, and ad_93 yields the higher net contribution ($396.85 vs $289.40). Therefore, we allocate the full $125 budget to ad_93 in scope_504, leaving $0 unallocated."
+  }
+}

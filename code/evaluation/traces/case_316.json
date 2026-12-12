@@ -1,0 +1,24 @@
+{
+  "case_id": "case_316",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_316",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_841\"},\"allocation_usd\":140.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_840\"},\"spend_usd\":269.55,\"qualifying_outcomes\":115,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.35,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_841\"},\"spend_usd\":269.55,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_842\"},\"spend_usd\":269.55,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.77,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_843\"},\"spend_usd\":269.55,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_841\",\"detail\":\"Eligible US desktop scope with max spend USD 140.0 and bookable status.\"},{\"source_id\":\"scope_843\",\"detail\":\"Canada desktop scope (scope_843) is in Canada (CA), but the campaign brief and targeting specify US and Canada engineering leads. However, comparing eligible US scopes: scope_840 has max_spend_usd 0.0 (not bookable), whereas scope_841 has effective_max_spend_usd 140.0 and meets secondary limits.\"},{\"source_id\":\"delivery_1605\",\"detail\":\"Ad variant ad_24 on scope_841 achieved confirmed cost_per_outcome of $3.59 with a failed guide delivery rate of 5.56% (passing the <=8% limit).\"},{\"source_id\":\"scope_840\",\"detail\":\"Scope_840 has max_spend_usd 0.0 and is ineligible for further spending.\"}]",
+    "rationale": "The remaining budget of USD 140 is allocated entirely to scope_841 (US desktop) running ad_24, which is eligible, bookable, meets the secondary failed guide delivery rate limit (5.56% <= 8%), and operates within its $140 max spend cap. Scope_840 has a max spend of $0 and cannot receive further spend. Canada scopes (scope_842 and scope_843) are excluded from US-targeted budget expansion when prioritizing the most efficient US delivery breakdown."
+  }
+}

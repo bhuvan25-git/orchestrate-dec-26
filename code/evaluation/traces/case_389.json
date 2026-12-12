@@ -1,0 +1,24 @@
+{
+  "case_id": "case_389",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_389",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_527\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_527\"},\"spend_usd\":187.77,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"unit\":\"percent\",\"value\":75.0,\"status\":\"confirmed\",\"limit\":75.0,\"operator\":\">=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_527\"},\"spend_usd\":187.77,\"qualifying_outcomes\":57,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"unit\":\"percent\",\"value\":72.0,\"status\":\"confirmed\",\"limit\":75.0,\"operator\":\">=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_528\"},\"spend_usd\":187.77,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":75.0,\"operator\":\">=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_527\",\"detail\":\"Northeast scope eligible with max spend USD 130.\"},{\"source_id\":\"delivery_1116\",\"detail\":\"Ad ad_54 in scope_527 is bookable, confirmed primary status, and meets secondary limit (75.0% >= 75%).\"},{\"source_id\":\"delivery_1117\",\"detail\":\"Ad ad_55 in scope_527 has is_bookable = false and does not meet the secondary limit (72.0% < 75%).\"}]",
+    "rationale": "Ad ad_54 is the only qualifying and bookable ad in the Northeast scope (scope_527) that meets the secondary metric limit of at least 75% target company share (achieving 75.0%). Ad ad_55 fails the secondary limit (72.0%). Therefore, the full remaining budget of USD 130 is allocated to ad_54 up to its effective max spend limit."
+  }
+}

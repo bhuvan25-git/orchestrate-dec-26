@@ -1,0 +1,24 @@
+{
+  "case_id": "case_395",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_395",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_530\"},\"allocation_usd\":120.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_530\"},\"spend_usd\":826.54,\"qualifying_outcomes\":221,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":11.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_530\"},\"spend_usd\":826.54,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_531\"},\"spend_usd\":1033.24,\"qualifying_outcomes\":299,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_530\",\"detail\":\"Eligible scope in Hyderabad with max spend USD 120.0.\"},{\"source_id\":\"delivery_1122\",\"detail\":\"Ad variant ad_86 is bookable in scope_530, meeting the delivery failure rate limit (8.0% <= 10.0%) with 156 outcomes.\"},{\"source_id\":\"delivery_1121\",\"detail\":\"Ad variant ad_85 in scope_530 is not bookable and fails the delivery failure rate limit (11.0% > 10.0%).\"}]",
+    "rationale": "Ad variant ad_86 is the only qualifying and bookable creative in the eligible Hyderabad scope (scope_530) that meets the delivery failure rate limit of 10% (achieving an 8.0% failure rate). Therefore, the entire remaining budget of USD 120 is allocated to ad_86 up to its effective max spend."
+  }
+}

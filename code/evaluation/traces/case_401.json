@@ -1,0 +1,24 @@
+{
+  "case_id": "case_401",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_401",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1423\"},\"allocation_usd\":70.0},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1424\"},\"allocation_usd\":50.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1423\"},\"spend_usd\":434.04,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":3.03,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1424\"},\"spend_usd\":434.04,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.26,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_47\",\"ad_48\"],\"varied\":\"Ad copy and audience explicitly addressing sizing/audience details\",\"held_fixed\":\"Visual asset (ai-factory-roi-1124811817134233.jpg), platform, channel, and region\",\"decision_rule\":\"Select the variant yielding the lowest cost per unique confirmed AI factory guide download while maintaining a failed guide delivery rate <= 8%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1423\",\"detail\":\"Eligible scope for ad_46 with max spend $120.\"},{\"source_id\":\"scope_1424\",\"detail\":\"Eligible scope for ad_47 with max spend $85.\"},{\"source_id\":\"ad-limit_570\",\"detail\":\"Effective max spend of $70.0 for ad_46 on 2026-08-18.\"},{\"source_id\":\"ad-limit_571\",\"detail\":\"Effective max spend of $50.0 for ad_47 on 2026-08-18.\"},{\"source_id\":\"delivery_2428\",\"detail\":\"ad_46 cost per outcome is $4.52 with failed delivery rate 3.03% (meets limit).\"},{\"source_id\":\"delivery_2429\",\"detail\":\"ad_47 cost per outcome is $6.03 with failed delivery rate 5.26% (meets limit).\"}]",
+    "rationale": "With a remaining budget of $120, we fully allocate funds up to each placement's effective max spend: $70 to ad_46 in scope_1423 and $50 to ad_47 in scope_1424, resulting in $0 unallocated budget. Both placements meet the secondary metric limit (failed guide delivery rate <= 8%). To test the second variant question regarding sizing guide audience visibility later, we propose a comparison between ad_47 and ad_48."
+  }
+}

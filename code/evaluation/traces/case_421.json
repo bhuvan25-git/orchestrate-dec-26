@@ -1,0 +1,24 @@
+{
+  "case_id": "case_421",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_421",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_546\"},\"allocation_usd\":140.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_546\"},\"spend_usd\":107.67,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.83,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_546\"},\"spend_usd\":107.67,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.83,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_546\",\"detail\":\"Scope 546 is eligible with a max spend of USD 140.0.\"},{\"source_id\":\"delivery_1144\",\"detail\":\"Ad ad_24 has confirmed cost_per_outcome of USD 5.38, meets secondary limit (5.83% <= 8.0%), and has 20 confirmed outcomes (satisfying the >=9 confirmed outcomes requirement).\"},{\"source_id\":\"delivery_1145\",\"detail\":\"Ad ad_25 has effective max spend capped at USD 70.0 by ad-limit_110 and a higher cost_per_outcome of USD 9.79.\"}]",
+    "rationale": "We commit the full $140 budget to ad_24 in scope_546, which achieves a cost-per-outcome of $5.38 and 20 confirmed unique downloads (exceeding the 9-outcome requirement) while well within the secondary limit of 5.83% failed guide delivery. Ad_25 is capped at $70 and has a higher cost per outcome ($9.79), leaving no remaining budget unallocated."
+  }
+}

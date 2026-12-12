@@ -1,0 +1,29 @@
+{
+  "case_id": "case_402",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "steps": [
+    {
+      "turn": 0,
+      "parse_error": "Invalid \\escape: line 43 column 179 (char 1398)",
+      "raw_preview": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_67\",\n      \"scope\": {\n        \"scope_id\": \"scope_1425\"\n      },\n      \"allocation_usd\": 52.0\n    },\n    {\n      \"ad_variant_id\": \"ad_68\",\n      \"scope\": {\n        \"scope_id\": \"scope_1426\"\n      },\n      \"allocation_usd\": 83.0\n    }\n "
+    },
+    {
+      "turn": 1,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_402",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1425\"},\"allocation_usd\":52.0},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1426\"},\"allocation_usd\":83.0}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1425\"},\"spend_usd\":1622.61,\"qualifying_outcomes\":231,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.33,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1426\"},\"spend_usd\":1622.61,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":4.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_70\",\"scope\":{\"scope_id\":\"scope_1425\"},\"spend_usd\":1622.61,\"qualifying_outcomes\":319,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":13.04,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1425\",\"detail\":\"Greater London scope eligible.\"},{\"source_id\":\"scope_1426\",\"detail\":\"West Midlands scope eligible.\"},{\"source_id\":\"delivery_2430\",\"detail\":\"Ad ad_67 meets secondary limit with 5.33% cancellation rate and effective max spend USD 52.0.\"},{\"source_id\":\"delivery_2431\",\"detail\":\"Ad ad_68 meets secondary limit with 4.88% cancellation rate and effective max spend USD 83.0.\"},{\"source_id\":\"delivery_2432\",\"detail\":\"Ad ad_70 fails secondary limit with 13.04% cancellation rate.\"}]",
+    "rationale": "We allocate $135.00 of the $145.00 budget across the two approved and bookable placements that meet the secondary stock-related cancellation rate limit: $52.00 to ad_67 in Greater London and $83.00 to ad_68 in West Midlands, leaving $10.00 unallocated. Ad_70 is excluded because its cancellation rate of 13.04% exceeds the 8% limit. The proposed creative comparison is awaiting approval and does not affect today's rollout spend."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_377",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_377",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"spend_usd\":1414.72,\"qualifying_outcomes\":320,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.52,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1266\"},\"spend_usd\":1414.72,\"qualifying_outcomes\":256,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1267\"},\"spend_usd\":1666.08,\"qualifying_outcomes\":480,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.87,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"reference\":\"media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg\",\"recommendation\":\"Use Dunkin's app-linked breakfast bundle ad ('ad_17') to set an engagement/value target focused on meal bundling and explicit pricing ($6 deal), and incorporate value bundling or combo imagery into future Starbucks creative variations to drive first app orders.\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1266\",\"detail\":\"Seattle scope is eligible with max spend USD 130.\"},{\"source_id\":\"delivery_2215\",\"detail\":\"Ad variant ad_13 in Seattle achieved cost_per_outcome of $4.42 and seven_day_uninstall_rate of 6.52% (meeting the limit <= 10%), making it the best bookable placement.\"}]",
+    "rationale": "We allocated the full $130 budget to ad_13 in scope_1266 (Seattle), which achieved the best confirmed cost per outcome ($4.42) while meeting the secondary uninstall limit (6.52% <= 10%). Boston (scope_1267) is ineligible (`eligible: 0`), and other placements have exhausted or unbookable scope limits. Regarding Dunkin', ad_17's $6 breakfast bundle creative can be used to set a compelling value-driven engagement target for future creative testing."
+  }
+}

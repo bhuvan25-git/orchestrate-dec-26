@@ -1,0 +1,24 @@
+{
+  "case_id": "case_322",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_322",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_488\"},\"allocation_usd\":135.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_488\"},\"spend_usd\":1002.1,\"qualifying_outcomes\":231,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_488\"},\"spend_usd\":1002.1,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":6.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_489\"},\"spend_usd\":1252.68,\"qualifying_outcomes\":297,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":7.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_488\",\"detail\":\"Los Angeles eligible scope with max spend USD 135.0\"},{\"source_id\":\"delivery_1058\",\"detail\":\"Ad variant ad_102 in scope_488 achieved a cost per outcome of $4.34 with a 8.0% paid pickup cancellation rate meeting the <= 8% limit.\"},{\"source_id\":\"delivery_1059\",\"detail\":\"Ad variant ad_101 in scope_488 achieved a cost per outcome of $5.69 with a 6.0% paid pickup cancellation rate meeting the <= 8% limit.\"}]",
+    "rationale": "Ad variant ad_102 is selected because it achieves the lowest cost per fulfilled paid featured-drink order ($4.34) while successfully maintaining the paid pickup cancellation rate at 8.0%, which meets the requirement of <= 8%. The full remaining budget of $135 is allocated to ad_102 in scope_488 up to its effective max spend cap."
+  }
+}

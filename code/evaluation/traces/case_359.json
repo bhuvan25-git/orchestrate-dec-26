@@ -1,0 +1,24 @@
+{
+  "case_id": "case_359",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_359",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1255\"},\"allocation_usd\":150.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1255\"},\"spend_usd\":779.13,\"qualifying_outcomes\":165,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1255\"},\"spend_usd\":779.13,\"qualifying_outcomes\":121,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1256\"},\"spend_usd\":917.62,\"qualifying_outcomes\":275,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":7.61,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_117\",\"recommendation\":\"Adopt Anker Soundcore's lifestyle-oriented value proposition by emphasizing aesthetic appeal and clarity alongside fit. Specifically, incorporate jewelry-like styling cues or clear-call framing similar to peer ad ad_119 to drive higher engagement targets.\",\"reference\":\"Peer ad ad_119 features copy '🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.' and media path media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg showcasing a floral/gemstone-accented macro design.\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2200\",\"detail\":\"Reference extract delivery_2200 shows ad_117 in scope_1255 (California) achieves a confirmed cost per retained Soundgear Clips order of $4.72 with an 8.33% return rate (meeting the <=10% limit) and effective max spend of $150.0.\"},{\"source_id\":\"delivery_2201\",\"detail\":\"Delivery_2201 shows ad_118 in scope_1255 has a higher cost per outcome of $6.44.\"},{\"source_id\":\"ad_119\",\"detail\":\"Peer ad ad_119 from Anker soundcore highlights lifestyle styling ('Open-ear and on-trend', jewelry/gemstone aesthetic).\"}]",
+    "rationale": "Using delivery_2203 / delivery_2200 as reference extracts, ad_117 in scope_1255 is fully eligible, bookable, and delivers the strongest confirmed cost per retained order ($4.72) while staying well within the return rate limit (8.33% <= 10%). We therefore allocate the full remaining budget of $150.0 to ad_117 up to its effective max spend. Anker Soundcore can be used as an inspirational benchmark for setting future engagement and lifestyle-aesthetic targets, though direct metric targets must be calibrated against JBL's own funnel performance."
+  }
+}

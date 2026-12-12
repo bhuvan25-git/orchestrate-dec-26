@@ -1,0 +1,24 @@
+{
+  "case_id": "case_404",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_404",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1427\"},\"allocation_usd\":87.0},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1428\"},\"allocation_usd\":58.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1427\"},\"spend_usd\":1137.92,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.33,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1428\"},\"spend_usd\":1137.92,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":4.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_70\",\"scope\":{\"scope_id\":\"scope_1427\"},\"spend_usd\":1137.92,\"qualifying_outcomes\":232,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":13.04,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"Retailer availability first\",\"Festive montage first\"],\"varied\":\"Opening sequence / narrative order (retailer availability information vs. festive animation montage)\",\"held_fixed\":\"Target audience, platform, product offer, and overall video assets\",\"decision_rule\":\"Select the creative opening sequence that achieves the lower cost per fulfilled featured multipack order while keeping the stock-related cancellation rate at or below 8%.\",\"estimated_cost_usd\":0.0,\"available_for_test_usd\":360.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1427\",\"detail\":\"Scope for Greater London with eligible bookable ad_67 up to effective max spend of 87.0 USD.\"},{\"source_id\":\"scope_1428\",\"detail\":\"Scope for West Midlands with eligible bookable ad_68 up to effective max spend of 83.0 USD (partially funded with remaining 58.0 USD).\"},{\"source_id\":\"delivery_2433\",\"detail\":\"Ad_67 in Greater London meets secondary limit (5.33% <= 8%) with confirmed cost per outcome of 6.77 USD.\"},{\"source_id\":\"delivery_2434\",\"detail\":\"Ad_68 in West Midlands meets secondary limit (4.88% <= 8%) with confirmed cost per outcome of 10.16 USD.\"},{\"source_id\":\"delivery_2435\",\"detail\":\"Ad_70 excluded due to failing secondary limit (stock-related cancellation rate 13.04% > 8%).\"},{\"source_id\":\"ad-limit_578\",\"detail\":\"Current signed spend clearance of 87.0 USD for ad_67 in scope_1427.\"},{\"source_id\":\"ad-limit_579\",\"detail\":\"Current signed spend clearance of 83.0 USD for ad_68 in scope_1428.\"}]",
+    "rationale": "To split the $145 budget across the two approved markets (Greater London and West Midlands) for fulfilled featured multipack orders, we allocate $87.00 to ad_67 in Greater London (exhausting its $87 effective max spend cap) and the remaining $58.00 to ad_68 in West Midlands (up to its remaining budget limit). Ad_70 is excluded because its stock-related cancellation rate of 13.04% exceeds the 8% limit. The draft creative test comparing whether retailer availability should appear before the festive montage is awaiting approval and does not have completed data, so it should not affect today's spend rollout."
+  }
+}

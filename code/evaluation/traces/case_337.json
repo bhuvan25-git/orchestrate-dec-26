@@ -1,0 +1,24 @@
+{
+  "case_id": "case_337",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_337",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "140",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_144\"},\"spend_usd\":525.42,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":7.45,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_149\",\"scope\":{\"scope_id\":\"scope_144\"},\"spend_usd\":525.42,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.37,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":7.26,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_145\"},\"spend_usd\":446.58,\"qualifying_outcomes\":186,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":7.29,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_337\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Added an opening line to the existing ad copy: “Find out who owns each API before your next platform review.” (Arm B / ad_149) versus control (Arm A / ad_24).\",\"held_fixed\":\"Audience eligibility (scope_144), platform and placement (LinkedIn feed), delivery date (2026-01-12), media asset (api-platform-guide-908447204974668.jpg), offer, original body copy, CTA label, and total arm spend ($525.42).\",\"finding\":\"Arm B (ad_149) achieved 156 unique confirmed downloads at a cost of $3.37 per outcome with a 7.26% failed delivery rate (passing the <=8% limit), outperforming Arm A (ad_24), which yielded 72 downloads at $7.30 per outcome with a 7.45% failed delivery rate.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_337\",\"detail\":\"Campaign question regarding the creative edit improvement on unique intended PDF downloads, claim limits, and repetition.\"},{\"source_id\":\"ab-test_337\",\"detail\":\"A/B test comparing control ad_24 (Arm A) and treatment ad_149 (Arm B) on United States mobile LinkedIn feed.\"},{\"source_id\":\"delivery_549\",\"detail\":\"Performance for control ad_24: $525.42 spend, 72 outcomes, $7.30 CPO, 7.45% secondary failure rate.\"},{\"source_id\":\"delivery_550\",\"detail\":\"Performance for treatment ad_149: $525.42 spend, 156 outcomes, $3.37 CPO, 7.26% secondary failure rate.\"},{\"source_id\":\"scope_144\",\"detail\":\"Eligible US scope with max spend USD 140.0.\"}]",
+    "rationale": "The account team can claim that adding the opening hook line ('Find out who owns each API before your next platform review.') to the post body improved performance, increasing unique confirmed downloads from 72 to 156 and reducing cost per outcome from $7.30 to $3.37 while maintaining secondary delivery failure rates well below the 8% limit (7.26% vs 7.45%). This edit can be repeated across eligible audience scopes running the Postman platform engineering guide. No budget allocation is made because the eligible scope_144 has a max spend of $140.0, but its historical spend ($525.42) already exceeds this cap."
+  }
+}
