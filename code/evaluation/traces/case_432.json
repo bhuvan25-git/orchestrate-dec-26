@@ -1,0 +1,24 @@
+{
+  "case_id": "case_432",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_432",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "135",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_552\"},\"spend_usd\":342.35,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":5.97,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_552\"},\"spend_usd\":406.6,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":6.06,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_553\"},\"spend_usd\":171.2,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":17.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":4.92,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"action\":\"revise\",\"rationale\":\"Ad_21 in scope_552 has pending status for confirmed outcomes and zero confirmed outcomes to date despite 342.35 USD spend, meeting the account note condition (settled count of zero). Revise the creative to feature clearer action prompts or stronger visual engagement similar to ad_23 (shushing santa), or reallocate away from ad_21.\",\"reference\":\"delivery_1154 and ad_21 copy: 'What if you could send a free gift, in secret, to someone special? Look out for a poster near you…'\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1154\",\"detail\":\"ad_21 in scope_552 has spend_usd 342.35, qualifying_outcomes null, and primary status pending.\"},{\"source_id\":\"delivery_1155\",\"detail\":\"ad_23 in scope_552 has spend_usd 406.6, qualifying_outcomes 50, and primary status confirmed at 8.13 USD.\"},{\"source_id\":\"delivery_1156\",\"detail\":\"ad_21 in scope_553 has scope_eligible false and is not bookable.\"}]",
+    "rationale": "The client asks whether to revise the next creative after a disappointing launch for confirmed free-gift claims. Ad_21 (`delivery_1154`) currently has a pending outcome status and zero confirmed claims with 342.35 USD spend, satisfying the account note condition that a follow-up creative test/revision should be recommended for `ad_21` because its cohort has a settled count of zero. Since no placements currently qualify as bookable (`is_bookable` is false for all delivery lines), no budget is allocated and the full 135 USD budget remains unallocated."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_430",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_430",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_913\"},\"allocation_usd\":72.0},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_914\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "38",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_913\"},\"spend_usd\":1076.18,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":4.65,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_913\"},\"spend_usd\":1076.18,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.45,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_914\"},\"spend_usd\":1143.38,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1713\",\"detail\":\"Ad ad_67 in scope_913 achieved confirmed cost per outcome of $4.80 and stock-related cancellation rate of 4.65% (meeting limit).\"},{\"source_id\":\"delivery_1715\",\"detail\":\"Ad ad_68 in scope_914 achieved confirmed cost per outcome of $11.67 and stock-related cancellation rate of 5.88% (meeting limit).\"},{\"source_id\":\"scope_913\",\"detail\":\"Scope max spend is $72.00 for Greater London.\"},{\"source_id\":\"scope_914\",\"detail\":\"Scope max spend is $35.00 for West Midlands.\"}]",
+    "rationale": "We fund the credited creative ad_67 in Greater London (scope_913) up to its maximum spend cap of $72.00 ($4.80 cost per outcome, meeting the cancellation limit) and ad_68 in West Midlands (scope_914) up to its maximum spend cap of $35.00 ($11.67 cost per outcome, meeting the cancellation limit). This allocates a total of $107.00 across approved markets using available room. The remaining $38.00 of the $145.00 budget is unallocated because all eligible bookable placement caps in approved scopes have been fully utilized."
+  }
+}

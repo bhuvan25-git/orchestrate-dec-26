@@ -1,0 +1,24 @@
+{
+  "case_id": "case_437",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_437",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_237\"},\"allocation_usd\":160.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_237\"},\"spend_usd\":652.88,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":8.79,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_183\",\"scope\":{\"scope_id\":\"scope_237\"},\"spend_usd\":652.88,\"qualifying_outcomes\":184,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_238\"},\"spend_usd\":554.96,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":9.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_437\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Added an opening line to the existing ad copy (\\\"Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a…\\\" vs \\\"Look for the Affogato Creme Bar in your retailer’s current stock.\\\").\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset (`media/hersheys/creme-bars-15s-1419606686685883.mp4`), offer, original body copy, CTA label, and total arm spend ($652.88).\",\"finding\":\"Arm A (delivery_690, ad_127) achieved a confirmed cost per retained order of $5.83 with 112 qualifying outcomes and a confirmed secondary featured bar substitution rate of 8.79% (meeting the limit <= 10%). Arm B (delivery_691, ad_183) achieved a lower cost per retained order of $3.55 with 184 outcomes, but its secondary featured bar substitution rate is pending until 2026-05-13.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_437\",\"detail\":\"Case request to review A/B report for Northeast scope regarding whether the team can apply the creative edit before the next flight and decision deadline of 2026-05-12.\"},{\"source_id\":\"scope_237\",\"detail\":\"Northeast scope eligibility is true with max spend USD 160.\"},{\"source_id\":\"delivery_690\",\"detail\":\"Control ad (ad_127) in Northeast is bookable, has confirmed primary cost of $5.83, and confirmed secondary substitution rate of 8.79% meeting the limit.\"},{\"source_id\":\"delivery_691\",\"detail\":\"Treatment ad (ad_183) in Northeast is not bookable because its secondary substitution rate status is pending and settles on 2026-05-13 (after the decision deadline).\"},{\"source_id\":\"ab-test_437\",\"detail\":\"A/B test comparison showing Arm A vs Arm B performance and reporting details.\"}]",
+    "rationale": "The team cannot fully apply the proposed creative edit (Arm B / ad_183) in Northeast before the decision deadline of 2026-05-12 because its secondary featured bar substitution rate is pending and does not settle until 2026-05-13. Therefore, ad_183 is not bookable. The budget of $160 is allocated entirely to the qualifying control ad_127 in scope_237, which achieved a confirmed cost per retained order of $5.83 and a passing secondary substitution rate of 8.79%."
+  }
+}

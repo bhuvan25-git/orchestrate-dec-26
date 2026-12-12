@@ -1,0 +1,32 @@
+{
+  "case_id": "case_440",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": false,
+      "errors": [
+        "Allocation 65.0 for ('ad_28', 'scope_556') exceeds effective_max_spend_usd 0.0.",
+        "Total allocation 65.0 in scope scope_556 exceeds scope max_spend_usd 0.0."
+      ]
+    },
+    {
+      "turn": 1,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_440",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "145",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_556\"},\"spend_usd\":447.08,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":88,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_556\"},\"spend_usd\":447.08,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":64,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.46,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_557\"},\"spend_usd\":447.08,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":108,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.26,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_556\",\"detail\":\"Dallas-Fort Worth Instagram feed scope with max_spend_usd 0.0.\"},{\"source_id\":\"delivery_1160\",\"detail\":\"ad_28 placement effective_max_spend_usd is 0.0, making it not bookable.\"},{\"source_id\":\"delivery_1161\",\"detail\":\"ad_29 placement effective_max_spend_usd is 0.0, making it not bookable.\"}]",
+    "rationale": "Although signed booking quotes exist for `ad_28` ($65) and `ad_29` ($138), the `effective_max_spend_usd` and scope max spend for all placements in `scope_556` are set to 0.0 (`is_bookable` is false). Therefore, no placements qualify for allocation, and the entire budget of $145 remains unallocated."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_436",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_436",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "145",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_919\"},\"spend_usd\":1344.72,\"qualifying_outcomes\":234,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_920\"},\"spend_usd\":1344.72,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.35,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_919\",\"detail\":\"Greater London scope has max spend of 15.0 USD.\"},{\"source_id\":\"scope_920\",\"detail\":\"West Midlands scope has max spend of null (unbounded by scope).\"},{\"source_id\":\"ad-limit_341\",\"detail\":\"Ad limit for ad_67 in Greater London set max spend to 0.0 USD on 2026-12-16 due to local operations approval and zero availability.\"},{\"source_id\":\"ad-limit_343\",\"detail\":\"Ad limit for ad_68 in West Midlands set max spend to 72.0 USD on 2026-12-16, but scope_eligible for scope_920 has a scope max spend of 0.0 USD.\"},{\"source_id\":\"delivery_1720\",\"detail\":\"ad_67 effective max spend is 0.0 USD (is_bookable: false).\"},{\"source_id\":\"delivery_1721\",\"detail\":\"ad_68 effective max spend is 0.0 USD due to scope_max_spend_usd being 0.0 (is_bookable: false).\"}]",
+    "rationale": "No additional spend can be utilized for fulfilled featured multipack orders before the operating cutoff because all available placements currently have an effective max spend of 0.0 USD (`is_bookable: false`). Specifically, ad_67 in Greater London has a zeroed capacity limit due to updated local operations approval (`ad-limit_341`), and ad_68 in the West Midlands is restricted by a scope max spend of 0.0 USD (`scope_920`). Consequently, the entire budget of 145 USD remains unallocated."
+  }
+}

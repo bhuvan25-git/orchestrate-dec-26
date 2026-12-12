@@ -1,0 +1,24 @@
+{
+  "case_id": "case_433",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_433",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_253\"},\"allocation_usd\":110.0}]",
+    "unallocated_budget_usd": "30",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_253\"},\"spend_usd\":90.0,\"qualifying_outcomes\":17,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_254\"},\"spend_usd\":90.0,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_27\",\"scope\":{\"scope_id\":\"scope_255\"},\"spend_usd\":214.0,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":null}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_256\"},\"spend_usd\":75.0,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":3.23,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"recommendation_type\":\"new_creative_concept\",\"description\":\"Design an A/B test variant (`ad_149` vs `ad_150` or a specific first-line variation) targeting platform engineering leads with the general PDF guide and 'Download' CTA to test engagement impact before February 25.\",\"reference\":\"Ad copy focuses on API ownership and governance with 'Download' vs 'Learn More' CTAs.\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Accelerated slot ($22)\",\"Standard slot ($28)\"],\"varied\":\"Delivery speed and inventory allocation rules\",\"held_fixed\":\"General PDF guide, US platform engineering audience (scope_253), ad_24\",\"decision_rule\":\"Choose the largest feasible slot that settles by February 25, meeting the minimum sample size and failing guide delivery rate < 8%.\",\"estimated_cost_usd\":22.0,\"available_for_test_usd\":280.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_253\",\"detail\":\"US platform engineering leads Facebook scope eligible for allocation with max spend $110.\"},{\"source_id\":\"ad-limit_698\",\"detail\":\"Ad limit details for ad_24 outlining standard and accelerated test slot options starting Feb 22.\"},{\"source_id\":\"delivery_715\",\"detail\":\"Past performance of ad_24 in scope_253 with 17 outcomes at $5.29 per outcome and 5.56% failed delivery rate.\"}]",
+    "rationale": "We allocate $110.00 (the full effective max spend) to ad_24 in scope_253, which is fully eligible and bookable with confirmed strong performance ($5.29 per outcome). The remaining $30.00 of the $140.00 budget is unallocated because scope_253's max spend cap is $110.00 and all other scopes are ineligible (`eligible: 0`). For the A/B test design targeting platform engineering leads with the general PDF and current CTA, the accelerated slot ($22 total cost, settling by February 25) fits within both the testing allowance ($280) and the decision deadline."
+  }
+}

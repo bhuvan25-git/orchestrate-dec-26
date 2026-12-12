@@ -1,0 +1,24 @@
+{
+  "case_id": "case_431",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_431",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_550\"},\"allocation_usd\":140.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_550\"},\"spend_usd\":518.95,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"unit\":\"percent\",\"value\":85.71,\"status\":\"confirmed\",\"limit\":84.0,\"operator\":\">=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_550\"},\"spend_usd\":518.95,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"unit\":\"percent\",\"value\":78.69,\"status\":\"confirmed\",\"limit\":84.0,\"operator\":\">=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_551\"},\"spend_usd\":518.95,\"qualifying_outcomes\":130,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":84.0,\"operator\":\">=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_550\",\"detail\":\"US scope is eligible with max spend USD 140.0.\"},{\"source_id\":\"delivery_1151\",\"detail\":\"Ad ad_24 in scope_550 is bookable (is_bookable: true), cost per outcome USD 9.44, and secondary metric intended audience share is 85.71% (passing the >= 84% limit).\"},{\"source_id\":\"delivery_1152\",\"detail\":\"Ad ad_25 in scope_550 fails secondary limit with 78.69% (< 84%), making it not bookable (is_bookable: false).\"}]",
+    "rationale": "Ad ad_24 is the only qualifying and bookable ad in the eligible US scope (scope_550) that successfully meets both the floor and the secondary intended audience share limit of 84% (achieving 85.71% at a cost per outcome of USD 9.44). Ad ad_25 fails the secondary limit (78.69%) and is not bookable. Therefore, the full remaining campaign budget of USD 140 is allocated to ad_24."
+  }
+}
