@@ -1,0 +1,24 @@
+{
+  "case_id": "case_427",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_427",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_185\",\"scope\":{\"scope_id\":\"scope_244\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_244\"},\"spend_usd\":212.49,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.68,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_185\",\"scope\":{\"scope_id\":\"scope_244\"},\"spend_usd\":212.49,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.87,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_245\"},\"spend_usd\":180.63,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":1.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":11.2,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_427\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line added to ad copy: “Run the starter tests before submitting your first agent-change review.” (Arm B / ad_185) vs control control copy (Arm A / ad_135).\",\"held_fixed\":\"Audience eligibility, platform and placement, delivery dates, media asset (`media/cursor/review-agent-work-faster-1594766782215046.mp4`), offer, original body copy, CTA label (“Open the starter exercise”), and total arm spend.\",\"finding\":\"Arm B (ad_185) significantly outperformed Arm A (ad_135) in cost per first submitted review of a passing agent change ($2.72 vs $5.90 USD per outcome, with 78 outcomes vs 36). Both arms met the secondary limit of first exercise test failure rate <= 12% (Arm A: 10.68%, Arm B: 10.87%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_427\",\"detail\":\"Request details objectives, success events, budget ($125), and secondary limit (<12% test failure rate).\"},{\"source_id\":\"scope_244\",\"detail\":\"Eligible scope in US Northeast with max spend USD 125.0.\"},{\"source_id\":\"delivery_702\",\"detail\":\"Ad variant ad_185 in scope_244 achieved confirmed cost per outcome of $2.72 and met the secondary test failure rate limit (10.87%).\"},{\"source_id\":\"ab-test_427\",\"detail\":\"Completed A/B test proving the creative edit (adding instruction to run starter tests) improved performance.\"}]",
+    "rationale": "We can claim that adding the specific instruction line ('Run the starter tests before submitting your first agent-change review.') to the top of the ad copy significantly improved first submitted reviews of passing agent changes, reducing cost per outcome from $5.90 (ad_135) to $2.72 (ad_185) while maintaining a safe test failure rate of 10.87% (well below the 12% limit). We can repeat this winning creative edit across other eligible developer audiences matching the US Northeast segment. The entire remaining campaign budget of $125.00 is allocated to ad_185 in scope_244 up to its effective max spend cap."
+  }
+}

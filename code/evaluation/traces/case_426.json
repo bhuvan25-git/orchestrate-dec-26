@@ -1,0 +1,24 @@
+{
+  "case_id": "case_426",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_426",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_297\"},\"allocation_usd\":58}]",
+    "unallocated_budget_usd": "123",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_297\"},\"spend_usd\":112.0,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_298\"},\"spend_usd\":112.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_297\"},\"spend_usd\":112.0,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":10.17,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_25\",\"detail\":\"London placement clearance caps ad_21 spend at $58.0. London talent clearance for new overlay begins Dec 11; existing booth cut is approved.\"},{\"source_id\":\"scope_297\",\"detail\":\"Greater London scope scope_297 is eligible with max spend $76.0.\"},{\"source_id\":\"scope_298\",\"detail\":\"West Midlands placement ad_23 has is_bookable set to false or is excluded due to lack of bookable status/eligibility in current request focus (only London bookable up to $58 cap).\"}]",
+    "rationale": "As of December 9, 2026, the only eligible and bookable placement within the specified scopes is ad_21 in Greater London (scope_297), which is capped at $58.0 by its signed placement clearance (ad-limit_25). West Midlands (scope_298) has no bookable/eligible active placement within the remaining budget constraints or current clearance. Therefore, we allocate $58 to ad_21 in scope_297, leaving $123 unallocated out of the $181 total budget."
+  }
+}

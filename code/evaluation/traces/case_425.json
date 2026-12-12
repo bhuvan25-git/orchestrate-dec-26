@@ -1,0 +1,24 @@
+{
+  "case_id": "case_425",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_425",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1287\"},\"allocation_usd\":130.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1287\"},\"spend_usd\":951.36,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.51,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1287\"},\"spend_usd\":951.36,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.84,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1288\"},\"spend_usd\":1120.32,\"qualifying_outcomes\":288,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.89,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.5,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1286\"},\"spend_usd\":898.44,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2248\",\"detail\":\"Reference extract delivery_2248 (past campaign report from 2026-09-16 on scope_1286) shows unavailable primary/secondary metrics and lack of outcome tracking, confirming it cannot serve as a valid operational benchmark.\"},{\"source_id\":\"delivery_2245\",\"detail\":\"Active qualifying placement on scope_1287 using ad_97 yielding cost_per_outcome of $5.66 and a seven_day_uninstall_rate of 8.51% (passing the <=10% limit).\"},{\"source_id\":\"delivery_2246\",\"detail\":\"Alternative active placement on scope_1287 using ad_98 yielding higher cost_per_outcome ($7.93).\"}]",
+    "rationale": "Reference extract delivery_2248 lacks outcome and secondary metric tracking, making it an unusable performance benchmark for this client. The entire remaining budget of USD 130 is allocated to ad_97 on eligible scope_1287, which achieves the best confirmed cost per fulfilled first app order ($5.66) while safely meeting the 7-day uninstall rate limit (8.51% vs. 10% max)."
+  }
+}
