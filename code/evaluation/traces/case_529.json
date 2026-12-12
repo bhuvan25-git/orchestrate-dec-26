@@ -1,0 +1,24 @@
+{
+  "case_id": "case_529",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_529",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_994\"},\"allocation_usd\":62.0},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_995\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "28",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_994\"},\"spend_usd\":637.0,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_994\"},\"spend_usd\":637.0,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.5,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_995\"},\"spend_usd\":676.8,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":4.76,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1827\",\"detail\":\"Ad variant ad_93 in scope_994 has the lowest cost_per_outcome (3.19 USD) and meets the return rate limit (7.5% <= 10%).\"},{\"source_id\":\"delivery_1828\",\"detail\":\"Ad variant ad_93 in scope_995 meets the return rate limit (4.76% <= 10%) and is the only bookable placement in this scope.\"},{\"source_id\":\"ad-limit_413\",\"detail\":\"Confirms the max spend limit for ad_93 in scope_994 is 62.0 USD.\"},{\"source_id\":\"scope_995\",\"detail\":\"Confirms the max spend limit for scope_995 is 35.0 USD.\"}]",
+    "rationale": "Ad variant 'ad_93' is the top performer, achieving a cost per retained order of 3.19 USD in California (scope_994) and maintaining a return rate of 4.76% in New York (scope_995), both well within the 10% limit. I have allocated the full available capacity for 'ad_93' in both eligible scopes (62.0 USD for scope_994 and 35.0 USD for scope_995). The remaining 28.0 USD of the 125 USD budget is unallocated because all bookable placements have reached their respective maximum spend limits."
+  }
+}

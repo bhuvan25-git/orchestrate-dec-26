@@ -1,0 +1,24 @@
+{
+  "case_id": "case_494",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_494",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1318\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1318\"},\"spend_usd\":1195.36,\"qualifying_outcomes\":320,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":320,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":2.7,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1318\"},\"spend_usd\":1195.36,\"qualifying_outcomes\":256,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":256,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":4.0,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1319\"},\"spend_usd\":1407.84,\"qualifying_outcomes\":480,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":480,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.33,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1318\"},\"recommendation\":\"Add a high-contrast yellow price tag badge and festive holiday ornament elements to prominent product shots to highlight promotional savings or Target Circle Card discounts.\",\"reference\":\"Inspired by peer ad ad_10, which displays a large yellow rectangular price tag featuring 'Save $250' alongside hanging yellow paper ornaments on a patterned holiday background.\",\"source_id\":\"ad_10\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_494\",\"detail\":\"Campaign campaign_02 evaluating max_confirmed_outcomes for net fulfilled featured Apple units with a $125 budget.\"},{\"source_id\":\"scope_1318\",\"detail\":\"Eligible Twin Cities iOS Facebook feed scope with a max spend cap of $125.00.\"},{\"source_id\":\"delivery_2287\",\"detail\":\"Ad ad_09 achieved 320 net fulfilled Apple units with a late gift fulfillment rate of 2.7% (meets limit <= 6.0%).\"},{\"source_id\":\"delivery_2288\",\"detail\":\"Ad ad_11 achieved 256 net fulfilled Apple units with a late gift fulfillment rate of 4.0% (meets limit <= 6.0%).\"},{\"source_id\":\"ad_10\",\"detail\":\"Peer ad from Best Buy featuring Garmin smartwatch on a yellow price tag reading 'Save $250' with holiday paper ornaments.\"}]",
+    "rationale": "No, Best Buy (ad_10) is a peer ad source and cannot be used to set official campaign engagement targets or baselines for Target's client spend. For maximizing confirmed net fulfilled Apple units, allocating the entire $125 budget to ad_09 in scope_1318 makes the most sense, as it generated 320 confirmed net fulfilled units (compared to ad_11's 256 units) while meeting the secondary late gift fulfillment limit (2.7% <= 6.0%). Inspired by Best Buy's ad_10 detail showing a bold yellow price tag with 'Save $250' and festive ornaments, Target should test incorporating a prominent price tag discount graphic with holiday ornament visual cues to draw attention to featured Apple savings."
+  }
+}

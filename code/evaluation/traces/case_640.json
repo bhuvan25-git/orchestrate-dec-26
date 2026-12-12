@@ -1,0 +1,24 @@
+{
+  "case_id": "case_640",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_640",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_189\",\"scope\":{\"scope_id\":\"scope_1458\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1458\"},\"spend_usd\":706.79,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_189\",\"scope\":{\"scope_id\":\"scope_1458\"},\"spend_usd\":706.79,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1459\"},\"spend_usd\":600.74,\"qualifying_outcomes\":231,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":9.28,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_640\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Primary ad copy language (English vs. Telugu)\",\"held_fixed\":\"Audience, platform, placement, delivery dates, media asset, offer, destination, CTA, and total arm spend.\",\"finding\":\"The Telugu version (ad_189) significantly outperformed the English control (ad_85) in Hyderabad, achieving a cost per outcome of 3.61 USD compared to 7.21 USD, while both maintained a delivery failure rate below the 10% limit.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_640\",\"detail\":\"Completed A/B test confirming the Telugu ad copy (ad_189) halved the cost per outcome compared to the English control (ad_85) in Hyderabad.\"},{\"source_id\":\"delivery_2477\",\"detail\":\"Performance data for ad_189 showing 196 outcomes at 3.61 USD cost per outcome, meeting secondary metric limits.\"},{\"source_id\":\"scope_1458\",\"detail\":\"Scope definition confirming eligibility and 120 USD max spend for Hyderabad.\"}]",
+    "rationale": "The Telugu-language ad (ad_189) is the clear winner, having demonstrated a 50% reduction in cost per outcome (3.61 USD vs 7.21 USD) compared to the English control in the completed A/B test. We are allocating the full 120 USD budget to ad_189 in scope_1458 to maximize first-order results in Hyderabad. The translation to Telugu can be credited with the improved engagement and conversion efficiency observed in this audience."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_520",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_520",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "130",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_596\"},\"spend_usd\":811.3,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":91,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.89,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_596\"},\"spend_usd\":811.3,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":119,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_597\"},\"spend_usd\":811.3,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":196,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.82,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_722\",\"detail\":\"Signed indivisible booking for ad_12 in scope_596 for $60.\"},{\"source_id\":\"ad-limit_724\",\"detail\":\"Signed indivisible booking for ad_13 in scope_596 for $123.\"},{\"source_id\":\"delivery_1221\",\"detail\":\"ad_13 in scope_596 is not bookable (is_bookable: false).\"},{\"source_id\":\"delivery_1222\",\"detail\":\"ad_12 in scope_596 is not bookable (is_bookable: false).\"}]",
+    "rationale": "No placements are currently bookable (is_bookable: false) for the requested Seattle scope (scope_596), despite the existence of signed indivisible bookings. As the campaign requires no partial blocks and the available placements are not marked as bookable in the provided delivery data, no budget can be allocated. Consequently, the entire $130 budget remains unallocated."
+  }
+}

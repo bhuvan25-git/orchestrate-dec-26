@@ -1,0 +1,24 @@
+{
+  "case_id": "case_507",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-08",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_507",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_586\"},\"allocation_usd\":155.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_586\"},\"spend_usd\":1142.24,\"qualifying_outcomes\":209,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_586\"},\"spend_usd\":1142.24,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":6.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_587\"},\"spend_usd\":1427.91,\"qualifying_outcomes\":275,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":7.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_586\",\"detail\":\"Only scope eligible for additional budget allocation.\"},{\"source_id\":\"delivery_1206\",\"detail\":\"ad_37 in scope_586 has a cost_per_outcome of 5.47 USD, which is lower than ad_38 (7.42 USD) and meets the invalid_estimate_rate limit of 8%.\"},{\"source_id\":\"delivery_1207\",\"detail\":\"ad_38 in scope_586 has a higher cost_per_outcome of 7.42 USD.\"}]",
+    "rationale": "The client is optimizing for the lowest cost per completed eligible trade-in estimate while maintaining an invalid estimate rate of 8% or less. Within the only eligible scope (scope_586), ad_37 performs significantly better with a cost per outcome of 5.47 USD compared to ad_38's 7.42 USD. Both ads meet the secondary metric requirement, so the full 155 USD budget is allocated to ad_37."
+  }
+}

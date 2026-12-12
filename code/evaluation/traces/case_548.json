@@ -1,0 +1,24 @@
+{
+  "case_id": "case_548",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_548",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "145",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_609\"},\"spend_usd\":638.8,\"qualifying_outcomes\":180,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.29,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_609\"},\"spend_usd\":638.8,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_610\"},\"spend_usd\":638.8,\"qualifying_outcomes\":230,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.58,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_609\",\"detail\":\"Only eligible scope for the campaign (US Northeast).\"},{\"source_id\":\"delivery_1242\",\"detail\":\"Placement for ad_113 in scope_609 is not bookable (effective_max_spend_usd is 0.0).\"},{\"source_id\":\"delivery_1243\",\"detail\":\"Placement for ad_114 in scope_609 is not bookable (effective_max_spend_usd is 0.0).\"},{\"source_id\":\"outcome-report_2603\",\"detail\":\"Discrepancy between starter projects created (480) and verified published projects (180) indicates a 62.5% drop-off, likely due to users failing to complete the prescribed workflow or verify the URL.\"}]",
+    "rationale": "The discrepancy between starter projects created and final verified results is driven by a significant drop-off (e.g., 480 created vs. 180 verified for ad_113), suggesting users are initiating projects but failing to complete the specific workflow or URL verification steps. No budget can be allocated because all eligible placements in scope_609 currently have an effective_max_spend_usd of 0.0, rendering them unbookable. The $145 remains unallocated until the campaign scope limits are adjusted to allow further spend."
+  }
+}

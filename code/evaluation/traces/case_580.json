@@ -1,0 +1,24 @@
+{
+  "case_id": "case_580",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_580",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_634\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_634\"},\"spend_usd\":1198.68,\"qualifying_outcomes\":204,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":11.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_634\"},\"spend_usd\":1198.68,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_635\"},\"spend_usd\":1498.32,\"qualifying_outcomes\":276,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_634\",\"detail\":\"Only scope eligible for additional funding.\"},{\"source_id\":\"delivery_1281\",\"detail\":\"Ad ad_81 failed the substitution rate limit (11% > 10%).\"},{\"source_id\":\"delivery_1282\",\"detail\":\"Ad ad_82 met the substitution rate limit (8% <= 10%) and is bookable.\"}]",
+    "rationale": "Ad ad_82 is the only eligible and bookable creative in the available scope (scope_634) that meets the required substitution rate limit of <= 10%. Ad ad_81 was excluded because its substitution rate of 11% exceeds the client's cap. Therefore, the full $160 budget is allocated to ad_82."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_543",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_543",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1003\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1003\"},\"spend_usd\":761.2,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.38,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1003\"},\"spend_usd\":761.2,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.65,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.32,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1004\"},\"spend_usd\":761.2,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":6.9,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1004\"},\"spend_usd\":761.2,\"qualifying_outcomes\":184,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.73,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1005\"},\"spend_usd\":2029.84,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.53,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1005\"},\"spend_usd\":1437.84,\"qualifying_outcomes\":248,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":8.11,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1003\",\"detail\":\"Only scope eligible for budget allocation (confirmed status, is_bookable: true).\"},{\"source_id\":\"delivery_1841\",\"detail\":\"Ad 85 in scope 1003 has a cost_per_outcome of 5.01 USD and meets the secondary metric limit (7.38% failure rate <= 10%).\"},{\"source_id\":\"delivery_1842\",\"detail\":\"Ad 86 in scope 1003 has a higher cost_per_outcome of 8.65 USD compared to Ad 85.\"}]",
+    "rationale": "The entire budget of 120 USD is allocated to ad_85 within scope_1003, as it is the only eligible and bookable placement that provides the most efficient delivery (5.01 USD per outcome) while maintaining a first-order delivery failure rate of 7.38%, well within the 10% limit. Other scopes (1004, 1005) are ineligible for funding. The breakdown by ad variant within the eligible scope confirms ad_85 outperforms ad_86 in cost efficiency."
+  }
+}

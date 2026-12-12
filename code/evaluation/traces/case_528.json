@@ -1,0 +1,24 @@
+{
+  "case_id": "case_528",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_528",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_174\",\"scope\":{\"scope_id\":\"scope_211\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_211\"},\"spend_usd\":486.92,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":9.47,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_174\",\"scope\":{\"scope_id\":\"scope_211\"},\"spend_usd\":486.92,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.85,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_212\"},\"spend_usd\":413.91,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.85,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_528\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line of ad copy\",\"held_fixed\":\"Audience, platform, placement, media asset, offer, body copy, CTA, and spend\",\"finding\":\"Arm B (ad_174) outperformed Arm A (ad_97) with a lower cost per fulfilled first app order (3.31 USD vs 5.80 USD) and a lower 7-day uninstall rate (8.85% vs 9.47%). Both arms met the secondary metric limit of <= 10%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_211\",\"detail\":\"Confirmed scope for Colorado with 130 USD max spend.\"},{\"source_id\":\"ab-test_528\",\"detail\":\"A/B test results showing ad_174 (Arm B) is the superior variant for cost per outcome and uninstall rate.\"},{\"source_id\":\"outcome-report_1360\",\"detail\":\"Performance data for ad_174 confirming 147 outcomes at 3.31 USD CPA.\"},{\"source_id\":\"secondary-report_746\",\"detail\":\"Secondary metric report for ad_174 showing 8.85% uninstall rate, meeting the <10% limit.\"}]",
+    "rationale": "The A/B test (ab-test_528) confirms that ad_174 is the superior creative, achieving a significantly lower cost per fulfilled first app order (3.31 USD) compared to ad_97 (5.80 USD), while maintaining a 7-day uninstall rate of 8.85%, which is well within the 10% limit. As ad_174 is eligible and bookable in Colorado (scope_211), the full remaining budget of 130 USD is allocated to this variant to maximize outcomes."
+  }
+}

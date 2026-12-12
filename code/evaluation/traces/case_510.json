@@ -1,0 +1,24 @@
+{
+  "case_id": "case_510",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_510",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_590\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_590\"},\"spend_usd\":272.1,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":11.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_590\"},\"spend_usd\":272.1,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_591\"},\"spend_usd\":340.14,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_590\",\"detail\":\"Only scope eligible for funding in Texas.\"},{\"source_id\":\"delivery_1212\",\"detail\":\"Ad ad_131 in scope_590 failed the secondary metric limit (11% > 10%).\"},{\"source_id\":\"delivery_1213\",\"detail\":\"Ad ad_132 in scope_590 is bookable and meets the secondary metric limit (8% <= 10%).\"}]",
+    "rationale": "Ad ad_132 is the only qualifying placement in the eligible scope (scope_590) that meets the secondary metric requirement of a <10% failure rate. Ad ad_131 was excluded due to failing the secondary metric limit (11%). Therefore, the entire $120 budget is allocated to ad_132."
+  }
+}

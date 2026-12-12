@@ -1,0 +1,24 @@
+{
+  "case_id": "case_635",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_635",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_654\"},\"allocation_usd\":23.06}]",
+    "unallocated_budget_usd": "106.94",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_654\"},\"spend_usd\":106.94,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":10.53,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_654\"},\"spend_usd\":106.94,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":9.82,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_139\",\"ad_187\"],\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"cta\"],\"decision_rule\":\"Compare cost_per_outcome to determine if explicit verification instructions in ad copy improve conversion rates.\",\"estimated_cost_usd\":130.0,\"available_for_test_usd\":106.94,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_654\",\"detail\":\"Scope 654 has a max spend of 130 USD.\"},{\"source_id\":\"delivery_1312\",\"detail\":\"ad_139 is the top performer with a cost_per_outcome of 5.09 USD and 21 confirmed outcomes.\"},{\"source_id\":\"delivery_1313\",\"detail\":\"ad_140 has a cost_per_outcome of 8.91 USD and is capped at 65 USD.\"}]",
+    "rationale": "We are allocating the remaining 23.06 USD of the 130 USD scope limit to ad_139, which is the highest-performing variant (5.09 USD cost_per_outcome). Ad_140 is excluded from further funding as it has already reached its 65 USD ad-level cap. The remaining 106.94 USD is unallocated because the scope limit of 130 USD has been reached. A test between ad_139 and ad_187 is proposed to optimize copy, but it cannot be funded today as the available budget is below the required testing threshold."
+  }
+}

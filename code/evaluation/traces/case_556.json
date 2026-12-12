@@ -1,0 +1,24 @@
+{
+  "case_id": "case_556",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-12",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_556",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1015\"},\"allocation_usd\":72.0},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1016\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "38",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1015\"},\"spend_usd\":369.32,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":8.06,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1015\"},\"spend_usd\":369.32,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":8.51,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1016\"},\"spend_usd\":392.44,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1861\",\"detail\":\"ad_28 in scope_1015 has the lowest cost_per_outcome (4.20 USD) and meets the transfer failure rate limit.\"},{\"source_id\":\"delivery_1863\",\"detail\":\"ad_29 in scope_1016 is the only bookable placement for the Houston scope and meets the transfer failure rate limit.\"},{\"source_id\":\"ad-limit_426\",\"detail\":\"Max spend for ad_28 in scope_1015 is 72.00 USD.\"},{\"source_id\":\"scope_1016\",\"detail\":\"Max spend for scope_1016 is 35.00 USD.\"}]",
+    "rationale": "I have allocated the full available capacity to the best-performing placements. Ad_28 in scope_1015 is the most efficient (4.20 USD/outcome) and is funded to its 72.00 USD limit. Ad_29 in scope_1016 is the only eligible placement for the Houston market and is funded to its 35.00 USD limit. The remaining 38.00 USD of the 145.00 USD budget is unallocated because all bookable placements have reached their effective maximum spend limits."
+  }
+}

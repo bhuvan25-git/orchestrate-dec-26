@@ -1,0 +1,24 @@
+{
+  "case_id": "case_534",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_534",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1331\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1331\"},\"spend_usd\":678.9,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1331\"},\"spend_usd\":678.9,\"qualifying_outcomes\":70,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1332\"},\"spend_usd\":799.6,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1330\"},\"spend_usd\":641.2,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1331\",\"detail\":\"Only eligible scope for current campaign; max spend is 120 USD.\"},{\"source_id\":\"delivery_2305\",\"detail\":\"Ad 131 in scope 1331 has a lower cost per outcome (7.54 USD) compared to Ad 132 (9.70 USD) and meets the secondary metric limit.\"},{\"source_id\":\"delivery_2308\",\"detail\":\"Reference delivery 2308 shows no outcomes and unavailable metrics, making it an unsuitable benchmark.\"}]",
+    "rationale": "The past campaign report (delivery 2308) is not a usable benchmark as it lacks outcome data and performance metrics. Within the current eligible scope (scope 1331), Ad 131 is the most efficient performer with a cost per outcome of 7.54 USD, compared to 9.70 USD for Ad 132. I have allocated the full 120 USD budget to Ad 131 in scope 1331 to maximize outcomes."
+  }
+}

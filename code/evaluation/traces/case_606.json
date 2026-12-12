@@ -1,0 +1,24 @@
+{
+  "case_id": "case_606",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_606",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1364\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1364\"},\"spend_usd\":1320.5,\"qualifying_outcomes\":180,\"primary\":{\"name\":\"net_value\",\"value\":3359.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.44,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1364\"},\"spend_usd\":1320.5,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"net_value\",\"value\":2319.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.52,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1365\"},\"spend_usd\":1555.2,\"qualifying_outcomes\":280,\"primary\":{\"name\":\"net_value\",\"value\":5724.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.51,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1363\"},\"spend_usd\":1247.2,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"net_value\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1364\",\"detail\":\"Only scope eligible for funding with a max spend of 125 USD.\"},{\"source_id\":\"delivery_2349\",\"detail\":\"Ad 50 in scope 1364 shows superior net value (3359.5 USD) compared to Ad 51 (2319.5 USD) and meets the secondary metric limit.\"},{\"source_id\":\"delivery_2352\",\"detail\":\"Reference delivery 2352 is ineligible for funding (scope_eligible: false) and lacks outcome data, making it an unsuitable benchmark.\"}]",
+    "rationale": "The past campaign report (delivery_2352) is not a usable benchmark as it lacks outcome data and is ineligible for current funding. Within the eligible scope (scope_1364), Ad 50 is the clear choice, delivering a net value of 3359.5 USD compared to Ad 51's 2319.5 USD, while maintaining a late gift delivery rate of 4.44%, well within the 8% limit. The full 125 USD budget is allocated to Ad 50 to maximize net contribution."
+  }
+}

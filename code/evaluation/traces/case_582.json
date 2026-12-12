@@ -1,0 +1,24 @@
+{
+  "case_id": "case_582",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_582",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1347\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1347\"},\"spend_usd\":337.76,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.5,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1348\"},\"spend_usd\":337.76,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1349\"},\"spend_usd\":397.84,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.5,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1346\"},\"spend_usd\":319.0,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2328\",\"detail\":\"Confirmed performance for ad_72 in scope_1347: 5.63 USD cost_per_outcome, 7.5% invalid_campaign_code_rate (meets limit).\"},{\"source_id\":\"delivery_2329\",\"detail\":\"Confirmed performance for ad_71 in scope_1348: 7.68 USD cost_per_outcome, 7.69% invalid_campaign_code_rate (meets limit).\"},{\"source_id\":\"delivery_2330\",\"detail\":\"Historical performance in scope_1349 (3.98 USD cost_per_outcome) is not eligible for current funding.\"},{\"source_id\":\"delivery_2331\",\"detail\":\"Reference delivery_2331 shows unavailable metrics and is not eligible for funding.\"}]",
+    "rationale": "The past campaign report (delivery_2330) provides a strong benchmark (3.98 USD cost_per_outcome), but it is not currently eligible for funding. For the active campaign, scope_1347 (Parbhani) is the most efficient eligible placement with a cost_per_outcome of 5.63 USD, compared to 7.68 USD in scope_1348 (Nashik). Therefore, the entire 150 USD budget is allocated to ad_72 in scope_1347 to maximize outcomes."
+  }
+}

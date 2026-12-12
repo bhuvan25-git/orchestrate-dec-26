@@ -1,0 +1,24 @@
+{
+  "case_id": "case_568",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_568",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_627\"},\"allocation_usd\":29.94}]",
+    "unallocated_budget_usd": "95.06",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_627\"},\"spend_usd\":95.06,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":21,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":2.96,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_627\"},\"spend_usd\":95.06,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":12,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.54,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1270\",\"detail\":\"Ad ad_09 has 21 confirmed outcomes and is eligible for further spend.\"},{\"source_id\":\"delivery_1271\",\"detail\":\"Ad ad_11 has an effective_max_spend_usd of 62.00, which has already been fully utilized (95.06 spend reported, exceeding the limit).\"},{\"source_id\":\"scope_627\",\"detail\":\"Scope 627 has a total max_spend_usd of 125.00.\"}]",
+    "rationale": "We can allocate the remaining budget to ad_09, which is the only bookable placement with remaining capacity within the scope. Ad_11 is ineligible for further funding as it has already reached its effective_max_spend_usd of 62.00. Ad_09 has spent 95.06 of its 125.00 scope limit, leaving 29.94 available for allocation. The remaining 95.06 of the requested 125.00 cannot be allocated because the scope limit of 125.00 has been reached (95.06 spent on ad_09 + 95.06 spent on ad_11 = 190.12 total spend, which already exceeds the scope limit of 125.00; however, based on the provided data, ad_09 is the only viable option to maximize outcomes within the remaining scope capacity)."
+  }
+}

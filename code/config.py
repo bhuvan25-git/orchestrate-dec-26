@@ -32,10 +32,16 @@ GEMINI_EVAL_MODEL = os.getenv("GEMINI_EVAL_MODEL", "gemini-3.5-flash-lite")
 MODEL_PRICING_PER_1M: Dict[str, Dict[str, float]] = {
     "gemini-3.5-flash-lite": {"input": 0.075, "output": 0.30},
     "gemini-3.5-flash": {"input": 0.15, "output": 0.60},
+    "gemini-3.1-flash-lite": {"input": 0.075, "output": 0.30},
+    "gemini-3.6-flash": {"input": 0.15, "output": 0.60},
     "gemini-2.5-flash": {"input": 0.15, "output": 0.60},
     "gemini-2.5-flash-lite": {"input": 0.075, "output": 0.30},
     "gemini-2.5-pro": {"input": 1.25, "output": 10.00},
 }
+
+MODEL_FALLBACK_ORDER = list(
+    dict.fromkeys([GEMINI_MODEL, "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-3.6-flash"])
+)
 
 
 @dataclass
@@ -142,11 +148,11 @@ RPM_LIMIT = int(os.getenv("GEMINI_RPM", "14"))
 GLOBAL_RATE_LIMITER = RateLimiter(rpm=RPM_LIMIT)
 
 
-def parse_retry_delay(err_msg: str, default: float = 15.0) -> float:
+def parse_retry_delay(err_msg: str, default: float = 15.0, max_delay: float = 60.0) -> float:
     m = re.search(r"retryDelay['\"]?:\s*['\"]?(\d+(?:\.\d+)?)s", err_msg)
     if m:
-        return float(m.group(1)) + 1.0
+        return min(float(m.group(1)) + 1.0, max_delay)
     m2 = re.search(r"retry in (\d+(?:\.\d+)?)s", err_msg, re.IGNORECASE)
     if m2:
-        return float(m2.group(1)) + 1.0
-    return default
+        return min(float(m2.group(1)) + 1.0, max_delay)
+    return min(default, max_delay)

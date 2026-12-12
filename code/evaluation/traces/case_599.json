@@ -1,0 +1,24 @@
+{
+  "case_id": "case_599",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_599",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1358\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1358\"},\"spend_usd\":581.98,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.68,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1358\"},\"spend_usd\":581.98,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":8.2,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_59\",\"scope\":{\"scope_id\":\"scope_1359\"},\"spend_usd\":614.25,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":10.19,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_61\",\"recommendation\":\"Update the ad copy to remove the 'Scheduling checklist' line to comply with the placement approval requirement of 'no checklist'. Ensure the copy focuses on 'calendar-first' text as requested.\",\"reference\":\"ad_61 currently contains 'Scheduling checklist' in the ad_copy. The requirement is 'calendar-first text proof with no checklist'.\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1358\",\"detail\":\"Only scope eligible for funding with a max spend of 135 USD.\"},{\"source_id\":\"delivery_2343\",\"detail\":\"ad_61 is bookable, meets the secondary metric limit (8.2% < 12%), and has a confirmed primary metric of 5.54 USD.\"},{\"source_id\":\"delivery_2342\",\"detail\":\"ad_58 is also bookable but has a higher failure rate (9.68%) compared to ad_61 (8.2%).\"}]",
+    "rationale": "We are allocating the full 135 USD budget to ad_61 within scope_1358 because it is the best-performing eligible ad, meeting the secondary metric limit with a lower failure rate (8.2%) than ad_58 (9.68%). To meet the placement approval requirements, the 'Scheduling checklist' line must be removed from the ad copy, leaving only the calendar-first text. The instruction should point to the preview and both publishing statuses as requested."
+  }
+}

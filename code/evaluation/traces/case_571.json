@@ -1,0 +1,24 @@
+{
+  "case_id": "case_571",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_571",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "135",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_628\"},\"spend_usd\":444.6,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":5.97,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_628\"},\"spend_usd\":528.0,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":6.06,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_629\"},\"spend_usd\":222.3,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":18.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":4.92,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_21_original\",\"ad_21_new_creative\"],\"varied\":[\"creative_media\"],\"held_fixed\":[\"audience\",\"region\",\"platform\"],\"decision_rule\":\"Compare cost_per_outcome for confirmed_eligible_gift_claim; proceed with the variant that demonstrates a lower cost per outcome while maintaining a rejected_eligible_area_claim_rate <= 8%.\",\"estimated_cost_usd\":135,\"available_for_test_usd\":135,\"fits_budget\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"outcome-report_2674\",\"detail\":\"ad_21 in scope_628 has 0 confirmed_eligible_gift_claims.\"},{\"source_id\":\"delivery_1272\",\"detail\":\"ad_21 in scope_628 is not bookable (effective_max_spend_usd is 0).\"},{\"source_id\":\"delivery_1273\",\"detail\":\"ad_23 in scope_628 is not bookable (effective_max_spend_usd is 0).\"},{\"source_id\":\"delivery_1274\",\"detail\":\"ad_21 in scope_629 is not scope_eligible.\"}]",
+    "rationale": "No placements are currently bookable as all eligible scopes have reached their effective spending limits or are ineligible. Since ad_21 has a settled count of zero confirmed claims in scope_628, I am proposing a creative test for this variant using the remaining budget to optimize performance before the 20 December deadline. No budget can be allocated to live placements at this time."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_590",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_590",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_640\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_640\"},\"spend_usd\":397.12,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.96,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_640\"},\"spend_usd\":397.12,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_641\"},\"spend_usd\":496.4,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_640\",\"detail\":\"Scope 640 is the only eligible scope for campaign 28.\"},{\"source_id\":\"delivery_1290\",\"detail\":\"Ad 131 in scope 640 has a cost_per_outcome of 4.96 USD and meets the failure rate limit (10.0% <= 10%).\"},{\"source_id\":\"delivery_1291\",\"detail\":\"Ad 132 in scope 640 has a higher cost_per_outcome of 6.62 USD.\"}]",
+    "rationale": "Ad 131 is the most efficient performer in the only eligible scope (scope_640), with a cost per verified first campaign published of 4.96 USD compared to 6.62 USD for ad 132. Both ads meet the secondary metric requirement of a failure rate <= 10%. Therefore, the entire 120 USD budget is allocated to ad 131."
+  }
+}

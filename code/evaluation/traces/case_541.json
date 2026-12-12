@@ -1,0 +1,24 @@
+{
+  "case_id": "case_541",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_541",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_250\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_250\"},\"spend_usd\":425.85,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":10.87,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_187\",\"scope\":{\"scope_id\":\"scope_250\"},\"spend_usd\":255.5,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":11.11,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_187\",\"scope\":{\"scope_id\":\"scope_252\"},\"spend_usd\":170.35,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":1.89,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":9.8,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_251\"},\"spend_usd\":362.05,\"qualifying_outcomes\":145,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":11.3,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_541\",\"arms\":[\"ad_139\",\"ad_187\"],\"varied\":\"Opening line in caption\",\"held_fixed\":\"Media, body copy, CTA, market, channel, and delivery dates\",\"finding\":\"The incumbent (ad_139) achieved a lower cost per outcome ($6.55) compared to the treatment (ad_187, $8.52). Both variants met the secondary metric limit (<12% failure rate). The treatment's attempt to emphasize verification did not improve performance.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_139 (Control)\",\"ad_202 (New Test)\"],\"varied\":\"Opening line\",\"held_fixed\":\"Media, CTA, and target audience\",\"decision_rule\":\"If ad_202 (which integrates the verification instruction more naturally into the body) achieves a lower cost per outcome than ad_139 while maintaining a failure rate <12%, it will replace the incumbent.\",\"estimated_cost_usd\":130,\"available_for_test_usd\":130,\"fits_budget\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_541\",\"detail\":\"Comparison of ad_139 and ad_187 performance in scope_250.\"},{\"source_id\":\"delivery_711\",\"detail\":\"Performance data for ad_139 showing $6.55 cost per outcome.\"},{\"source_id\":\"delivery_712\",\"detail\":\"Performance data for ad_187 showing $8.52 cost per outcome.\"}]",
+    "rationale": "The opening-line experiment (ad_139 vs. ad_187) showed that the incumbent (ad_139) is more efficient, with a cost per outcome of $6.55 versus $8.52 for the treatment. Since the evidence is inconclusive regarding whether the explicit verification instruction improves outcomes (it actually increased costs), I recommend testing a more integrated approach (ad_202) in the next cycle. The full remaining budget of $130 is allocated to the incumbent (ad_139) to maximize current verified completions while the new test is prepared."
+  }
+}

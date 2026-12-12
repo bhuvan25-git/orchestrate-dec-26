@@ -1,0 +1,24 @@
+{
+  "case_id": "case_503",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_503",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_186\",\"scope\":{\"scope_id\":\"scope_246\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_246\"},\"spend_usd\":324.68,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.68,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_186\",\"scope\":{\"scope_id\":\"scope_246\"},\"spend_usd\":324.68,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":11.46,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_247\"},\"spend_usd\":276.0,\"qualifying_outcomes\":124,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":11.2,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_186\",\"target_scope_id\":\"scope_246\",\"change_type\":\"copy\",\"reference\":\"Run the starter tests before submitting your first agent-change review.\",\"source_id\":\"ad_186\",\"recommendation\":\"Maintain and expand the opening copy line encouraging developers to run starter tests before submitting reviews, as demonstrated by ad_186's performance.\"}]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_503\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Added opening copy line ('Run the starter tests before submitting your first agent-change review.') and changed CTA from 'Open the starter exercise' to 'Learn More'.\",\"held_fixed\":\"Audience eligibility, platform and placement (LinkedIn feed), delivery dates (2026-08-03), media asset, offer, original body copy, and arm spend ($324.68 each).\",\"finding\":\"Arm B (ad_186) achieved 104 qualifying outcomes at a cost per outcome of $3.12, outperforming Arm A (ad_135) which achieved 48 outcomes at $6.76 per outcome ($3.64 CPO reduction). Both arms met the secondary metric limit of <= 12.0% first exercise test failure rate (Arm A: 10.68%, Arm B: 11.46%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_503\",\"detail\":\"Campaign case details and objective targeting cost per outcome for first submitted review of passing agent change.\"},{\"source_id\":\"ab-test_503\",\"detail\":\"A/B test comparing control ad_135 against treatment ad_186 in Northeast.\"},{\"source_id\":\"scope_246\",\"detail\":\"Eligible scope for US Northeast developers on LinkedIn feed with max spend of $125.00.\"},{\"source_id\":\"scope_247\",\"detail\":\"Ineligible scope for US West Coast developers (scope_eligible = false).\"},{\"source_id\":\"delivery_705\",\"detail\":\"Delivery data for ad_186 showing 104 qualifying outcomes, $3.12 CPO, and 11.46% secondary test failure rate.\"},{\"source_id\":\"delivery_704\",\"detail\":\"Delivery data for ad_135 showing 48 qualifying outcomes, $6.76 CPO, and 10.68% secondary test failure rate.\"}]",
+    "rationale": "In ab-test_503, treatment ad_186 (which added the opening line 'Run the starter tests before submitting your first agent-change review.' and updated the CTA to 'Learn More') reduced cost per outcome from $6.76 to $3.12 (a 53.8% reduction) and increased qualifying reviews from 48 to 104 compared to control ad_135, while maintaining a compliant 11.46% test failure rate (<=12%). We can claim ad_186 significantly improved review conversions, though isolating the headline copy from the CTA change requires further testing. We repeat this winning strategy by allocating the full $125 budget to ad_186 in eligible scope_246 (US Northeast), while scope_247 (West Coast) remains ineligible for funding."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_577",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_577",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_630\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_630\"},\"spend_usd\":1191.36,\"qualifying_outcomes\":228,\"primary\":{\"name\":\"net_value\",\"value\":4736.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_630\"},\"spend_usd\":1191.36,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"net_value\",\"value\":3176.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_631\"},\"spend_usd\":1489.2,\"qualifying_outcomes\":300,\"primary\":{\"name\":\"net_value\",\"value\":6310.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":7.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_630\",\"detail\":\"Scope 630 is the only eligible scope for the remaining budget.\"},{\"source_id\":\"delivery_1275\",\"detail\":\"Ad 50 in scope 630 is not bookable because its late gift delivery rate (9%) exceeds the 8% limit.\"},{\"source_id\":\"delivery_1276\",\"detail\":\"Ad 51 in scope 630 is bookable, meets the late gift delivery rate limit (6%), and is the only eligible placement for the remaining budget.\"}]",
+    "rationale": "Ad 51 is the only placement in the eligible scope (scope 630) that meets the secondary metric requirement of a late gift delivery rate <= 8%. Ad 50 was excluded due to a 9% late delivery rate. Therefore, the full $125 budget is allocated to ad 51."
+  }
+}

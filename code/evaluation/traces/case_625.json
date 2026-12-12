@@ -1,0 +1,24 @@
+{
+  "case_id": "case_625",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_625",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1375\"},\"allocation_usd\":128.0}]",
+    "unallocated_budget_usd": "27",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1375\"},\"spend_usd\":376.3,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":14.0,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1375\"},\"spend_usd\":376.3,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":14.29,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_169\",\"scope\":{\"scope_id\":\"scope_1376\"},\"spend_usd\":425.55,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":16.04,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1375\",\"detail\":\"Only scope eligible for booking in Greater London.\"},{\"source_id\":\"ad-limit_692\",\"detail\":\"Ad 76 is bookable and meets the requirement to show the E-Tech Electric trim in the artwork (confirmed via media inspection of kangoo-electric-test-drive-958576530566999.jpg).\"},{\"source_id\":\"ad-limit_695\",\"detail\":\"Ad 75 is excluded because the artwork (discover-kangoo-28046608111677272.jpg) does not show the E-Tech Electric trim, failing the sign-off condition.\"}]",
+    "rationale": "Ad 76 is the only eligible unit that meets the strict requirement to display the 'E-Tech Electric' trim in the artwork, as verified by the media inspection of 'kangoo-electric-test-drive-958576530566999.jpg'. Ad 75 was excluded because its artwork only displays 'KANGOO VAN'. I have allocated the maximum allowed spend of 128 USD to Ad 76. The remaining 27 USD is unallocated because no other eligible, bookable units meet the specific trim-display criteria required for this dealer-calendar placement."
+  }
+}

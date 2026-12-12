@@ -1,0 +1,24 @@
+{
+  "case_id": "case_604",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_604",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "150",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_643\"},\"spend_usd\":165.21,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_644\"},\"spend_usd\":165.21,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_645\"},\"spend_usd\":165.21,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.07,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_643\",\"detail\":\"Scope for Parbhani is eligible but has reached its max_spend_usd limit.\"},{\"source_id\":\"scope_644\",\"detail\":\"Scope for Nashik is eligible but has a max_spend_usd of 0, making it not bookable.\"},{\"source_id\":\"scope_645\",\"detail\":\"Scope for nonparticipating parlour catchment is not eligible.\"},{\"source_id\":\"outcome-report_2722\",\"detail\":\"Discrepancy between parlour_directions_tap (200) and verified_eligible_in_store_purchase (30) in Parbhani indicates high drop-off between intent and conversion.\"}]",
+    "rationale": "The discrepancy between parlour direction taps and verified purchases is likely due to high user drop-off between digital intent and physical store conversion, as evidenced by the funnel reports. No budget can be allocated because all eligible scopes (Parbhani) have reached their maximum spend limits, and the Nashik scope is currently not bookable (max_spend_usd is 0). Consequently, the entire $150 remains unallocated."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_545",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_545",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "130",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_608\"},\"spend_usd\":118.68,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_608\"},\"spend_usd\":118.68,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.95,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1241\",\"detail\":\"Ad ad_98 is the only bookable placement, but it has reached its effective_max_spend_usd of 65.0 USD.\"},{\"source_id\":\"delivery_1240\",\"detail\":\"Ad ad_97 is not bookable (is_bookable: false) and has a pending primary metric.\"},{\"source_id\":\"ad-limit_119\",\"detail\":\"Ad ad_98 is capped at 65.0 USD, which has already been fully utilized.\"}]",
+    "rationale": "We cannot commit the requested $130 today. The only bookable placement, ad_98, has reached its effective maximum spend limit of $65.00. Ad_97 is not bookable and has a pending primary metric, failing the requirement for 9 confirmed outcomes before funding unproven options. Consequently, the entire $130 remains unallocated."
+  }
+}

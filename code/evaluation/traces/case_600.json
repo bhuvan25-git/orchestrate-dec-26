@@ -1,0 +1,24 @@
+{
+  "case_id": "case_600",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_600",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1445\"},\"allocation_usd\":50.0},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1446\"},\"allocation_usd\":0.0}]",
+    "unallocated_budget_usd": "90",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1445\"},\"spend_usd\":983.58,\"qualifying_outcomes\":325,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":2.8,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1446\"},\"spend_usd\":983.58,\"qualifying_outcomes\":234,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":2.65,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_164\",\"scope\":{\"scope_id\":\"scope_1445\"},\"spend_usd\":983.58,\"qualifying_outcomes\":429,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.57,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"recommendation\":\"Propose an A/B test comparing the current 'Battle Royale' creative (ad_63) against a new variant that explicitly walks through the first app session steps, as requested. This addresses the hypothesis that plain explanations improve conversion.\",\"reference\":\"The current ad_63 uses the copy: 'Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.' The proposed test should contrast this with a variant that provides a step-by-step guide to the first session.\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current Battle Royale Creative\",\"Plain-Language First Session Walkthrough\"],\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"cta\",\"audience\",\"platform\"],\"decision_rule\":\"The variant with the lower cost per eligible first app open (primary) while maintaining an install eligibility rejection rate <= 5% (secondary) will be declared the winner.\",\"estimated_cost_usd\":100.0,\"available_for_test_usd\":300.0,\"fits_budget\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1445\",\"detail\":\"Scope 1445 is eligible and has an effective max spend of 50.0 USD for ad_63.\"},{\"source_id\":\"scope_1446\",\"detail\":\"Scope 1446 is eligible but has an effective max spend of 0.0 USD, making it ineligible for current funding.\"},{\"source_id\":\"ad-limit_610\",\"detail\":\"Ad 63 is limited to 50.0 USD.\"},{\"source_id\":\"ad-limit_611\",\"detail\":\"Ad 64 is limited to 0.0 USD.\"},{\"source_id\":\"outcome-report_5148\",\"detail\":\"Ad 63 has a confirmed cost per outcome of 3.03 USD.\"}]",
+    "rationale": "I have allocated the full 50.0 USD available for the only bookable placement (ad_63 in scope_1445). Ad 64 in scope_1446 is not bookable due to a 0.0 USD effective max spend. The remaining 90.0 USD of the 140.0 USD budget is unallocated because no other placements are currently bookable. The proposed creative test is recommended to address the user's question regarding plain-language explanations, but it does not affect today's spend as it is currently awaiting approval."
+  }
+}

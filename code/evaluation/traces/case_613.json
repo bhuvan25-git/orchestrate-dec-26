@@ -1,0 +1,24 @@
+{
+  "case_id": "case_613",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-07",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_613",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_180\",\"scope\":{\"scope_id\":\"scope_225\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_225\"},\"spend_usd\":783.37,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":8.8,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_180\",\"scope\":{\"scope_id\":\"scope_225\"},\"spend_usd\":783.37,\"qualifying_outcomes\":175,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":9.38,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_226\"},\"spend_usd\":665.84,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":8.62,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_613\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_copy\",\"cta\"],\"held_fixed\":[\"audience\",\"platform\",\"placement\",\"media_asset\"],\"finding\":\"The treatment (ad_180) significantly outperformed the control (ad_113), achieving a cost per verified first published project of 4.48 USD compared to 10.17 USD, while maintaining a secondary failure rate of 9.38% (within the 10% limit).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_613\",\"detail\":\"Completed A/B test comparing ad_113 and ad_180 in scope_225.\"},{\"source_id\":\"delivery_673\",\"detail\":\"Performance data for ad_180 showing 175 outcomes at 4.48 USD cost per outcome.\"},{\"source_id\":\"scope_225\",\"detail\":\"Scope eligibility and max spend limit of 145 USD.\"}]",
+    "rationale": "The account team can claim that adding a clear instructional opening line ('Run the required workflow before publishing your first project.') and a 'Learn More' CTA significantly improved conversion efficiency. This edit reduced the cost per verified first published project from 10.17 USD to 4.48 USD. We are allocating the full 145 USD budget to ad_180 in scope_225, as it is the highest-performing eligible placement."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_526",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_526",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_990\"},\"allocation_usd\":65.0},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_991\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "30",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_990\"},\"spend_usd\":903.87,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.91,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_990\"},\"spend_usd\":903.87,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_991\"},\"spend_usd\":960.41,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":17.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"comp_990_97_vs_98\",\"arms\":[\"ad_97\",\"ad_98\"],\"varied\":[\"creative_copy_and_visual\"],\"held_fixed\":[\"scope_990\"],\"finding\":\"In scope_990, ad_97 significantly outperformed ad_98 with a cost_per_outcome of 5.87 USD vs 10.27 USD, while maintaining a lower 7-day uninstall rate (5.88% vs 7.91%). Both variants met the secondary metric limit.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1822\",\"detail\":\"ad_97 in scope_990 shows the lowest cost_per_outcome (5.87 USD) and meets the secondary metric limit.\"},{\"source_id\":\"delivery_1823\",\"detail\":\"ad_98 in scope_991 is the only bookable placement for that scope, meeting the secondary metric limit.\"},{\"source_id\":\"ad-limit_407\",\"detail\":\"Confirms max_spend_usd of 65.0 for ad_97 in scope_990.\"}]",
+    "rationale": "Based on performance data, ad_97 is the most efficient creative for scope_990 (Colorado), achieving a cost per fulfilled first app order of 5.87 USD. I have allocated the full 65.00 USD capacity to ad_97 in scope_990. For scope_991 (Texas), ad_98 is the only bookable placement and has been funded up to its 35.00 USD limit. The remaining 30.00 USD of the 130.00 USD budget is unallocated as there are no further bookable placements available within the approved scopes."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_628",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_628",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1449\"},\"allocation_usd\":60.0},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1450\"},\"allocation_usd\":90.0}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1449\"},\"spend_usd\":898.9,\"qualifying_outcomes\":230,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1450\"},\"spend_usd\":898.9,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.89,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_84\",\"scope\":{\"scope_id\":\"scope_1449\"},\"spend_usd\":898.9,\"qualifying_outcomes\":310,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":14.95,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"arms\":[\"ZIP-check-first\",\"Basket-first\"],\"varied\":\"Order of operations in ad copy/creative flow\",\"held_fixed\":\"Targeting, offer, and creative assets\",\"decision_rule\":\"Compare cost per fulfilled first grocery order and substitution rate; proceed with the variant that maintains a substitution rate <= 10% while minimizing cost.\",\"estimated_cost_usd\":160.0,\"available_for_test_usd\":160.0,\"fits_budget\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1449\",\"detail\":\"Eligible scope for Atlanta with $160 max spend.\"},{\"source_id\":\"scope_1450\",\"detail\":\"Eligible scope for Chicago with $100 max spend.\"},{\"source_id\":\"ad-limit_618\",\"detail\":\"Limits ad_81 to $60.00.\"},{\"source_id\":\"ad-limit_619\",\"detail\":\"Limits ad_82 to $90.00.\"},{\"source_id\":\"outcome-report_5160\",\"detail\":\"ad_81 performance: $3.91 cost per outcome, meets substitution limit.\"},{\"source_id\":\"outcome-report_5162\",\"detail\":\"ad_82 performance: $5.62 cost per outcome, meets substitution limit.\"},{\"source_id\":\"outcome-report_5164\",\"detail\":\"ad_84 excluded due to substitution rate (14.95%) exceeding 10% limit.\"}]",
+    "rationale": "I have allocated the full available capacity for the two qualifying ads: $60 to ad_81 (Atlanta) and $90 to ad_82 (Chicago), totaling $150. The remaining $10 is unallocated because no other placements are currently bookable. Ad_84 was excluded because its substitution rate of 14.95% exceeds the 10% limit. The proposed creative test regarding ZIP availability check placement is a valid strategic inquiry; it should not affect today's spend as it is currently awaiting approval and requires a controlled test environment to measure impact on the substitution rate."
+  }
+}

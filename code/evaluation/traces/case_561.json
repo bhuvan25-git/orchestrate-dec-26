@@ -1,0 +1,24 @@
+{
+  "case_id": "case_561",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_561",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "145",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_187\"},\"spend_usd\":641.41,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":7.29,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_166\",\"scope\":{\"scope_id\":\"scope_187\"},\"spend_usd\":641.41,\"qualifying_outcomes\":161,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":null}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_188\"},\"spend_usd\":545.16,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.54,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_561\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line of ad copy\",\"held_fixed\":\"Audience, platform, placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\",\"finding\":\"Arm B (ad_166) achieved a lower cost per outcome (3.98 USD) compared to Arm A (ad_67, 6.54 USD). However, the secondary metric (stock_related_cancellation_rate) for Arm B is currently pending (settles 2026-12-23), so it cannot be confirmed as meeting the limit of <= 8%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_561\",\"detail\":\"A/B test comparing ad_67 (control) and ad_166 (treatment) in Greater London.\"},{\"source_id\":\"delivery_615\",\"detail\":\"Performance data for ad_166 shows a pending secondary metric status, preventing immediate rollout.\"},{\"source_id\":\"secondary-report_707\",\"detail\":\"Secondary metric for ad_166 is pending with a settlement date of 2026-12-23.\"}]",
+    "rationale": "The team cannot apply the proposed creative edit (ad_166) in Greater London yet because its secondary metric (stock_related_cancellation_rate) is currently pending and will not settle until 2026-12-23, which is after the decision deadline of 2026-12-22. Consequently, no budget can be allocated to this placement today as it does not meet the eligibility requirement of having a confirmed secondary metric that meets the limit. The budget remains unallocated."
+  }
+}

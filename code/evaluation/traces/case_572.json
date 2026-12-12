@@ -1,0 +1,24 @@
+{
+  "case_id": "case_572",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_572",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1337\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1337\"},\"spend_usd\":457.8,\"qualifying_outcomes\":54,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.84,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1337\"},\"spend_usd\":457.8,\"qualifying_outcomes\":54,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":6.35,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_134\",\"scope\":{\"scope_id\":\"scope_1338\"},\"spend_usd\":557.58,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.75,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_184\",\"recommendation\":\"Update the ad copy to prioritize the high-level benefit before the sandbox walkthrough steps. The current copy ('Create a draft in the sandbox, then publish your first test campaign. New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.') should be reordered to lead with the value proposition of driving revenue or avoiding 'bull$pend' before detailing the sandbox process.\",\"reference\":\"ad_184 copy: 'Create a draft in the sandbox, then publish your first test campaign. New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.'\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1337\",\"detail\":\"Only scope_1337 is eligible for funding (Texas). scope_1338 (New York) is ineligible.\"},{\"source_id\":\"delivery_2316\",\"detail\":\"ad_132 is the best performing eligible ad in scope_1337 with a lower failure rate (6.35%) compared to ad_131 (7.84%), while maintaining the same cost per outcome.\"},{\"source_id\":\"campaign_28\",\"detail\":\"The campaign requires the creative to use the sandbox publish walkthrough copy.\"}]",
+    "rationale": "Ad 132 is the optimal choice for the Texas scope (scope_1337) as it shares the same cost per outcome as ad 131 but demonstrates a superior secondary metric (6.35% failure rate vs 7.84%). I have allocated the full $120 budget to ad 132. Regarding the creative, the draft-to-publish walkthrough should follow the high-level benefit to improve engagement; ad 184 is recommended for this adjustment. No other placements are eligible for funding."
+  }
+}

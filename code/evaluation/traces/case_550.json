@@ -1,0 +1,24 @@
+{
+  "case_id": "case_550",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_550",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_145\",\"scope\":{\"scope_id\":\"scope_131\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_131\"},\"spend_usd\":864.64,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":91,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":5.49,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_145\",\"scope\":{\"scope_id\":\"scope_131\"},\"spend_usd\":864.64,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":154,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":5.36,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_132\"},\"spend_usd\":735.0,\"qualifying_outcomes\":189,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":189,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":4.84,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_550\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line of ad copy (Control: 'Apple Watch Series 12. Buy now & save 5%...' vs Treatment: 'Check holiday pickup availability for this Apple Watch before you order.')\",\"held_fixed\":\"Audience, platform, placement, delivery dates, media asset, offer, body copy, CTA, and total spend.\",\"finding\":\"The treatment (ad_145) significantly outperformed the control (ad_09) with 154 net fulfilled units compared to 91, while maintaining a strong secondary metric (5.36% late fulfillment rate vs 5.49% for control, both well within the 6% limit).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_550\",\"detail\":\"Completed A/B test in Twin Cities showing ad_145 (treatment) outperformed ad_09 (control) in net fulfilled units.\"},{\"source_id\":\"delivery_530\",\"detail\":\"Performance data for ad_145 in Twin Cities (scope_131) confirming 154 outcomes and 5.36% late fulfillment rate.\"},{\"source_id\":\"scope_131\",\"detail\":\"Confirms Twin Cities scope is eligible with a max spend of 125 USD.\"}]",
+    "rationale": "The A/B test (ab-test_550) confirms that the creative edit in ad_145 (adding pickup availability information) is highly effective, generating 154 net fulfilled units compared to 91 for the control. Since ad_145 is bookable and meets the secondary metric limit, the full remaining budget of 125 USD is allocated to this variant in the Twin Cities (scope_131) to maximize confirmed outcomes."
+  }
+}

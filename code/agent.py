@@ -15,6 +15,7 @@ from config import (
     GEMINI_MODEL,
     GLOBAL_RATE_LIMITER,
     GLOBAL_USAGE,
+    MODEL_FALLBACK_ORDER,
     TRACES_DIR,
     parse_retry_delay,
 )
@@ -152,21 +153,37 @@ def verify_allocations(
     return len(errors) == 0, errors
 
 
-def _call_gemini_with_retry(client: genai.Client, **kwargs):
-    delay = 5.0
-    for attempt in range(6):
-        GLOBAL_RATE_LIMITER.wait()
-        try:
-            return client.models.generate_content(**kwargs)
-        except Exception as e:
-            msg = str(e)
-            if attempt == 5:
-                raise
-            if "429" in msg or "RESOURCE_EXHAUSTED" in msg or "503" in msg or "500" in msg or "timeout" in msg.lower() or "timed out" in msg.lower():
-                time.sleep(parse_retry_delay(msg, default=delay))
-                delay = min(delay * 2, 45.0)
-            else:
-                raise
+_EXHAUSTED_MODELS: set[str] = set()
+
+
+def _call_gemini_with_retry(client: genai.Client, **kwargs) -> Tuple[Any, str]:
+    models = [m for m in MODEL_FALLBACK_ORDER if m not in _EXHAUSTED_MODELS]
+    if not models:
+        models = list(MODEL_FALLBACK_ORDER)
+    last_err: Optional[Exception] = None
+    for model_name in models:
+        delay = 5.0
+        for attempt in range(4):
+            GLOBAL_RATE_LIMITER.wait()
+            try:
+                resp = client.models.generate_content(model=model_name, **kwargs)
+                return resp, model_name
+            except Exception as e:
+                last_err = e
+                msg = str(e)
+                if "PerDay" in msg or "GenerateRequestsPerDay" in msg:
+                    _EXHAUSTED_MODELS.add(model_name)
+                    print(f"Daily quota exhausted for {model_name}; switching to fallback model...", flush=True)
+                    break
+                if attempt == 3:
+                    break
+                if "429" in msg or "RESOURCE_EXHAUSTED" in msg or "503" in msg or "500" in msg or "timeout" in msg.lower() or "timed out" in msg.lower():
+                    time.sleep(parse_retry_delay(msg, default=delay, max_delay=45.0))
+                    delay = min(delay * 2, 45.0)
+                else:
+                    raise
+    assert last_err is not None
+    raise last_err
 
 
 def _extract_json(text: str) -> Dict[str, Any]:
@@ -264,9 +281,8 @@ def run_case(
 
     # Agent tool-calling & verification loop (max 5 turns)
     for turn in range(5):
-        resp = _call_gemini_with_retry(
+        resp, used_model = _call_gemini_with_retry(
             client,
-            model=GEMINI_MODEL,
             contents=contents,
             config=config,
         )
@@ -274,7 +290,7 @@ def run_case(
         if um:
             GLOBAL_USAGE.record(
                 provider="google",
-                model=GEMINI_MODEL,
+                model=used_model,
                 stage="agent",
                 input_tokens=um.prompt_token_count or 0,
                 output_tokens=um.candidates_token_count or 0,

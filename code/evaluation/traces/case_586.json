@@ -1,0 +1,24 @@
+{
+  "case_id": "case_586",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_586",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "155",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_638\"},\"spend_usd\":454.8,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":96,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.66,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_638\"},\"spend_usd\":454.8,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":120,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.31,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_639\"},\"spend_usd\":454.8,\"qualifying_outcomes\":186,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":186,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.38,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_728\",\"detail\":\"Ad 75 is not bookable as the effective_max_spend_usd is 0.0.\"},{\"source_id\":\"ad-limit_730\",\"detail\":\"Ad 76 is not bookable as the effective_max_spend_usd is 0.0.\"},{\"source_id\":\"delivery_1287\",\"detail\":\"Ad 75 historical performance: 96 outcomes, 454.8 USD spend.\"},{\"source_id\":\"delivery_1288\",\"detail\":\"Ad 76 historical performance: 120 outcomes, 454.8 USD spend.\"}]",
+    "rationale": "No budget was allocated because both qualifying placements (ad_75 and ad_76) have an `effective_max_spend_usd` of 0.0, rendering them not bookable. Regarding the request to compare the two blocks: Ad 76 yields a higher historical outcome count (120) compared to Ad 75 (96), while both maintain a dealer no-show rate below the 18% limit (15.31% and 15.66% respectively). As no placements are currently bookable, the entire budget of 155 USD remains unallocated."
+  }
+}

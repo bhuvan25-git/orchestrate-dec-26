@@ -1,0 +1,24 @@
+{
+  "case_id": "case_499",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_499",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_970\"},\"allocation_usd\":160.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_970\"},\"spend_usd\":1212.64,\"qualifying_outcomes\":273,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.94,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_971\"},\"spend_usd\":1212.64,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":4.88,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_499\",\"detail\":\"Campaign objective is optimizing cost_per_outcome for retained Fold8 switcher orders with a budget of $160.00.\"},{\"source_id\":\"ad_41\",\"detail\":\"Ad ad_41 in scope_970 achieved a confirmed cost_per_outcome of $4.44 and a return rate of 7.94%, meeting the <=10.0% limit.\"},{\"source_id\":\"ad-limit_393\",\"detail\":\"Ad limit for ad_41 in scope_970 sets effective_max_spend_usd to $160.00.\"},{\"source_id\":\"scope_971\",\"detail\":\"Scope scope_971 has a max spend limit of $0.00, rendering ad_42 unbookable.\"}]",
+    "rationale": "We allocate the entire $160.00 budget to ad_41 in scope_970 (California, iOS), which delivered a confirmed cost per outcome of $4.44 and a return rate of 7.94% (under the 10.0% max limit). Scope scope_971 is excluded because its scope spend cap is $0.00, resulting in $0.00 unallocated budget."
+  }
+}

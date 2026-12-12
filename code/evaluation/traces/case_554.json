@@ -1,0 +1,24 @@
+{
+  "case_id": "case_554",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_554",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "145",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_617\"},\"spend_usd\":689.76,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.29,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_617\"},\"spend_usd\":689.76,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_618\"},\"spend_usd\":689.76,\"qualifying_outcomes\":276,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.58,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_617\",\"detail\":\"Only eligible scope for the campaign; however, all placements within this scope currently have an effective_max_spend_usd of 0.0, rendering them ineligible for further funding.\"},{\"source_id\":\"delivery_1254\",\"detail\":\"Placement ad_113 in scope_617 is not bookable (is_bookable: false).\"},{\"source_id\":\"delivery_1255\",\"detail\":\"Placement ad_114 in scope_617 is not bookable (is_bookable: false).\"},{\"source_id\":\"outcome-report_2629\",\"detail\":\"The discrepancy between starter projects created (864) and verified published projects (96) in scope_617 indicates a high drop-off during the workflow verification stage.\"}]",
+    "rationale": "The discrepancy between starter projects created and final verified results is driven by a high drop-off rate during the workflow verification stage, as evidenced by the funnel reports in scope_617. No budget can be allocated at this time because all placements in the only eligible scope (scope_617) have an effective_max_spend_usd of 0.0 and are marked as not bookable. The remaining $145 is unallocated until the campaign settings are updated to allow further spend."
+  }
+}

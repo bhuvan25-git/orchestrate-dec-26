@@ -1,0 +1,24 @@
+{
+  "case_id": "case_601",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_601",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1361\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1361\"},\"spend_usd\":732.72,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.52,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1361\"},\"spend_usd\":732.72,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1362\"},\"spend_usd\":862.96,\"qualifying_outcomes\":240,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.87,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"reference\":\"Dunkin' ad (ad_17) features a specific price-point bundle: 'Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6.'\",\"recommendation\":\"Develop a new creative concept that highlights a specific, high-value 'Starbucks Breakfast Bundle' or 'Rewards Starter Offer' to mirror the successful price-anchoring strategy seen in the Dunkin' peer ad.\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1361\",\"detail\":\"Only eligible scope for current budget allocation.\"},{\"source_id\":\"delivery_2345\",\"detail\":\"Ad_13 is the top performer in scope_1361 with a cost_per_outcome of 4.58 USD and meets the secondary metric limit.\"},{\"source_id\":\"ad_17\",\"detail\":\"Peer creative from Dunkin' using a specific $6 meal deal bundle as a hook.\"}]",
+    "rationale": "Ad_13 is the most efficient performer in the only eligible scope (scope_1361), achieving a cost per outcome of 4.58 USD while maintaining a 6.52% uninstall rate (well below the 10% limit). The full 130 USD budget is allocated to this placement. Dunkin's ad (ad_17) provides a strong engagement target by anchoring the offer to a specific, high-value breakfast bundle; I recommend testing a similar 'Starbucks Rewards Starter' bundle to improve conversion efficiency."
+  }
+}

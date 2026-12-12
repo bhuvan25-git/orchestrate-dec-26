@@ -1,0 +1,24 @@
+{
+  "case_id": "case_632",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_632",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":16.67,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":17.14,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_195\"},\"spend_usd\":392.16,\"qualifying_outcomes\":124,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":17.19,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_632\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line of ad copy\",\"held_fixed\":\"Audience, platform, placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\",\"finding\":\"The treatment (ad_168) significantly outperformed the control (ad_75), achieving 104 outcomes at a 4.44 USD cost per outcome compared to 48 outcomes at 9.61 USD. Both variants met the dealer no-show rate limit of <= 18%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_632\",\"detail\":\"Confirmed the treatment (ad_168) outperformed the control (ad_75) in cost per outcome.\"},{\"source_id\":\"delivery_626\",\"detail\":\"Performance data for ad_168 showing 4.44 USD cost per outcome and 17.14% no-show rate.\"},{\"source_id\":\"scope_194\",\"detail\":\"Eligible scope for Greater London with 155 USD remaining budget.\"}]",
+    "rationale": "We can claim that adding a direct call-to-action opening line ('Ask a participating dealer to book a Kangoo E-Tech electric test drive') to the ad copy improved performance, reducing the cost per attended test drive from 9.61 USD to 4.44 USD. This edit should be repeated across all future creative assets for this campaign. The full remaining budget of 155 USD is allocated to ad_168 in scope_194, as it is the best-performing eligible placement."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_626",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_626",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_649\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_649\"},\"spend_usd\":589.6,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"net_value\",\"value\":-709.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_649\"},\"spend_usd\":589.6,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"net_value\",\"value\":-749.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.23,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_650\"},\"spend_usd\":589.6,\"qualifying_outcomes\":216,\"primary\":{\"name\":\"net_value\",\"value\":-859.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.29,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_758\",\"detail\":\"Ad 81 provides a contribution of $11.60 per order before the $1.25 incentive, resulting in a net contribution of $10.35 per order.\"},{\"source_id\":\"ad-limit_760\",\"detail\":\"Ad 82 provides a contribution of $6.75 per order before the $1.25 incentive, resulting in a net contribution of $5.50 per order.\"},{\"source_id\":\"delivery_1304\",\"detail\":\"Ad 81 historical performance: 96 outcomes / $589.60 spend = 0.1628 outcomes per dollar. Projected outcomes for $160 budget: 160 * 0.1628 = 26.04 (rounded down to 26).\"},{\"source_id\":\"delivery_1305\",\"detail\":\"Ad 82 historical performance: 128 outcomes / $589.60 spend = 0.2171 outcomes per dollar. Projected outcomes for $160 budget: 160 * 0.2171 = 34.73 (rounded down to 34).\"},{\"source_id\":\"secondary-report_1373\",\"detail\":\"Ad 81 substitution rate is 8.0%, which is below the 10% limit.\"},{\"source_id\":\"secondary-report_1374\",\"detail\":\"Ad 82 substitution rate is 7.23%, which is below the 10% limit.\"}]",
+    "rationale": "Ad 81 is the superior choice. While Ad 82 projects more outcomes (34 vs 26), Ad 81's higher contribution per order ($10.35 net vs $5.50 net) results in a higher total projected net value ($269.10 vs $187.00). Both ads meet the substitution rate limit of 10%. Ad 81 is allocated the full $160 budget."
+  }
+}

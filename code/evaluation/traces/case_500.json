@@ -1,0 +1,24 @@
+{
+  "case_id": "case_500",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_500",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1435\"},\"allocation_usd\":75.0},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1436\"},\"allocation_usd\":55.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1435\"},\"spend_usd\":875.84,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":9.15,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1436\"},\"spend_usd\":875.84,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":8.93,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_187\",\"recommendation\":\"Test ad_187, which adds an explicit result verification headline prompt ('Verify the assigned workflow result before finishing the exercise.') to ad_139's copy while using the same product automation video.\",\"reference\":\"Headline copy: 'Verify the assigned workflow result before finishing the exercise.' combined with media/github/automate-release-notes-1123269653856922.mp4 (00:03-00:11).\",\"source_id\":\"ad_187\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_139 (Control)\",\"ad_187 (Verification Cue)\"],\"varied\":\"Inclusion of an explicit result verification headline prompt in ad copy ('Verify the assigned workflow result before finishing the exercise.')\",\"held_fixed\":\"Video creative (automate-release-notes-1123269653856922.mp4), CTA ('Download'), and target scope (scope_1435)\",\"decision_rule\":\"Adopt ad_187 if it achieves a lower cost per verified workflow while maintaining workflow verification failure rate <= 12%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_500\",\"detail\":\"Campaign budget remaining is $130 with a decision deadline of 2026-11-14 as of 2026-11-11.\"},{\"source_id\":\"ad-limit_594\",\"detail\":\"Effective max spend limit for ad_139 in scope_1435 is $75.00 as of 2026-11-10.\"},{\"source_id\":\"ad-limit_595\",\"detail\":\"Effective max spend limit for ad_140 in scope_1436 is $55.00 as of 2026-11-10.\"},{\"source_id\":\"outcome-report_5122\",\"detail\":\"ad_139 achieved 168 verified outcomes at a cost per outcome of $5.21.\"},{\"source_id\":\"outcome-report_5124\",\"detail\":\"ad_140 achieved 126 verified outcomes at a cost per outcome of $6.95.\"},{\"source_id\":\"secondary-report_2454\",\"detail\":\"ad_139 workflow verification failure rate is 9.15%, satisfying the <= 12% requirement.\"},{\"source_id\":\"secondary-report_2455\",\"detail\":\"ad_140 workflow verification failure rate is 8.93%, satisfying the <= 12% requirement.\"},{\"source_id\":\"ad_187\",\"detail\":\"Draft creative variant adding an explicit verification cue line to ad_139.\"}]",
+    "rationale": "The full remaining $130 budget is allocated across the two bookable campaign placements up to their effective signed caps: $75.00 to ad_139 in scope_1435 ($5.21 cost per outcome, 9.15% failure rate) and $55.00 to ad_140 in scope_1436 ($6.95 cost per outcome, 8.93% failure rate), leaving $0 unallocated. Both placements meet the secondary workflow verification failure rate limit of <= 12%. To test whether a result verification cue improves completed practice runs once approved, propose a future A/B test comparing ad_139 against ad_187 (which adds an explicit verification prompt) holding the video media fixed."
+  }
+}

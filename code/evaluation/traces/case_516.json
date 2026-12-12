@@ -1,0 +1,24 @@
+{
+  "case_id": "case_516",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_516",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1325\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1325\"},\"spend_usd\":721.8,\"qualifying_outcomes\":170,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":170,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":4.17,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1325\"},\"spend_usd\":721.8,\"qualifying_outcomes\":170,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":170,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":2.94,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_145\",\"scope\":{\"scope_id\":\"scope_1326\"},\"spend_usd\":836.2,\"qualifying_outcomes\":230,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":230,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.7,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1325\",\"detail\":\"Only scope eligible for funding; max spend is 125 USD.\"},{\"source_id\":\"delivery_2299\",\"detail\":\"Ad 11 is bookable, meets the secondary metric limit (2.94% <= 6%), and features the required AirPods Max 2 creative.\"},{\"source_id\":\"delivery_2298\",\"detail\":\"Ad 09 does not feature AirPods Max 2, failing the placement approval requirement.\"},{\"source_id\":\"media/target/airpods-max-sound-waves-3648227128660176.jpg\",\"detail\":\"Confirmed visual asset for ad_11 displays AirPods Max 2.\"}]",
+    "rationale": "Ad 11 is the only eligible placement that meets the mandatory creative requirement of featuring AirPods Max 2. It also demonstrates a superior late gift fulfillment rate (2.94%) compared to Ad 09 (4.17%) and remains well within the secondary metric limit of 6%. The full remaining budget of 125 USD is allocated to Ad 11 in scope 1325. Holiday pickup availability should not lead the ad copy, as the current copy for Ad 11 effectively highlights the product and the Target Circle Card offer."
+  }
+}

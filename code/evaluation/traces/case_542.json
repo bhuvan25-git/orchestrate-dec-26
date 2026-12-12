@@ -1,0 +1,24 @@
+{
+  "case_id": "case_542",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-25",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_542",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "140",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_606\"},\"spend_usd\":432.54,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"unit\":\"percent\",\"value\":3.0,\"status\":\"confirmed\",\"limit\":2.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_606\"},\"spend_usd\":432.54,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"unit\":\"percent\",\"value\":0.0,\"status\":\"confirmed\",\"limit\":2.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_607\"},\"spend_usd\":540.66,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"unit\":\"percent\",\"value\":1.0,\"status\":\"confirmed\",\"limit\":2.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_606\",\"detail\":\"Only eligible scope for campaign_23; however, all placements within this scope (ad_107, ad_108) are currently marked as not bookable (is_bookable: false).\"},{\"source_id\":\"scope_607\",\"detail\":\"Scope is not eligible for this campaign.\"},{\"source_id\":\"delivery_1237\",\"detail\":\"Ad_107 in scope_606 failed the secondary metric limit (3.0% misrouting rate > 2.0% limit).\"},{\"source_id\":\"delivery_1238\",\"detail\":\"Ad_108 in scope_606 meets the secondary metric limit, but is not bookable (is_bookable: false).\"}]",
+    "rationale": "No budget can be allocated at this time because there are no bookable placements available. While ad_108 in scope_606 meets the secondary metric requirement (0% misrouting rate), it is not currently bookable. Ad_107 in scope_606 is ineligible for further funding due to failing the live-mode misrouting rate limit (3%). Consequently, the entire $140 budget remains unallocated."
+  }
+}

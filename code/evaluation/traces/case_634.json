@@ -1,0 +1,24 @@
+{
+  "case_id": "case_634",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-04",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_634",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "155",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_653\"},\"spend_usd\":94.36,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":6.19,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_653\"},\"spend_usd\":94.36,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":5.49,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_653\",\"detail\":\"The only eligible scope (scope_653) has a max_spend_usd of null, but all current placements (ad_37, ad_38) have an effective_max_spend_usd of 0.0.\"},{\"source_id\":\"delivery_1310\",\"detail\":\"Ad ad_37 is not bookable (is_bookable: false) due to effective_max_spend_usd being 0.0.\"},{\"source_id\":\"delivery_1311\",\"detail\":\"Ad ad_38 is not bookable (is_bookable: false) due to effective_max_spend_usd being 0.0.\"}]",
+    "rationale": "We cannot commit the $155 today because there are no bookable placements available. While ad_37 and ad_38 have confirmed performance metrics, their effective_max_spend_usd is currently 0.0, preventing further budget allocation. Consequently, the entire $155 remains unallocated."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_505",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_505",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_975\"},\"allocation_usd\":75.0},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_976\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "40",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_975\"},\"spend_usd\":587.07,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_975\"},\"spend_usd\":587.07,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":7.59,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_976\"},\"spend_usd\":623.7,\"qualifying_outcomes\":81,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":7.28,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1801\",\"detail\":\"Ad 117 in scope_975 has the lowest cost per outcome (3.62 USD) and meets the return rate limit (7.59% <= 10%).\"},{\"source_id\":\"delivery_1802\",\"detail\":\"Ad 118 in scope_976 is the only bookable placement for Florida, meeting the return rate limit (7.28% <= 10%).\"},{\"source_id\":\"scope_975\",\"detail\":\"Scope 975 max spend is 75 USD; ad_117 is funded to this limit.\"},{\"source_id\":\"scope_976\",\"detail\":\"Scope 976 max spend is 35 USD; ad_118 is funded to this limit.\"}]",
+    "rationale": "Ad 117 is the top performer in California (scope_975) with a 3.62 USD cost per outcome, significantly outperforming ad 118 (5.44 USD). In Florida (scope_976), ad 118 is the only available placement and meets the return rate criteria. I have allocated the full 75 USD to ad 117 and 35 USD to ad 118, totaling 110 USD. The remaining 40 USD is unallocated because all eligible, bookable placements have reached their respective scope-level maximum spend limits."
+  }
+}

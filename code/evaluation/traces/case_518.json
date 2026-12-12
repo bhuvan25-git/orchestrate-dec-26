@@ -1,0 +1,24 @@
+{
+  "case_id": "case_518",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_518",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_594\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_594\"},\"spend_usd\":630.14,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"net_value\",\"value\":-718.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_594\"},\"spend_usd\":630.14,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"net_value\",\"value\":-737.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.46,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_595\"},\"spend_usd\":630.14,\"qualifying_outcomes\":231,\"primary\":{\"name\":\"net_value\",\"value\":-791.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.02,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_594\",\"detail\":\"Identified as the only eligible scope for the Northeast region.\"},{\"source_id\":\"ad-limit_764\",\"detail\":\"Ad 127 has a signed contribution of $8.15 per qualifying order.\"},{\"source_id\":\"ad-limit_766\",\"detail\":\"Ad 128 has a signed contribution of $6.10 per qualifying order.\"},{\"source_id\":\"delivery_1218\",\"detail\":\"Ad 127 historical performance: 126 outcomes / $630.14 spend = 0.19995 outcomes per dollar.\"},{\"source_id\":\"delivery_1219\",\"detail\":\"Ad 128 historical performance: 154 outcomes / $630.14 spend = 0.24439 outcomes per dollar.\"}]",
+    "rationale": "Ad 127 is the superior choice for the $160 budget. While Ad 128 has a higher historical outcome rate (0.244 vs 0.200), Ad 127's significantly higher contribution per order ($8.15 vs $6.10) results in a higher projected net value after accounting for the $0.70 incentive cost ($7.45 vs $5.40 per order). Both ads meet the substitution rate limit of <10%. Ad 127 is allocated the full $160 budget, leaving $0 unallocated."
+  }
+}

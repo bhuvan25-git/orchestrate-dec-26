@@ -1,0 +1,24 @@
+{
+  "case_id": "case_619",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_619",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "160",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_647\"},\"spend_usd\":106.89,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.89,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_647\"},\"spend_usd\":106.89,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.53,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_647\",\"detail\":\"Scope 647 is the only eligible scope for this campaign.\"},{\"source_id\":\"delivery_1300\",\"detail\":\"Ad ad_81 is not bookable (is_bookable: false) and has no confirmed outcomes.\"},{\"source_id\":\"delivery_1301\",\"detail\":\"Ad ad_82 is bookable but has reached its effective_max_spend_usd of $80.00.\"},{\"source_id\":\"ad-limit_127\",\"detail\":\"Ad ad_82 is capped at $80.00, which has already been fully spent.\"}]",
+    "rationale": "We cannot commit the requested $160 today. The only bookable placement in the eligible scope (ad_82) has already reached its $80.00 effective maximum spend limit. Ad_81 is not currently bookable and lacks the required 10 confirmed outcomes to be considered for additional funding. Consequently, no placements are eligible for further budget allocation at this time."
+  }
+}

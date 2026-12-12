@@ -1,0 +1,24 @@
+{
+  "case_id": "case_574",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_574",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1027\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1027\"},\"spend_usd\":618.48,\"qualifying_outcomes\":136,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":5.71,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1028\"},\"spend_usd\":618.48,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1027\",\"detail\":\"Scope 1027 (Mumbai) is eligible and has an effective max spend of 150 USD.\"},{\"source_id\":\"ad-limit_447\",\"detail\":\"Ad 33 in scope 1027 is confirmed, bookable, and has an effective max spend of 150 USD.\"},{\"source_id\":\"delivery_1875\",\"detail\":\"Ad 33 has a cost per outcome of 4.55 USD, which is more efficient than Ad 34 (7.03 USD).\"},{\"source_id\":\"delivery_1876\",\"detail\":\"Ad 34 in scope 1028 has an effective max spend of 75 USD, but the budget is fully allocated to the more efficient Ad 33.\"}]",
+    "rationale": "The total budget of 150 USD is allocated to Ad 33 in scope 1027 (Mumbai) because it is the most efficient placement with a cost per outcome of 4.55 USD, compared to 7.03 USD for Ad 34 in scope 1028. Both placements meet the secondary metric limit of <10% return rate. The full budget is exhausted by the 150 USD capacity of Ad 33."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_597",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_597",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_642\"},\"allocation_usd\":62.0}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_642\"},\"spend_usd\":87.76,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":null,\"unit\":\"count\",\"status\":\"pending\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":2.96,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_642\"},\"spend_usd\":87.76,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":12,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.54,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_642\",\"detail\":\"Scope 642 is the only eligible scope with a max spend of $125.\"},{\"source_id\":\"delivery_1294\",\"detail\":\"Ad 11 is bookable, meets the secondary metric limit (3.54% <= 6%), and has 12 confirmed outcomes, exceeding the 10-outcome requirement.\"},{\"source_id\":\"ad-limit_125\",\"detail\":\"Ad 11 has an effective max spend limit of $62.00.\"},{\"source_id\":\"delivery_1293\",\"detail\":\"Ad 09 is not bookable (is_bookable: false).\"}]",
+    "rationale": "We have allocated the maximum allowable $62.00 to ad_11, which is the only bookable placement that meets the secondary metric limit and exceeds the 10-outcome threshold. The remaining $63.00 of the $125.00 budget cannot be allocated because no other placements are currently bookable within the eligible scope."
+  }
+}

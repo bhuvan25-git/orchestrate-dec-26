@@ -1,0 +1,24 @@
+{
+  "case_id": "case_544",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_544",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "150",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1006\"},\"spend_usd\":689.5,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1007\"},\"spend_usd\":689.5,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":4.76,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"placements_performance\",\"detail\":\"Both ad_117 (scope_1006) and ad_118 (scope_1007) have an effective_max_spend_usd of 0.0, rendering them ineligible for further funding.\"},{\"source_id\":\"ad-limit_419\",\"detail\":\"Ad_117 in California is limited to 0.0 additional spend due to local stock constraints.\"},{\"source_id\":\"ad-limit_421\",\"detail\":\"Ad_118 in Florida is limited to 0.0 additional spend due to local stock constraints.\"}]",
+    "rationale": "No additional spend can be allocated to the Soundgear Clips campaign because all eligible placements currently have an effective_max_spend_usd of 0.0. This is due to updated operations approvals confirming that stock availability is strictly local and cannot be transferred, as noted in the ad limits for both California (ad-limit_419) and Florida (ad-limit_421). Consequently, the entire budget of 150 USD remains unallocated."
+  }
+}

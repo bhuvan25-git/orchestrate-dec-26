@@ -1,0 +1,24 @@
+{
+  "case_id": "case_591",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_591",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1039\"},\"allocation_usd\":77.0},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1040\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "43",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1039\"},\"spend_usd\":1281.28,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"value\":6110.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1039\"},\"spend_usd\":1281.28,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"net_value\",\"value\":3338.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1040\"},\"spend_usd\":1361.36,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"net_value\",\"value\":1872.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":4.55,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1890\",\"detail\":\"ad_124 in New York (scope_1039) shows strong performance with 176 retained orders and a net value of 6110.72 USD.\"},{\"source_id\":\"delivery_1892\",\"detail\":\"ad_124 in Massachusetts (scope_1040) shows strong performance with 77 retained orders and a net value of 1872.64 USD.\"},{\"source_id\":\"delivery_1891\",\"detail\":\"ad_123 in New York (scope_1039) underperformed ad_124 with only 110 retained orders and a net value of 3338.72 USD.\"},{\"source_id\":\"ad-limit_464\",\"detail\":\"Confirms max spend limit of 77.0 USD for ad_124 in scope_1039.\"}]",
+    "rationale": "Based on the performance data as of 2026-06-18, ad_124 is the top-performing creative, significantly outperforming ad_123 in net value and retained orders. I have allocated the full available capacity for ad_124 in both eligible scopes (77 USD for scope_1039 and 35 USD for scope_1040). The remaining 43 USD of the 155 USD budget is unallocated because no other bookable placements remain within the approved scopes."
+  }
+}

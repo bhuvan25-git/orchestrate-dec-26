@@ -1,0 +1,24 @@
+{
+  "case_id": "case_514",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_514",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_983\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_982\"},\"spend_usd\":811.25,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_983\"},\"spend_usd\":811.25,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.64,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_401\",\"detail\":\"Ad ad_92 in scope_982 has a max_spend_usd of 0.0 due to updated operations approval, making it ineligible for further funding.\"},{\"source_id\":\"ad-limit_403\",\"detail\":\"Ad ad_93 in scope_983 has an effective_max_spend_usd of 62.0 and is bookable.\"},{\"source_id\":\"delivery_1813\",\"detail\":\"Ad ad_93 meets the secondary metric limit (7.64% return rate <= 10% limit).\"}]",
+    "rationale": "The only eligible and bookable placement is ad_93 in scope_983, which has an effective maximum spend of 62.0 USD. I have allocated the full 62.0 USD to this placement. The remaining 63.0 USD of the 125.0 USD budget is unallocated because ad_92 is no longer bookable (0.0 USD limit) and no other eligible placements exist."
+  }
+}
