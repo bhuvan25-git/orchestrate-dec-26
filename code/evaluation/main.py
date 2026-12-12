@@ -119,6 +119,13 @@ def evaluate_case(
                 issues.append(f"Metric mismatch for {k}")
                 break
 
+    # Check creative_recommendations_json schema
+    for cr in creatives:
+        if not isinstance(cr, dict) or not cr.get("element") or not cr.get("proposed_change"):
+            reasoning_ok = False
+            issues.append(f"Creative recommendation missing element/proposed_change: {cr}")
+            break
+
     # Check completed A/B tests are analyzed
     if ab_tests:
         analyzed_ids = {c.get("comparison_id") for c in comps if isinstance(c, dict) and c.get("status") == "analyzed"}

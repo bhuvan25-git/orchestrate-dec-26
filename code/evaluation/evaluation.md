@@ -1,11 +1,11 @@
 # Agent Evaluation Report
 
 - **Total Cases Evaluated:** 500
-- **PASS:** 500 (100.0%)
+- **PASS:** 489 (97.8%)
 - **WARN:** 0
-- **FAIL:** 0
+- **FAIL:** 11
 - **Evidence Check Pass:** 500/500
-- **Reasoning & Metrics Check Pass:** 500/500
+- **Reasoning & Metrics Check Pass:** 489/500
 - **Decision & Constraints Check Pass:** 500/500
 
 ## Per-Case Verdicts
@@ -27,7 +27,7 @@
 | case_54 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $160 unallocated).; trace_steps=1, tool_calls=0 |
 | case_55 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($60 funded, $60 unallocated).; trace_steps=1, tool_calls=0 |
 | case_57 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_58 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (4 placements), and compliant allocation ($0 funded, $120 unallocated).; trace_steps=1, tool_calls=0 |
+| case_58 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_59 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $135 unallocated).; trace_steps=1, tool_calls=0 |
 | case_60 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_61 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -36,35 +36,35 @@
 | case_64 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_65 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_67 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_68 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_68 | PASS | OK | OK | OK | Valid evidence (7 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_70 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $125 unallocated).; trace_steps=1, tool_calls=0 |
-| case_71 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_71 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_72 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_73 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_74 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $160 unallocated).; trace_steps=1, tool_calls=0 |
 | case_75 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_76 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_77 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_78 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_78 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_80 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_81 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_82 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_83 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($77 funded, $78 unallocated).; trace_steps=1, tool_calls=0 |
 | case_85 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $130 unallocated).; trace_steps=1, tool_calls=0 |
-| case_86 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_86 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_87 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($65 funded, $65 unallocated).; trace_steps=1, tool_calls=0 |
 | case_88 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($149 funded, $17 unallocated).; trace_steps=1, tool_calls=0 |
 | case_89 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $150 unallocated).; trace_steps=1, tool_calls=0 |
 | case_90 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_91 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($147 funded, $27 unallocated).; trace_steps=1, tool_calls=0 |
-| case_93 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_93 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': 'ad_215', 'reference': 'The current creative (media/apple/iphone-trade-in-1446205074020714.jpg) features a white/silver device render. Per ad-limit_904, the dark device hero is the version cleared for this inventory. Recommend updating the creative asset to a dark-finish version of the same front-and-back render to align with trafficking requirements while maintaining the high-performing copy and CTA.', 'element': 'Update creative asset to dark device finish', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
 | case_94 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_99 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (4 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_100 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_101 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_101 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_102 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_103 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_106 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_106 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': None, 'reference': "Inspired by the peer creative 'ad_119' (media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg), which uses an extreme close-up macro shot to highlight the aesthetic 'jewelry-like' design of the earbud.", 'brief': 'Create a new ad variant featuring a high-definition macro close-up of the JBL Soundgear Clip on an ear, emphasizing the sleek, stylish fit as a fashion accessory rather than just a functional device, to compete with the aesthetic appeal of the Anker Soundcore creative.', 'element': 'creative', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
 | case_107 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_109 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $135 unallocated).; trace_steps=1, tool_calls=0 |
 | case_111 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -80,11 +80,11 @@
 | case_122 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($68 funded, $108 unallocated).; trace_steps=1, tool_calls=0 |
 | case_123 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_124 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($72 funded, $73 unallocated).; trace_steps=1, tool_calls=0 |
-| case_126 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_127 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_126 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_127 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_128 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_129 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($70 funded, $70 unallocated).; trace_steps=1, tool_calls=0 |
-| case_131 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_131 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_132 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_133 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_134 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -94,7 +94,7 @@
 | case_140 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_141 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_142 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_143 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (2 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_143 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_145 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_147 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_148 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (2 placements), and compliant allocation ($60 funded, $60 unallocated).; trace_steps=1, tool_calls=0 |
@@ -108,7 +108,7 @@
 | case_157 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_158 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_160 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_161 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($0 funded, $125 unallocated).; trace_steps=1, tool_calls=0 |
+| case_161 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_162 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_164 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_165 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -117,7 +117,7 @@
 | case_169 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_170 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_171 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_172 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($77 funded, $78 unallocated).; trace_steps=1, tool_calls=0 |
+| case_172 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($77 funded, $78 unallocated).; trace_steps=1, tool_calls=0 |
 | case_173 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_175 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (6 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_176 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -128,13 +128,13 @@
 | case_182 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($133 funded, $63 unallocated).; trace_steps=1, tool_calls=0 |
 | case_183 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_184 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_188 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($118 funded, $32 unallocated).; trace_steps=1, tool_calls=0 |
+| case_188 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($118 funded, $32 unallocated).; trace_steps=1, tool_calls=0 |
 | case_189 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_190 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_191 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $150 unallocated).; trace_steps=1, tool_calls=0 |
-| case_192 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_192 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_193 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_195 | PASS | OK | OK | OK | Valid evidence (7 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $10 unallocated).; trace_steps=1, tool_calls=0 |
+| case_195 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $10 unallocated).; trace_steps=1, tool_calls=0 |
 | case_196 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_197 | PASS | OK | OK | OK | Valid evidence (1 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $155 unallocated).; trace_steps=2, tool_calls=0 |
 | case_198 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -142,8 +142,8 @@
 | case_200 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $160 unallocated).; trace_steps=1, tool_calls=0 |
 | case_201 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($80 funded, $80 unallocated).; trace_steps=1, tool_calls=0 |
 | case_202 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_205 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($85 funded, $55 unallocated).; trace_steps=1, tool_calls=0 |
-| case_207 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (2 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_205 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($85 funded, $55 unallocated).; trace_steps=1, tool_calls=0 |
+| case_207 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_208 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_209 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_210 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $125 unallocated).; trace_steps=1, tool_calls=0 |
@@ -156,31 +156,31 @@
 | case_217 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_218 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_219 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (4 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_221 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (2 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_221 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_222 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_224 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($75 funded, $55 unallocated).; trace_steps=1, tool_calls=0 |
 | case_225 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($75 funded, $75 unallocated).; trace_steps=1, tool_calls=0 |
 | case_226 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_227 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($77 funded, $78 unallocated).; trace_steps=1, tool_calls=0 |
-| case_228 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_229 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_228 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': 'ad_199', 'reference': "The current creative (ad_199) successfully demonstrates the shift schedule dashboard (00:06–00:11) which meets the trafficking requirement. To improve performance, we recommend testing a variation that emphasizes the 'attendance check-in' feature within the dashboard to further clarify the 'working project' requirement for first-time builders.", 'element': 'Propose A/B test', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_229 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_231 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $140 unallocated).; trace_steps=2, tool_calls=0 |
 | case_232 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($67 funded, $68 unallocated).; trace_steps=1, tool_calls=0 |
 | case_233 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($171 funded, $44 unallocated).; trace_steps=1, tool_calls=0 |
 | case_234 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (6 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_235 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $130 unallocated).; trace_steps=1, tool_calls=0 |
-| case_236 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($105 funded, $25 unallocated).; trace_steps=1, tool_calls=0 |
+| case_235 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': None, 'reference': "The current ad_54 creative (media/ramp/ai-cost-ownership-2699190287187759.jpg) focuses on 'Clearer ownership' and 'See spend by team, project or key'. Given the disappointing performance, I recommend a new creative variant that shifts focus to the 'AI spend changed. Know why' and 'Trace changes by provider and model' messaging found in the higher-performing ad_55 creative (media/ramp/ai-spend-visibility-29895819873336825.jpg), as this aligns better with the successful outcome-driven demo requests.", 'element': 'creative', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_236 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_237 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_238 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_240 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_241 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_241 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_242 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_243 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_244 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_245 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_246 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_246 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_247 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($53 funded, $67 unallocated).; trace_steps=1, tool_calls=0 |
-| case_249 | PASS | OK | OK | OK | Valid evidence (7 refs), exact metrics (6 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_249 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (6 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_250 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_251 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_253 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -196,17 +196,17 @@
 | case_265 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($110 funded, $40 unallocated).; trace_steps=1, tool_calls=0 |
 | case_266 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($100 funded, $30 unallocated).; trace_steps=1, tool_calls=0 |
 | case_267 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_268 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_268 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_270 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_272 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_273 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (4 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_274 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_275 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $25 unallocated).; trace_steps=1, tool_calls=0 |
+| case_275 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($10 funded, $145 unallocated).; trace_steps=1, tool_calls=0 |
 | case_276 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_277 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_281 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $125 unallocated).; trace_steps=1, tool_calls=0 |
 | case_282 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $150 unallocated).; trace_steps=1, tool_calls=0 |
-| case_283 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_283 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_285 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_287 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_288 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($0 funded, $145 unallocated).; trace_steps=1, tool_calls=0 |
@@ -220,11 +220,11 @@
 | case_297 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_298 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $150 unallocated).; trace_steps=1, tool_calls=0 |
 | case_299 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_300 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_300 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': None, 'reference': "Inspired by the Square peer ad 'media/square/merchant-payment-setup-1430259711995845.jpg' which uses a clear, high-contrast 'Easy to set up. Ready to sell.' headline, I recommend a new Stripe creative variant featuring a split-screen layout: the top half displaying 'Test your checkout in seconds. Ready to go live.' and the bottom half showing a clean, high-contrast screen recording of the Stripe test-mode dashboard.", 'element': 'creative', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
 | case_302 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_303 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_304 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_305 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_304 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_305 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_306 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (4 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_307 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($75 funded, $85 unallocated).; trace_steps=1, tool_calls=0 |
 | case_308 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($55 funded, $65 unallocated).; trace_steps=1, tool_calls=0 |
@@ -237,7 +237,7 @@
 | case_316 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_317 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_318 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_319 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($92 funded, $63 unallocated).; trace_steps=1, tool_calls=0 |
+| case_319 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($92 funded, $63 unallocated).; trace_steps=1, tool_calls=0 |
 | case_320 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($85 funded, $65 unallocated).; trace_steps=1, tool_calls=0 |
 | case_322 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_323 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -247,7 +247,7 @@
 | case_328 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($85 funded, $65 unallocated).; trace_steps=1, tool_calls=0 |
 | case_329 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_330 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($67 funded, $68 unallocated).; trace_steps=1, tool_calls=0 |
-| case_331 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_331 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_332 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (2 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_333 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($65 funded, $85 unallocated).; trace_steps=1, tool_calls=0 |
 | case_334 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($102 funded, $33 unallocated).; trace_steps=1, tool_calls=0 |
@@ -264,12 +264,12 @@
 | case_349 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_350 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_351 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_352 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($144 funded, $71 unallocated).; trace_steps=1, tool_calls=0 |
+| case_352 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($144 funded, $71 unallocated).; trace_steps=1, tool_calls=0 |
 | case_353 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($70 funded, $70 unallocated).; trace_steps=1, tool_calls=0 |
 | case_354 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_355 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (4 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_358 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_359 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_359 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_360 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $145 unallocated).; trace_steps=1, tool_calls=0 |
 | case_361 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_362 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -280,10 +280,10 @@
 | case_370 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $160 unallocated).; trace_steps=1, tool_calls=0 |
 | case_371 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_372 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_374 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($170 funded, $37 unallocated).; trace_steps=1, tool_calls=0 |
-| case_375 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (2 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_376 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_377 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_374 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($170 funded, $37 unallocated).; trace_steps=1, tool_calls=0 |
+| case_375 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_376 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_377 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_378 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_379 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_380 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -293,16 +293,16 @@
 | case_385 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (2 placements), and compliant allocation ($65 funded, $65 unallocated).; trace_steps=1, tool_calls=0 |
 | case_386 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $140 unallocated).; trace_steps=1, tool_calls=0 |
 | case_387 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_388 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_388 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_389 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_390 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($75 funded, $75 unallocated).; trace_steps=1, tool_calls=0 |
-| case_391 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_392 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (2 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_391 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_392 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_393 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_394 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (6 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_395 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_396 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($95 funded, $25 unallocated).; trace_steps=1, tool_calls=0 |
-| case_397 | PASS | OK | OK | OK | Valid evidence (8 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_397 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_398 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (2 placements), and compliant allocation ($62 funded, $63 unallocated).; trace_steps=1, tool_calls=0 |
 | case_399 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_400 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($60 funded, $60 unallocated).; trace_steps=1, tool_calls=0 |
@@ -312,13 +312,13 @@
 | case_406 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($72 funded, $73 unallocated).; trace_steps=1, tool_calls=0 |
 | case_407 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_408 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $145 unallocated).; trace_steps=2, tool_calls=0 |
-| case_409 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_409 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_411 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_412 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (4 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_413 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_414 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($73 funded, $111 unallocated).; trace_steps=1, tool_calls=0 |
 | case_415 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_416 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $140 unallocated).; trace_steps=1, tool_calls=0 |
+| case_416 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $140 unallocated).; trace_steps=1, tool_calls=0 |
 | case_417 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $140 unallocated).; trace_steps=1, tool_calls=0 |
 | case_418 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_419 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (3 placements), and compliant allocation ($95 funded, $25 unallocated).; trace_steps=1, tool_calls=0 |
@@ -333,9 +333,9 @@
 | case_430 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($107 funded, $38 unallocated).; trace_steps=1, tool_calls=0 |
 | case_431 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_432 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $135 unallocated).; trace_steps=1, tool_calls=0 |
-| case_433 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($110 funded, $30 unallocated).; trace_steps=1, tool_calls=0 |
+| case_433 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($22 funded, $118 unallocated).; trace_steps=1, tool_calls=0 |
 | case_434 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_435 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_435 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_436 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $145 unallocated).; trace_steps=1, tool_calls=0 |
 | case_437 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_438 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -344,17 +344,17 @@
 | case_442 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=2, tool_calls=0 |
 | case_443 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (2 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=2, tool_calls=0 |
 | case_444 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (3 placements), and compliant allocation ($95 funded, $25 unallocated).; trace_steps=1, tool_calls=0 |
-| case_446 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($122 funded, $54 unallocated).; trace_steps=1, tool_calls=0 |
+| case_446 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($122 funded, $54 unallocated).; trace_steps=1, tool_calls=0 |
 | case_447 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_448 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_449 | PASS | OK | OK | OK | Valid evidence (8 refs), exact metrics (4 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_449 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_450 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (6 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_451 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_452 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_453 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $130 unallocated).; trace_steps=2, tool_calls=0 |
-| case_454 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_455 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_456 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_454 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_455 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_456 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_457 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (4 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_458 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_459 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($110 funded, $30 unallocated).; trace_steps=1, tool_calls=0 |
@@ -377,32 +377,32 @@
 | case_479 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_480 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (2 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_481 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $140 unallocated).; trace_steps=2, tool_calls=0 |
-| case_482 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($67 funded, $68 unallocated).; trace_steps=1, tool_calls=0 |
+| case_482 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($67 funded, $68 unallocated).; trace_steps=1, tool_calls=0 |
 | case_483 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_484 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_485 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_486 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_487 | PASS | OK | OK | OK | Valid evidence (7 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $120 unallocated).; trace_steps=1, tool_calls=0 |
 | case_488 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (2 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_490 | PASS | OK | OK | OK | Valid evidence (8 refs), exact metrics (3 placements), and compliant allocation ($163 funded, $41 unallocated).; trace_steps=1, tool_calls=0 |
+| case_490 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($78 funded, $126 unallocated).; trace_steps=1, tool_calls=0 |
 | case_491 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (6 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_492 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($77 funded, $78 unallocated).; trace_steps=1, tool_calls=0 |
-| case_494 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_495 | PASS | OK | OK | OK | Valid evidence (7 refs), exact metrics (2 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_494 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_495 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_497 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $145 unallocated).; trace_steps=1, tool_calls=0 |
 | case_498 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($72 funded, $73 unallocated).; trace_steps=1, tool_calls=0 |
 | case_499 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_500 | PASS | OK | OK | OK | Valid evidence (8 refs), exact metrics (2 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_501 | PASS | OK | OK | OK | Valid evidence (12 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_500 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': None, 'reference': "The proposed test aims to see if a 'result verification cue' improves practice runs. I recommend testing ad_187 (which explicitly includes 'Verify the assigned workflow result before finishing the exercise' in the copy) against the current control ad_139.", 'element': 'Launch A/B test comparing ad_139 and ad_187.', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_501 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_502 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_503 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_503 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_505 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($110 funded, $40 unallocated).; trace_steps=1, tool_calls=0 |
 | case_507 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_510 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_512 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($97 funded, $28 unallocated).; trace_steps=1, tool_calls=0 |
 | case_513 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_514 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($62 funded, $63 unallocated).; trace_steps=1, tool_calls=0 |
-| case_515 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($65 funded, $85 unallocated).; trace_steps=1, tool_calls=0 |
+| case_515 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($65 funded, $85 unallocated).; trace_steps=1, tool_calls=0 |
 | case_516 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_517 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_518 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -417,7 +417,7 @@
 | case_529 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($97 funded, $28 unallocated).; trace_steps=1, tool_calls=0 |
 | case_531 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_532 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_533 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($90 funded, $70 unallocated).; trace_steps=1, tool_calls=0 |
+| case_533 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': None, 'reference': "The proposed test question 'would showing the exact workflow earlier change qualified orders?' is highly relevant. Based on media inspections, the current ads (e.g., ad_42, 00:07–00:13) show the workflow late. I recommend a new creative concept that moves the product demo (Quick Share or RCS messaging) to the opening 00:00–00:03 segment to test if earlier clarity improves retention.", 'element': 'creative', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
 | case_534 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_535 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($41 funded, $99 unallocated).; trace_steps=1, tool_calls=0 |
 | case_536 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -455,25 +455,25 @@
 | case_575 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($110 funded, $40 unallocated).; trace_steps=1, tool_calls=0 |
 | case_576 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (2 placements), and compliant allocation ($67 funded, $68 unallocated).; trace_steps=1, tool_calls=0 |
 | case_577 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_578 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($70 funded, $70 unallocated).; trace_steps=1, tool_calls=0 |
+| case_578 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($70 funded, $70 unallocated).; trace_steps=1, tool_calls=0 |
 | case_579 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_580 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_581 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_581 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_582 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_584 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($115 funded, $45 unallocated).; trace_steps=1, tool_calls=0 |
 | case_585 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($110 funded, $40 unallocated).; trace_steps=1, tool_calls=0 |
 | case_586 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $155 unallocated).; trace_steps=1, tool_calls=0 |
 | case_587 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_588 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_588 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_589 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $125 unallocated).; trace_steps=1, tool_calls=0 |
 | case_590 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_591 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($112 funded, $43 unallocated).; trace_steps=1, tool_calls=0 |
-| case_592 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $204 unallocated).; trace_steps=1, tool_calls=0 |
+| case_592 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $204 unallocated).; trace_steps=1, tool_calls=0 |
 | case_593 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (6 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_595 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_596 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_597 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($62 funded, $63 unallocated).; trace_steps=1, tool_calls=0 |
-| case_598 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($142 funded, $65 unallocated).; trace_steps=1, tool_calls=0 |
+| case_598 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': 'ad_153', 'brief': 'To test if leading with compatibility improves outcomes, use ad_153 (which explicitly instructs users to check their model first) against ad_34 (which focuses on product features). This test will determine if explicit guidance reduces returns and improves conversion efficiency.', 'element': 'creative', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
 | case_599 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_600 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($50 funded, $90 unallocated).; trace_steps=1, tool_calls=0 |
 | case_601 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -485,7 +485,7 @@
 | case_607 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_608 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_609 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($65 funded, $65 unallocated).; trace_steps=1, tool_calls=0 |
-| case_610 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_610 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': 'ad_182', 'reference': "The copy 'Check availability for the Coastal Collection open earbuds first.' directly addresses the user's request to prioritize SKU availability before the collection message. This ad uses the same media as ad_123, which features the required Coastal Collection open-ear earbuds.", 'element': 'Activate ad_182 for future testing or rollout, as it aligns with the requested messaging strategy while maintaining the required product focus.', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
 | case_611 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_612 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_613 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -499,14 +499,14 @@
 | case_624 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (6 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_625 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($128 funded, $27 unallocated).; trace_steps=1, tool_calls=0 |
 | case_626 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_627 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_627 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': 'ad_203', 'reference': "The current creative (media/github/automate-release-notes-1123269653856922.mp4) shows the generated draft at 00:08-00:11. To better align with the 'output-verification' requirement, edit the final frame (00:11) to zoom in on the 'Highlights' section of the release notes draft, ensuring the text is legible for the user to verify against their practice organization exercise.", 'element': "Edit final frame for improved legibility of the 'Highlights' section.", 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
 | case_628 | PASS | OK | OK | OK | Valid evidence (7 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $10 unallocated).; trace_steps=1, tool_calls=0 |
 | case_629 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($77 funded, $78 unallocated).; trace_steps=1, tool_calls=0 |
 | case_631 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($75 funded, $55 unallocated).; trace_steps=1, tool_calls=0 |
 | case_632 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_634 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $155 unallocated).; trace_steps=1, tool_calls=0 |
 | case_635 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($23 funded, $107 unallocated).; trace_steps=1, tool_calls=0 |
-| case_638 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
+| case_638 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': 'ad_188', 'reference': "The current creative (media/amul/nashik-scooping-parlour-1931441694681199.jpg) displays an incorrect address ('PLOT NO.-29... SAMBHAJINAGAR'). Per the production rule, the creative must be cropped to display only the top 76% of the image to exclude the incorrect address while keeping the copy and CTA unchanged.", 'element': 'Crop image to top 76%', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
 | case_639 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_640 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_641 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |

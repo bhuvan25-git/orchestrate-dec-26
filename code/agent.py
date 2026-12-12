@@ -372,6 +372,37 @@ def run_case(
         plan["allocations_json"] = valid_allocs
         plan["unallocated_budget_usd"] = _clean_num(rem)
 
+    # Normalize creative_recommendations_json to guarantee {"ad_variant_id", "element", "proposed_change", ...}
+    norm_creatives = []
+    for cr in plan.get("creative_recommendations_json", []) or []:
+        if not isinstance(cr, dict):
+            continue
+        cr_copy = dict(cr)
+        if "element" not in cr_copy or not cr_copy.get("element"):
+            cr_copy["element"] = (
+                cr_copy.pop("recommendation_type", None)
+                or cr_copy.pop("action", None)
+                or cr_copy.pop("target", None)
+                or "creative"
+            )
+        if "proposed_change" not in cr_copy or not cr_copy.get("proposed_change"):
+            chg = cr_copy.pop("changes", None)
+            if isinstance(chg, dict):
+                chg_str = "; ".join(f"{k}: {v}" for k, v in chg.items())
+            else:
+                chg_str = None
+            cr_copy["proposed_change"] = (
+                cr_copy.pop("recommendation", None)
+                or cr_copy.pop("description", None)
+                or cr_copy.pop("details", None)
+                or cr_copy.pop("rationale", None)
+                or chg_str
+                or ""
+            )
+        if "ad_variant_id" not in cr_copy:
+            cr_copy["ad_variant_id"] = None
+        norm_creatives.append(cr_copy)
+
     # Normalize evidence_refs_json to guarantee {"source_id": ..., "detail": ...}
     norm_refs = []
     for ref in plan.get("evidence_refs_json", []) or []:
@@ -392,7 +423,7 @@ def run_case(
         "allocations_json": json.dumps(plan.get("allocations_json", []), separators=(",", ":"), ensure_ascii=False),
         "unallocated_budget_usd": str(_clean_num(float(plan.get("unallocated_budget_usd", budget_usd)))),
         "decision_metrics_json": json.dumps(decision_metrics, separators=(",", ":"), ensure_ascii=False),
-        "creative_recommendations_json": json.dumps(plan.get("creative_recommendations_json", []), separators=(",", ":"), ensure_ascii=False),
+        "creative_recommendations_json": json.dumps(norm_creatives, separators=(",", ":"), ensure_ascii=False),
         "comparisons_json": json.dumps(plan.get("comparisons_json", []), separators=(",", ":"), ensure_ascii=False),
         "evidence_refs_json": json.dumps(norm_refs, separators=(",", ":"), ensure_ascii=False),
         "rationale": " ".join(str(plan.get("rationale", "")).split()),

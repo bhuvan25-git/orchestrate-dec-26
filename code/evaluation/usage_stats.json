@@ -14,21 +14,21 @@
       "provider": "google",
       "model": "gemini-3.5-flash",
       "stage": "agent",
-      "calls": 13,
-      "input_tokens": 79511,
-      "output_tokens": 10005,
+      "calls": 14,
+      "input_tokens": 84440,
+      "output_tokens": 10959,
       "cached_tokens": 0,
-      "estimated_cost_usd": 0.01793
+      "estimated_cost_usd": 0.019241
     },
     {
       "provider": "google",
       "model": "gemini-3.1-flash-lite",
       "stage": "agent",
-      "calls": 118,
-      "input_tokens": 666262,
-      "output_tokens": 60156,
-      "cached_tokens": 8135,
-      "estimated_cost_usd": 0.068016
+      "calls": 214,
+      "input_tokens": 1247258,
+      "output_tokens": 131209,
+      "cached_tokens": 20322,
+      "estimated_cost_usd": 0.132907
     }
   ]
 }
