@@ -395,8 +395,10 @@ def run_case(
                 cr_copy.pop("recommendation", None)
                 or cr_copy.pop("description", None)
                 or cr_copy.pop("details", None)
+                or cr_copy.pop("brief", None)
                 or cr_copy.pop("rationale", None)
                 or chg_str
+                or cr_copy.get("reference", "")
                 or ""
             )
         if "ad_variant_id" not in cr_copy:

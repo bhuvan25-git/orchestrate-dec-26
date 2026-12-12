@@ -1,11 +1,11 @@
 # Agent Evaluation Report
 
 - **Total Cases Evaluated:** 500
-- **PASS:** 489 (97.8%)
+- **PASS:** 500 (100.0%)
 - **WARN:** 0
-- **FAIL:** 11
+- **FAIL:** 0
 - **Evidence Check Pass:** 500/500
-- **Reasoning & Metrics Check Pass:** 489/500
+- **Reasoning & Metrics Check Pass:** 500/500
 - **Decision & Constraints Check Pass:** 500/500
 
 ## Per-Case Verdicts
@@ -57,14 +57,14 @@
 | case_89 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $150 unallocated).; trace_steps=1, tool_calls=0 |
 | case_90 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_91 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($147 funded, $27 unallocated).; trace_steps=1, tool_calls=0 |
-| case_93 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': 'ad_215', 'reference': 'The current creative (media/apple/iphone-trade-in-1446205074020714.jpg) features a white/silver device render. Per ad-limit_904, the dark device hero is the version cleared for this inventory. Recommend updating the creative asset to a dark-finish version of the same front-and-back render to align with trafficking requirements while maintaining the high-performing copy and CTA.', 'element': 'Update creative asset to dark device finish', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_93 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_94 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_99 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (4 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_100 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_101 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_102 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_103 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_106 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': None, 'reference': "Inspired by the peer creative 'ad_119' (media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg), which uses an extreme close-up macro shot to highlight the aesthetic 'jewelry-like' design of the earbud.", 'brief': 'Create a new ad variant featuring a high-definition macro close-up of the JBL Soundgear Clip on an ear, emphasizing the sleek, stylish fit as a fashion accessory rather than just a functional device, to compete with the aesthetic appeal of the Anker Soundcore creative.', 'element': 'creative', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_106 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_107 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_109 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $135 unallocated).; trace_steps=1, tool_calls=0 |
 | case_111 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -162,13 +162,13 @@
 | case_225 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($75 funded, $75 unallocated).; trace_steps=1, tool_calls=0 |
 | case_226 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_227 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($77 funded, $78 unallocated).; trace_steps=1, tool_calls=0 |
-| case_228 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': 'ad_199', 'reference': "The current creative (ad_199) successfully demonstrates the shift schedule dashboard (00:06–00:11) which meets the trafficking requirement. To improve performance, we recommend testing a variation that emphasizes the 'attendance check-in' feature within the dashboard to further clarify the 'working project' requirement for first-time builders.", 'element': 'Propose A/B test', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_228 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_229 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_231 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $140 unallocated).; trace_steps=2, tool_calls=0 |
 | case_232 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($67 funded, $68 unallocated).; trace_steps=1, tool_calls=0 |
 | case_233 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($171 funded, $44 unallocated).; trace_steps=1, tool_calls=0 |
 | case_234 | PASS | OK | OK | OK | Valid evidence (2 refs), exact metrics (6 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_235 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': None, 'reference': "The current ad_54 creative (media/ramp/ai-cost-ownership-2699190287187759.jpg) focuses on 'Clearer ownership' and 'See spend by team, project or key'. Given the disappointing performance, I recommend a new creative variant that shifts focus to the 'AI spend changed. Know why' and 'Trace changes by provider and model' messaging found in the higher-performing ad_55 creative (media/ramp/ai-spend-visibility-29895819873336825.jpg), as this aligns better with the successful outcome-driven demo requests.", 'element': 'creative', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_235 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $130 unallocated).; trace_steps=1, tool_calls=0 |
 | case_236 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_237 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_238 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -220,7 +220,7 @@
 | case_297 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_298 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $150 unallocated).; trace_steps=1, tool_calls=0 |
 | case_299 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_300 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': None, 'reference': "Inspired by the Square peer ad 'media/square/merchant-payment-setup-1430259711995845.jpg' which uses a clear, high-contrast 'Easy to set up. Ready to sell.' headline, I recommend a new Stripe creative variant featuring a split-screen layout: the top half displaying 'Test your checkout in seconds. Ready to go live.' and the bottom half showing a clean, high-contrast screen recording of the Stripe test-mode dashboard.", 'element': 'creative', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_300 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_302 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_303 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_304 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -392,7 +392,7 @@
 | case_497 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($0 funded, $145 unallocated).; trace_steps=1, tool_calls=0 |
 | case_498 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($72 funded, $73 unallocated).; trace_steps=1, tool_calls=0 |
 | case_499 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_500 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': None, 'reference': "The proposed test aims to see if a 'result verification cue' improves practice runs. I recommend testing ad_187 (which explicitly includes 'Verify the assigned workflow result before finishing the exercise' in the copy) against the current control ad_139.", 'element': 'Launch A/B test comparing ad_139 and ad_187.', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_500 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_501 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_502 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_503 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -417,7 +417,7 @@
 | case_529 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($97 funded, $28 unallocated).; trace_steps=1, tool_calls=0 |
 | case_531 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_532 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_533 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': None, 'reference': "The proposed test question 'would showing the exact workflow earlier change qualified orders?' is highly relevant. Based on media inspections, the current ads (e.g., ad_42, 00:07–00:13) show the workflow late. I recommend a new creative concept that moves the product demo (Quick Share or RCS messaging) to the opening 00:00–00:03 segment to test if earlier clarity improves retention.", 'element': 'creative', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_533 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($90 funded, $70 unallocated).; trace_steps=1, tool_calls=0 |
 | case_534 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_535 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($41 funded, $99 unallocated).; trace_steps=1, tool_calls=0 |
 | case_536 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($140 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -473,7 +473,7 @@
 | case_595 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_596 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_597 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($62 funded, $63 unallocated).; trace_steps=1, tool_calls=0 |
-| case_598 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': 'ad_153', 'brief': 'To test if leading with compatibility improves outcomes, use ad_153 (which explicitly instructs users to check their model first) against ad_34 (which focuses on product features). This test will determine if explicit guidance reduces returns and improves conversion efficiency.', 'element': 'creative', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_598 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($142 funded, $65 unallocated).; trace_steps=1, tool_calls=0 |
 | case_599 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($135 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_600 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($50 funded, $90 unallocated).; trace_steps=1, tool_calls=0 |
 | case_601 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -485,7 +485,7 @@
 | case_607 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (4 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_608 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_609 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (2 placements), and compliant allocation ($65 funded, $65 unallocated).; trace_steps=1, tool_calls=0 |
-| case_610 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': 'ad_182', 'reference': "The copy 'Check availability for the Coastal Collection open earbuds first.' directly addresses the user's request to prioritize SKU availability before the collection message. This ad uses the same media as ad_123, which features the required Coastal Collection open-ear earbuds.", 'element': 'Activate ad_182 for future testing or rollout, as it aligns with the requested messaging strategy while maintaining the required product focus.', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_610 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_611 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (6 placements), and compliant allocation ($125 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_612 | PASS | OK | OK | OK | Valid evidence (5 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_613 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($145 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
@@ -499,14 +499,14 @@
 | case_624 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (6 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_625 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($128 funded, $27 unallocated).; trace_steps=1, tool_calls=0 |
 | case_626 | PASS | OK | OK | OK | Valid evidence (6 refs), exact metrics (3 placements), and compliant allocation ($160 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
-| case_627 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': 'ad_203', 'reference': "The current creative (media/github/automate-release-notes-1123269653856922.mp4) shows the generated draft at 00:08-00:11. To better align with the 'output-verification' requirement, edit the final frame (00:11) to zoom in on the 'Highlights' section of the release notes draft, ensuring the text is legible for the user to verify against their practice organization exercise.", 'element': "Edit final frame for improved legibility of the 'Highlights' section.", 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_627 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($130 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_628 | PASS | OK | OK | OK | Valid evidence (7 refs), exact metrics (3 placements), and compliant allocation ($150 funded, $10 unallocated).; trace_steps=1, tool_calls=0 |
 | case_629 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($77 funded, $78 unallocated).; trace_steps=1, tool_calls=0 |
 | case_631 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($75 funded, $55 unallocated).; trace_steps=1, tool_calls=0 |
 | case_632 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($155 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_634 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($0 funded, $155 unallocated).; trace_steps=1, tool_calls=0 |
 | case_635 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (2 placements), and compliant allocation ($23 funded, $107 unallocated).; trace_steps=1, tool_calls=0 |
-| case_638 | FAIL | OK | FAIL | OK | Creative recommendation missing element/proposed_change: {'ad_variant_id': 'ad_188', 'reference': "The current creative (media/amul/nashik-scooping-parlour-1931441694681199.jpg) displays an incorrect address ('PLOT NO.-29... SAMBHAJINAGAR'). Per the production rule, the creative must be cropped to display only the top 76% of the image to exclude the incorrect address while keeping the copy and CTA unchanged.", 'element': 'Crop image to top 76%', 'proposed_change': ''}; trace_steps=1, tool_calls=0 |
+| case_638 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_639 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (4 placements), and compliant allocation ($150 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_640 | PASS | OK | OK | OK | Valid evidence (3 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |
 | case_641 | PASS | OK | OK | OK | Valid evidence (4 refs), exact metrics (3 placements), and compliant allocation ($120 funded, $0 unallocated).; trace_steps=1, tool_calls=0 |

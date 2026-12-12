@@ -24,11 +24,11 @@
       "provider": "google",
       "model": "gemini-3.1-flash-lite",
       "stage": "agent",
-      "calls": 214,
-      "input_tokens": 1247258,
-      "output_tokens": 131209,
+      "calls": 225,
+      "input_tokens": 1315137,
+      "output_tokens": 139875,
       "cached_tokens": 20322,
-      "estimated_cost_usd": 0.132907
+      "estimated_cost_usd": 0.140598
     }
   ]
 }
