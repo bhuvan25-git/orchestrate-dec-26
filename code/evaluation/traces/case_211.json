@@ -1,0 +1,24 @@
+{
+  "case_id": "case_211",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_211",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_770\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_769\"},\"spend_usd\":1570.38,\"qualifying_outcomes\":308,\"primary\":{\"name\":\"net_value\",\"value\":6437.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":3.57,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_769\"},\"spend_usd\":1570.38,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"net_value\",\"value\":3525.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_770\"},\"spend_usd\":1570.38,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"net_value\",\"value\":3161.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.02,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_770\"},\"spend_usd\":1570.38,\"qualifying_outcomes\":364,\"primary\":{\"name\":\"net_value\",\"value\":7893.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.55,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_771\"},\"spend_usd\":4187.54,\"qualifying_outcomes\":350,\"primary\":{\"name\":\"net_value\",\"value\":4912.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.62,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_771\"},\"spend_usd\":2966.18,\"qualifying_outcomes\":476,\"primary\":{\"name\":\"net_value\",\"value\":9409.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.65,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_770\",\"detail\":\"Scope 770 (Northeast desktop) is bookable and eligible with a max spend limit of USD 125.0.\"},{\"source_id\":\"delivery_1493\",\"detail\":\"Ad variant ad_51 in Scope 770 generated USD 7,893.62 in net value with a late gift delivery rate of 4.55% (meeting the <=8% limit).\"},{\"source_id\":\"delivery_1492\",\"detail\":\"Ad variant ad_50 in Scope 770 generated USD 3,161.62 in net value with a late gift delivery rate of 6.02%.\"}]",
+    "rationale": "The remaining budget of USD 125.0 is allocated entirely to ad variant ad_51 in scope_770 (Northeast desktop), which is bookable and eligible. Ad_51 achieved the highest net value (USD 7,893.62) and superior efficiency among bookable placements while safely satisfying the late gift delivery rate secondary limit (4.55% vs. 8% limit). Breakdown by product/variant and delivery region matters because country home playsets (ad_51) significantly outperformed cozy cottage playsets (ad_50) in net contribution."
+  }
+}

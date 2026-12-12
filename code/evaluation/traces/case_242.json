@@ -1,0 +1,24 @@
+{
+  "case_id": "case_242",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-16",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_242",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1188\"},\"allocation_usd\":130.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1188\"},\"spend_usd\":567.63,\"qualifying_outcomes\":133,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1188\"},\"spend_usd\":567.63,\"qualifying_outcomes\":133,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.02,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_99\",\"scope\":{\"scope_id\":\"scope_1189\"},\"spend_usd\":691.32,\"qualifying_outcomes\":175,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_98\",\"recommendation_type\":\"copy_edit\",\"action\":\"edit\",\"details\":\"Move the first-order cue and early-access wording earlier in the copy to align with placement approval requirements and reduce low-intent installs.\",\"reference\":\"Ad ad_98 copy: 'Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.'\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1188\",\"detail\":\"Colorado scope_1188 is eligible and bookable with max spend USD 130.\"},{\"source_id\":\"delivery_2111\",\"detail\":\"Ad ad_98 in scope_1188 meets secondary limits (7-day uninstall rate 7.02% <= 10%) and has confirmed performance.\"},{\"source_id\":\"delivery_2110\",\"detail\":\"Ad ad_97 in scope_1188 has a slightly higher 7-day uninstall rate (7.41%) compared to ad_98 (7.02%).\"}]",
+    "rationale": "Under scope_1188 (Colorado), ad_98 is fully eligible, bookable, and meets the 7-day uninstall rate limit (7.02% <= 10%), outperforming ad_97 slightly on retention while matching outcome cost. We allocate the full remaining budget of USD 130 to ad_98. To satisfy placement approval requirements regarding early-access drop wording and visual, ad_98 should keep its visual asset while updating its copy to introduce first-order and early-access cues earlier."
+  }
+}

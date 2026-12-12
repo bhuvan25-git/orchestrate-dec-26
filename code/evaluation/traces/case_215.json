@@ -1,0 +1,24 @@
+{
+  "case_id": "case_215",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_215",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_781\"},\"allocation_usd\":160.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_780\"},\"spend_usd\":479.75,\"qualifying_outcomes\":95,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.27,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_780\"},\"spend_usd\":479.75,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.94,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_781\"},\"spend_usd\":479.75,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.32,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_781\"},\"spend_usd\":479.75,\"qualifying_outcomes\":115,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.55,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_782\"},\"spend_usd\":1279.4,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.74,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_782\"},\"spend_usd\":906.2,\"qualifying_outcomes\":155,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.75,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_781\",\"detail\":\"Only scope_781 (Atlanta desktop) is eligible and bookable with a max spend of USD 160.0.\"},{\"source_id\":\"delivery_1514\",\"detail\":\"Ad variant ad_82 in scope_781 delivered 115 fulfilled first grocery orders at $4.17 cost per outcome with a 7.55% substitution rate (passing the <=10% limit).\"},{\"source_id\":\"delivery_1513\",\"detail\":\"Ad variant ad_81 in scope_781 delivered 50 outcomes at $9.60 cost per outcome with a 7.32% substitution rate.\"}]",
+    "rationale": "To achieve the most efficient qualified delivery for fulfilled first grocery orders within the remaining budget of USD 160, we allocate the full USD 160 to ad variant ad_82 in the only eligible and bookable scope (scope_781, Atlanta desktop). Ad variant ad_82 achieved a superior cost per outcome of USD 4.17 compared to ad_81's USD 9.60, while successfully meeting the substitution rate secondary limit of <=10% (7.55% vs 7.32%). Evaluating the regional and device breakdown matters because campaign eligibility and delivery caps restrict spend strictly to Atlanta desktop (scope_781) up to its USD 160 maximum spend limit."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_210",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_210",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "125",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_427\"},\"spend_usd\":587.85,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.16,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_427\"},\"spend_usd\":698.05,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.47,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_428\"},\"spend_usd\":293.9,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":29.39,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":8.47,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_427\",\"detail\":\"Northeast scope eligible for YouTube in-feed desktop Windows.\"},{\"source_id\":\"scope_428\",\"detail\":\"West Coast scope is not eligible (eligible = 0).\"},{\"source_id\":\"delivery_964\",\"detail\":\"Ad ad_135 in scope_427 has effective_max_spend_usd = 0.0 and is_bookable = false with a pending primary metric outcome.\"},{\"source_id\":\"delivery_965\",\"detail\":\"Ad ad_136 in scope_427 has effective_max_spend_usd = 0.0 and is_bookable = false.\"},{\"source_id\":\"delivery_966\",\"detail\":\"Ad ad_135 in scope_428 has scope_eligible = false and is_bookable = false.\"}]",
+    "rationale": "No placements qualify as bookable (`is_bookable` is false for all delivery lines), and effective max spend caps are USD 0.0 across all eligible scopes. Therefore, USD 125.0 remains unallocated. Per account notes, ad_135 has a settled count of zero confirmed qualifying outcomes in its delivery line (delivery_964 has null/pending qualifying outcomes and settled outcome count of zero verified from report outcome-report_1975), meaning a follow-up creative test for ad_135 is recommended."
+  }
+}

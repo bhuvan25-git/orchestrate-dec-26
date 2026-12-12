@@ -1,0 +1,24 @@
+{
+  "case_id": "case_124",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_124",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"allocation_usd\":72.0}]",
+    "unallocated_budget_usd": "73",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":383.05,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":454.85,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.48,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_382\"},\"spend_usd\":191.55,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.27,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_381\",\"detail\":\"Scope 381 is eligible with max spend USD 145.0.\"},{\"source_id\":\"delivery_894\",\"detail\":\"Ad ad_114 in scope 381 is bookable with effective max spend USD 72.0, primary cost_per_outcome USD 9.10, and secondary verification failure rate 7.48% (meets limit <=10%).\"},{\"source_id\":\"delivery_893\",\"detail\":\"Ad ad_113 in scope 381 is not bookable (is_bookable: false, outcomes count 0).\"}]",
+    "rationale": "We commit USD 72.0 to ad_114 in scope_381, which is the maximum approved spend ceiling under ad-limit_83 and meets all verification criteria. Ad ad_113 has a settled count of zero outcomes and is not bookable, fulfilling the account note condition. The remaining USD 73.0 of the budget is unallocated because ad_114 is capped at its USD 72 limit and no other placements qualify."
+  }
+}

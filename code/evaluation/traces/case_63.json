@@ -1,0 +1,24 @@
+{
+  "case_id": "case_63",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_63",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "145",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_345\"},\"spend_usd\":414.16,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":48,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_345\"},\"spend_usd\":414.16,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":64,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.46,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_346\"},\"spend_usd\":414.16,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":108,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.26,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_345\",\"detail\":\"Dallas–Fort Worth scope is eligible for AT&T.\"},{\"source_id\":\"ad-limit_707\",\"detail\":\"Ad 28 signed block quote is $131, which exceeds the remaining budget ($145) when considering whole blocks only or not bookable due to effective max spend.\"},{\"source_id\":\"ad-limit_709\",\"detail\":\"Ad 29 signed block quote is $62. Historical spend: $414.16. Historical qualifying outcomes: 64. Formula: (62 / 414.16) * 64 = 9.57 outcomes -> rounded down to 9 completed households. Both Ad 28 and Ad 29 have is_bookable: false and effective_max_spend_usd: 0.0.\"}]",
+    "rationale": "AT&T can book just one activation block in Dallas–Fort Worth. Evaluating the two eligible ads in scope_345 using the signed block quotes and historical delivery: Ad 28 has a quote of $131 (historical spend $414.16, 48 outcomes -> projected floor of 4 outcomes), and Ad 29 has a quote of $62 (historical spend $414.16, 64 outcomes -> projected floor of (62 / 414.16) * 64 = 9.57, rounded down to 9 completed households). Both ads have met the secondary transfer failure rate limit (7.69% and 7.46% vs <=10% limit). However, because `is_bookable` is false and `effective_max_spend_usd` is 0.0 for both placements in the provided database records, no budget can be allocated. Therefore, 0 blocks are booked and the full $145 remains unallocated."
+  }
+}

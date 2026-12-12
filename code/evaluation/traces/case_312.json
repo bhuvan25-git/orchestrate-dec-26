@@ -1,0 +1,24 @@
+{
+  "case_id": "case_312",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_312",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "145",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_838\"},\"spend_usd\":941.05,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_839\"},\"spend_usd\":941.05,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.35,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_838\",\"detail\":\"Scope 838 (Greater London) has scope_max_spend_usd of 0.0.\"},{\"source_id\":\"scope_839\",\"detail\":\"Scope 839 (West Midlands) has scope_max_spend_usd of 0.0.\"},{\"source_id\":\"delivery_1602\",\"detail\":\"Placement delivery_1602 (ad_67 in scope_838) has effective_max_spend_usd of 0.0 and is_bookable: false.\"},{\"source_id\":\"delivery_1603\",\"detail\":\"Placement delivery_1603 (ad_68 in scope_839) has effective_max_spend_usd of 0.0 and is_bookable: false.\"}]",
+    "rationale": "No additional spend can be utilized for fulfilled featured multipack orders because all qualifying scopes and placements currently have an effective maximum spend of USD 0.0 and are not bookable (`is_bookable: false`), as confirmed by local operations updates. Consequently, the entire budget of USD 145 remains unallocated."
+  }
+}

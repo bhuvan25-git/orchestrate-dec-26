@@ -1,0 +1,24 @@
+{
+  "case_id": "case_266",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-14",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_266",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_810\"},\"allocation_usd\":65.0},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_811\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "30",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_810\"},\"spend_usd\":365.16,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":17.97,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_810\"},\"spend_usd\":365.16,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":15.56,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_811\"},\"spend_usd\":388.0,\"qualifying_outcomes\":16,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":24.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":17.71,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1560\",\"detail\":\"Ad ad_54 in scope_810 achieved confirmed cost_per_outcome of 7.02 USD with secondary metric 17.97% <= 20% limit (meets_limit: true) and effective max spend 65.0 USD.\"},{\"source_id\":\"delivery_1561\",\"detail\":\"Ad ad_55 in scope_810 had a higher cost per outcome of 13.04 USD.\"},{\"source_id\":\"delivery_1562\",\"detail\":\"Ad ad_55 in scope_811 is bookable with effective max spend 35.0 USD, cost_per_outcome of 24.25 USD, and secondary metric 17.71% <= 20% limit (meets_limit: true).\"}]",
+    "rationale": "We fund the best-performing qualifying ad variant in each approved market up to its effective max spend. In scope_810 (Northeast), ad_54 significantly outperforms ad_55 with a cost per outcome of $7.02 (meeting the no-show rate limit at 17.97%), so we allocate its full max spend of $65.00. In scope_811 (West Coast), ad_55 is the available bookable placement and meets the secondary limit (17.71% no-show rate), receiving its full max spend of $35.00. This totals $100.00 in allocations, leaving $30.00 unallocated out of the $130.00 budget due to placement cap limits."
+  }
+}

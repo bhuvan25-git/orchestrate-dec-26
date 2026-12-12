@@ -1,0 +1,24 @@
+{
+  "case_id": "case_184",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_184",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_169\",\"scope\":{\"scope_id\":\"scope_196\"},\"allocation_usd\":155.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_196\"},\"spend_usd\":734.34,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":16.67,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_169\",\"scope\":{\"scope_id\":\"scope_196\"},\"spend_usd\":734.34,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":17.36,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_197\"},\"spend_usd\":624.24,\"qualifying_outcomes\":186,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":17.19,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_184\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening copy line (“Ask a participating dealer to book a Kangoo E-Tech electric test drive.”) and CTA (“See Details” vs. “Learn More”).\",\"held_fixed\":\"Audience eligibility, platform, placement, delivery dates, media asset (`media/renault/discover-kangoo-28046608111677272.jpg`), offer, original body copy, and total arm spend.\",\"finding\":\"Arm B (ad_169) achieved 156 qualifying outcomes at a cost per outcome of $4.71 and a dealer no-show rate of 17.36% (meeting the <=18% limit). Arm A (ad_75) achieved 72 qualifying outcomes at a cost per outcome of $10.20 and a dealer no-show rate of 16.67% (meeting the limit). Arm B significantly improved cost efficiency and outcome volume while maintaining compliance.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_184\",\"detail\":\"Campaign request details, success event, budget, and secondary limit.\"},{\"source_id\":\"ab-test_184\",\"detail\":\"Completed A/B test comparing control (ad_75) and treatment (ad_169) in Greater London.\"},{\"source_id\":\"delivery_629\",\"detail\":\"Performance metrics for winning variant ad_169 in scope_196 ($4.71 CPO, 156 outcomes, 17.36% no-show rate).\"},{\"source_id\":\"scope_196\",\"detail\":\"Eligible Greater London scope with max spend USD 155.0.\"}]",
+    "rationale": "We can claim that adding the specific action-oriented opening copy ('Ask a participating dealer to book a Kangoo E-Tech electric test drive.') and updating the CTA to 'See Details' (ad_169) more than doubled attended eligible Kangoo E-Tech test drives and reduced cost per outcome from $10.20 to $4.71 in Greater London while keeping the dealer no-show rate within the 18% limit (17.36%). We can repeat this winning creative edit across other eligible small-fleet van buyer scopes. The full remaining campaign budget of $155.0 is allocated entirely to ad_169 in scope_196 up to its effective max spend cap."
+  }
+}

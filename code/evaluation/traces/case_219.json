@@ -1,0 +1,24 @@
+{
+  "case_id": "case_219",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_219",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_137\"},\"allocation_usd\":130.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_137\"},\"spend_usd\":880.16,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.73,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_146\",\"scope\":{\"scope_id\":\"scope_137\"},\"spend_usd\":528.08,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_146\",\"scope\":{\"scope_id\":\"scope_139\"},\"spend_usd\":352.08,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_138\"},\"spend_usd\":748.0,\"qualifying_outcomes\":232,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":9.17,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_219\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Caption prefix ('Choose a pickup time in the Starbucks app before you leave.') added in arm_02 (ad_146) vs incumbent arm_01 (ad_13).\",\"held_fixed\":\"Offer, CTA, same media and original body copy, market, channel, and delivery dates.\",\"finding\":\"Arm 01 (ad_13) achieved a confirmed cost per outcome of $8.46 (104 outcomes on $880.16 spend) with a 7-day uninstall rate of 8.73% (meets limit <=10%). Arm 02 delivery_540 (ad_146) in Seattle achieved a cost per outcome of $11.00 (48 outcomes on $528.08 spend) with an 8.0% uninstall rate (meets limit <=10%). Therefore, we cannot credit the new caption opening; the incumbent ad_13 performs better on cost per outcome ($8.46 vs $11.00).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_219\",\"detail\":\"Campaign constraints, objective (cost_per_outcome), success event, budget (USD 130), and secondary metric limit.\"},{\"source_id\":\"scope_137\",\"detail\":\"Seattle eligible scope with max spend USD 130.\"},{\"source_id\":\"delivery_539\",\"detail\":\"Ad ad_13 performance in Seattle scope_137: spend $880.16, outcomes 104, cost per outcome $8.46, 7-day uninstall rate 8.73% (meets limit).\"},{\"source_id\":\"delivery_540\",\"detail\":\"Ad ad_146 performance in Seattle scope_137: spend $528.08, outcomes 48, cost per outcome $11.00, 7-day uninstall rate 8.0% (meets limit).\"},{\"source_id\":\"ab-test_219\",\"detail\":\"A/B test details comparing control ad_13 and treatment ad_146.\"}]",
+    "rationale": "Reviewing the delivery blocks behind the caption lift in Seattle (scope_137), incumbent ad_13 (delivery_539) achieved a cost per outcome of $8.46 with a 7-day uninstall rate of 8.73%, whereas treatment ad_146 (delivery_540) with the new caption opening recorded a higher cost per outcome of $11.00 (uninstall rate 8.0%). Therefore, we cannot credit the new opening; the next test needs a different assignment, and we allocate the remaining $130 budget entirely to incumbent ad_13 in scope_137."
+  }
+}

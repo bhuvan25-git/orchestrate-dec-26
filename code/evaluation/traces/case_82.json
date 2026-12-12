@@ -1,0 +1,24 @@
+{
+  "case_id": "case_82",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_82",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1381\"},\"allocation_usd\":72.0},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1382\"},\"allocation_usd\":53.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1381\"},\"spend_usd\":407.45,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1382\"},\"spend_usd\":407.45,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.47,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_135\",\"ad_136\"],\"varied\":\"Whether the ad shows a passing test result before the demo preview\",\"held_fixed\":\"Target audience region, platform, and core campaign messaging\",\"decision_rule\":\"Select the variant yielding the lowest cost per verified review while meeting the secondary test failure rate limit (<=\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ad-limit_490\",\"detail\":\"Signed spend clearance of $72.0 for ad_135 in scope_1381 effective 2026-10-05.\"},{\"source_id\":\"ad-limit_491\",\"detail\":\"Signed spend clearance of $53.0 for ad_136 in scope_1382 effective 2026-10-05.\"},{\"source_id\":\"delivery_2376\",\"detail\":\"ad_135 confirmed primary cost per outcome $5.09 and secondary failure rate 9.09% (passing limit).\"},{\"source_id\":\"delivery_2377\",\"detail\":\"ad_136 confirmed primary cost per outcome $8.15 and secondary failure rate 10.47% (passing limit).\"}]",
+    "rationale": "With $125 remaining, the full amount is allocated across the two eligible bookable placements up to their effective signed spend caps ($72.0 for ad_135 and $53.0 for ad_136, summing to $125). Both placements meet secondary limit requirements. A test comparing whether the ad shows a passing test result before the demo preview is proposed for future rollout once approved."
+  }
+}

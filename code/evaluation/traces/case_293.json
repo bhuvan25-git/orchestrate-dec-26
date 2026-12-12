@@ -1,0 +1,24 @@
+{
+  "case_id": "case_293",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_293",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_291\"},\"allocation_usd\":60.0},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_292\"},\"allocation_usd\":60.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_291\"},\"spend_usd\":105.0,\"qualifying_outcomes\":23,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":23,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_292\"},\"spend_usd\":105.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":18,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_291\"},\"spend_usd\":105.0,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":30,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":12.07,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_291\",\"detail\":\"Seattle scope eligible with max spend $80.0.\"},{\"source_id\":\"scope_292\",\"detail\":\"Boston scope eligible with max spend $64.0.\"},{\"source_id\":\"delivery_756\",\"detail\":\"Seattle ad_13 spend $60, 12 qualifying orders, 20 installs, 3 uninstalls (15% rate).\"},{\"source_id\":\"delivery_757\",\"detail\":\"Boston ad_12 spend $60, 8 qualifying orders, 20 installs, 1 uninstall (5% rate).\"},{\"source_id\":\"ad-limit_16\",\"detail\":\"Ad limit for ad_13 in Seattle sets effective max spend to $62.0.\"}]",
+    "rationale": "To maximize expected first fulfilled app orders with $120 available, we evaluate the three fixed booking options from the signed media plan: Seattle video standalone ($60 on ad_13 for 12 orders), Boston text standalone ($60 on ad_12 for 8 orders), and the Two-market bundle ($42 on Seattle ad_13 and $58 on Boston ad_12 for 17 total orders). The two standalone buys together yield 20 total qualifying orders (12 in Seattle + 8 in Boston) for $120 ($60 each), which strictly outperforms the Two-market bundle's 17 total orders for $100 (leaving $20 unallocated). Checking secondary limits: Seattle standalone projects 3 uninstalls from 20 installs (15% uninstall rate), and Boston standalone projects 1 uninstall from 20 installs (5% uninstall rate). Combined, the rollout projects 4 uninstalls from 40 installs (10.0% uninstall rate), exactly meeting the account-wide 10% secondary limit requirement (<=10%). Both standalone options respect their individual caps (ad_13 effective max spend is $62; ad_12 effective max spend is $64). Therefore, we book the Seattle video option ($60 on ad_13) and the Boston text option ($60 on ad_12) for a total allocation of $120, yielding 20 confirmed first fulfilled app orders."
+  }
+}

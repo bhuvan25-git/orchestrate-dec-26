@@ -1,0 +1,24 @@
+{
+  "case_id": "case_89",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-16",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_89",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "150",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_154\"},\"spend_usd\":686.16,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":8.74,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_153\",\"scope\":{\"scope_id\":\"scope_154\"},\"spend_usd\":686.16,\"qualifying_outcomes\":138,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_155\"},\"spend_usd\":583.26,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":9.32,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_89\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line in ad copy (“Check your iPhone model before choosing a Stack Leatherette color.” vs control “Find the Stack Leatherette case for your phone model and pick the colour that suits you.”).\",\"held_fixed\":\"Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend in Mumbai.\",\"finding\":\"Arm A (delivery_564, ad_33) achieved 84 confirmed outcomes at $8.17 cost per outcome with an 8.74% return rate (meeting the <=10% limit). Arm B (delivery_565, ad_153) achieved 138 confirmed outcomes at $4.97 cost per outcome, but its secondary metric (return rate) is pending and settles on 2026-05-19, which is past the 2026-05-16 cutoff and 2026-05-18 decision deadline.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_89\",\"detail\":\"Request to review A/B report for retained eligible case orders and whether creative edit can be applied in Mumbai before next flight.\"},{\"source_id\":\"scope_154\",\"detail\":\"Mumbai scope eligible with max spend USD 150.0.\"},{\"source_id\":\"delivery_564\",\"detail\":\"Arm A (ad_33) confirmed with USD 8.17 cost per outcome and 8.74% return rate (meets limit).\"},{\"source_id\":\"delivery_565\",\"detail\":\"Arm B (ad_153) achieved USD 4.97 cost per outcome, but secondary metric return rate is pending with settlement on 2026-05-19 (after as_of 2026-05-16 and decision deadline 2026-05-18).\"},{\"source_id\":\"ab-test_89\",\"detail\":\"A/B test comparison details between Arm A and Arm B in Mumbai.\"}]",
+    "rationale": "The team cannot apply the proposed creative edit in Mumbai before the next flight because the secondary metric (eligible case return rate) for Arm B (ad_153) is pending and settles on 2026-05-19, which is after the `as_of` date (2026-05-16) and decision deadline (2026-05-18). Consequently, no qualifying bookable ad meets all confirmation criteria as of the cutoff, resulting in $150.0 unallocated budget."
+  }
+}

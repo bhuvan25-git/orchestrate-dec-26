@@ -1,0 +1,24 @@
+{
+  "case_id": "case_55",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_55",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_338\"},\"allocation_usd\":60.0}]",
+    "unallocated_budget_usd": "60",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_338\"},\"spend_usd\":266.9,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.52,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_338\"},\"spend_usd\":316.95,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.31,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_339\"},\"spend_usd\":133.45,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.17,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_338\",\"detail\":\"Scope 338 is the only eligible scope for campaign 10 (Northeast US, mobile iOS Facebook feed).\"},{\"source_id\":\"delivery_828\",\"detail\":\"Ad 46 in scope 338 is not bookable (is_bookable: false, primary status unavailable due to 0 confirmed outcomes out of 725 form submissions).\"},{\"source_id\":\"delivery_829\",\"detail\":\"Ad 47 in scope 338 is bookable with a confirmed cost per outcome of $5.28 and effective max spend limit of $60.00.\"},{\"source_id\":\"ad-limit_72\",\"detail\":\"Ad 47 has an approved maximum spend limit of $60.00.\"}]",
+    "rationale": "Ad 46 (`delivery_828`) is currently unbookable with 0 confirmed outcomes and an unavailable primary metric, despite 725 form submissions, so no budget can be allocated to it. Per account notes, a follow-up creative test for ad_46 is not recommended because its confirmed outcome count is not settled at zero (725 form submissions remain pending/unsettled in the conversion window). Therefore, we commit the remaining available budget of $60.00 to the single eligible and bookable winning ad variant `ad_47` (`delivery_829`) in scope 338, up to its effective max spend cap. The remaining $60.00 of the $120.00 budget is unallocated due to ad spending caps on the bookable placement."
+  }
+}

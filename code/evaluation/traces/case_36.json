@@ -1,0 +1,24 @@
+{
+  "case_id": "case_36",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_36",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"},\"spend_usd\":1340.64,\"qualifying_outcomes\":280,\"primary\":{\"name\":\"net_value\",\"value\":-1340.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.61,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1379\"},\"spend_usd\":1340.64,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"net_value\",\"value\":-1340.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.85,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1379\",\"detail\":\"Scope 1379 for Target in Twin Cities on Instagram mobile is eligible with max spend USD 125.0.\"},{\"source_id\":\"delivery_2372\",\"detail\":\"ad_09 is confirmed, scope_eligible, meets secondary limit, and has effective max spend of USD 125.0.\"},{\"source_id\":\"delivery_2373\",\"detail\":\"ad_11 is confirmed, scope_eligible, meets secondary limit, and has effective max spend of USD 125.0.\"}]",
+    "rationale": "To maximize contribution from retained eligible units while preserving the service limit, we evaluate the net contribution per qualifying unit ($22 for ad_09 and $25 for ad_11) alongside their volume and efficiency. Both ad_09 and ad_11 are eligible and meet the secondary limit (late gift fulfillment rates of 3.61% and 3.85% vs <=6% limit). However, ad_09 generated higher volume (280 qualifying units vs 224 for ad_11) and higher total net value contributions at scale. Allocating the full $125 budget to ad_09 maximizes outcome volume up to its effective max spend cap."
+  }
+}

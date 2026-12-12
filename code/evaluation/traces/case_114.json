@@ -1,0 +1,24 @@
+{
+  "case_id": "case_114",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_114",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_372\"},\"allocation_usd\":160.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_372\"},\"spend_usd\":114.08,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.89,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_372\"},\"spend_usd\":114.08,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.53,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_372\",\"detail\":\"Scope 372 max spend is $160.00 in Atlanta on Instagram Reels.\"},{\"source_id\":\"delivery_880\",\"detail\":\"Ad variant ad_81 has a confirmed cost per outcome of $5.43, meets secondary substitution rate limit (7.89% <= 10%), and achieved 21 confirmed outcomes (>10 confirmed outcomes requirement).\"},{\"source_id\":\"delivery_881\",\"detail\":\"Ad variant ad_82 has an ad limit cap of $80.00 and higher cost per outcome ($9.51) than ad_81.\"}]",
+    "rationale": "Yes, we can commit the full remaining $160.00 budget today to ad variant ad_81 in scope_372. Ad_81 satisfies all client constraints: it has 21 confirmed fulfilled first grocery orders (exceeding the 10 confirmed outcomes requirement), meets the secondary substitution rate limit (7.89% <= 10%), and delivers the best cost per outcome ($5.43). Ad_82 is capped at $80.00 by its ad limit and has a higher cost per outcome ($9.51), so allocating the full $160.00 to ad_81 maximizes campaign efficiency."
+  }
+}

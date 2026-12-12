@@ -1,0 +1,24 @@
+{
+  "case_id": "case_119",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_119",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "130",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_377\"},\"spend_usd\":268.44,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":17.65,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_377\"},\"spend_usd\":318.78,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":18.06,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_378\"},\"spend_usd\":134.22,\"qualifying_outcomes\":6,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":22.37,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":16.98,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_54\",\"action\":\"revise\",\"rationale\":\"Ad 54 delivered 0 qualifying outcomes on USD 268.44 in spend within scope_377, confirming a settled count of zero outcomes. Based on account instructions, this triggers a follow-up creative test/revision for ad_54.\",\"reference\":\"Ad 54 uses media/ramp/ai-cost-ownership-2699190287187759.jpg with copy emphasizing team ownership ('Need to know which teams own your AI spend?'). In contrast, winning ad_55 uses media/ramp/ai-spend-visibility-29895819873336825.jpg focusing on provider/model token visibility ('AI spend changed. Know why'). We should test clearer provider/model tracking visuals or align CTA with demo requests.\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_887\",\"detail\":\"Ad 54 in scope_377 generated 0 qualifying outcomes on $268.44 spend.\"},{\"source_id\":\"delivery_888\",\"detail\":\"Ad 55 in scope_377 generated 30 qualifying outcomes with a confirmed cost per outcome of $10.63 and meets limit.\"},{\"source_id\":\"scope_377\",\"detail\":\"Only eligible scope for campaign_12 in US Northeast; currently no bookable placements with positive effective max spend for remaining allocation.\"}]",
+    "rationale": "The campaign launch for attended qualified demos showed disappointing performance on ad_54, which yielded a settled count of zero qualifying outcomes in scope_377. Following account instructions, we recommend a follow-up creative test/revision for ad_54. No budget is committed right now because all qualifying placements currently have an effective max spend of USD 0.00, leaving the USD 130 budget unallocated."
+  }
+}

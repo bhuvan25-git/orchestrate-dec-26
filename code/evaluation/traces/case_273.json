@@ -1,0 +1,24 @@
+{
+  "case_id": "case_273",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_273",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"spend_usd\":2037.12,\"qualifying_outcomes\":288,\"primary\":{\"name\":\"net_value\",\"value\":5450.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.44,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1199\"},\"spend_usd\":2037.12,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"net_value\",\"value\":3786.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.52,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1200\"},\"spend_usd\":2399.2,\"qualifying_outcomes\":448,\"primary\":{\"name\":\"net_value\",\"value\":9248.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.51,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1198\"},\"spend_usd\":1924.0,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"net_value\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_273\",\"detail\":\"Campaign request parameters for Barnes & Noble Calico Critters playsets.\"},{\"source_id\":\"scope_1199\",\"detail\":\"Eligible scope in Northeast with max spend USD 125.0.\"},{\"source_id\":\"delivery_2125\",\"detail\":\"Ad variant ad_50 in scope_1199 generated confirmed net value of 5450.88 USD with 4.44% late delivery rate (passing <=8% limit).\"},{\"source_id\":\"delivery_2126\",\"detail\":\"Ad variant ad_51 in scope_1199 generated confirmed net value of 3786.88 USD with 6.52% late delivery rate (passing limit).\"},{\"source_id\":\"delivery_2128\",\"detail\":\"Reference extract delivery_2128 has unavailable outcome and secondary metrics (`status: unavailable`), so it does not provide a usable benchmark for this client's retained orders.\"}]",
+    "rationale": "The past campaign delivery extract (delivery_2128) has unavailable outcome and secondary metrics (`status: unavailable`), so it does not provide a usable benchmark for retained eligible playset orders. For active bookable placements, `scope_1199` is eligible with a maximum spend of USD 125.0, where ad variant `ad_50` strongly outperforms `ad_51` in net value (USD 5,450.88 vs. USD 3,786.88) while maintaining a safe late gift delivery rate (4.44% vs. 6.52% limit <= 8%). Therefore, the entire USD 125.0 budget is allocated to `ad_50` in `scope_1199`, leaving USD 0.0 unallocated."
+  }
+}

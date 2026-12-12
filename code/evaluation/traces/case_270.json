@@ -1,0 +1,24 @@
+{
+  "case_id": "case_270",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_270",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_812\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_812\"},\"spend_usd\":936.88,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.08,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_812\"},\"spend_usd\":936.88,\"qualifying_outcomes\":49,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.5,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_813\"},\"spend_usd\":936.88,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":22.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.17,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_813\"},\"spend_usd\":936.88,\"qualifying_outcomes\":133,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.58,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_814\"},\"spend_usd\":2498.3,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":4.76,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_814\"},\"spend_usd\":1769.6,\"qualifying_outcomes\":189,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":3.92,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1563\",\"detail\":\"Ad variant ad_102 in scope_812 achieved a cost per outcome of $8.92 with 105 fulfilled paid orders and a paid pickup cancellation rate of 5.08% (meeting the <=8% limit).\"},{\"source_id\":\"delivery_1564\",\"detail\":\"Ad variant ad_101 in scope_812 had a higher cost per outcome of $19.12.\"},{\"source_id\":\"scope_812\",\"detail\":\"Scope 812 (Los Angeles, mobile, iOS, 18-24) is eligible and has a max spend limit of $135.0.\"}]",
+    "rationale": "The remaining budget of $135 should be allocated entirely to ad variant ad_102 within scope_812, as it delivered the most efficient qualified delivery for fulfilled paid tiramisu drink orders with a cost per outcome of $8.92 and a compliant cancellation rate of 5.08% (well below the 8% limit). Other scopes are either ineligible or have zero max spend. All $135 is fully allocated with zero unallocated budget."
+  }
+}

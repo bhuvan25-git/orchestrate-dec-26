@@ -1,0 +1,24 @@
+{
+  "case_id": "case_160",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-13",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_160",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1144\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1144\"},\"spend_usd\":1135.4,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":4.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1144\"},\"spend_usd\":1135.4,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":5.77,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1145\"},\"spend_usd\":1337.2,\"qualifying_outcomes\":240,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":5.26,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"recommendation_type\":\"new_concept\",\"rationale\":\"Inspired by the peer Lindt ad (media/lindt/christmas-gifts-delivered-1155160400293009.jpg), which prominently features luxury holiday product presentation ('Wrapped, ready and delivered straight to their door'), we recommend testing a new creative concept highlighting beautifully wrapped holiday gift delivery imagery directly alongside the Cadbury Secret Santa postal service theme.\",\"reference\":\"media/lindt/christmas-gifts-delivered-1155160400293009.jpg showcases luxury gift packaging, red/gold warm holiday background, and bold text 'Chocolate Gifts Delivered to your Door'.\"}]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"Engagement Target / Shushing Santa (ad_23)\",\"Postal Service Window (ad_21)\"],\"varied\":\"Creative messaging and visual hook (shushing Santa vs postal window)\",\"held_fixed\":\"Greater London audience, Facebook feed channel, mobile iOS device\",\"decision_rule\":\"Select the creative variant that achieves the lower cost per confirmed free-gift claim while keeping the rejected eligible area claim rate <= 8.0%.\",\"estimated_cost_usd\":135,\"available_for_test_usd\":135,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1144\",\"detail\":\"Greater London scope eligible with max spend USD 135.0.\"},{\"source_id\":\"scope_1145\",\"detail\":\"West Midlands scope is not eligible (eligible: 0).\"},{\"source_id\":\"delivery_2047\",\"detail\":\"ad_21 in scope_1144 achieved cost per confirmed free-gift claim of USD 8.11 with a confirmed secondary metric of 4.0% (meets limit).\"},{\"source_id\":\"delivery_2048\",\"detail\":\"ad_23 in scope_1144 achieved cost per confirmed free-gift claim of USD 11.35 with a confirmed secondary metric of 5.77% (meets limit).\"}]",
+    "rationale": "Based on delivery_2050 reference data and campaign performance in Greater London (scope_1144), ad_21 (Postal Service Window) outperformed ad_23 with a lower cost per confirmed free-gift claim ($8.11 vs $11.35) while successfully meeting the secondary limit (<8% rejected claim rate). We allocate the full remaining USD 135 budget to ad_21 up to its effective max spend. West Midlands (scope_1145) is ineligible. Lindt can be used as a benchmark for engagement and premium presentation targets in future creative testing."
+  }
+}

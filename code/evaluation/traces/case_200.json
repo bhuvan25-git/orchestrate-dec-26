@@ -1,0 +1,24 @@
+{
+  "case_id": "case_200",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_200",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "160",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_200\"},\"spend_usd\":790.32,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":8.85,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_170\",\"scope\":{\"scope_id\":\"scope_200\"},\"spend_usd\":790.32,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_201\"},\"spend_usd\":671.82,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":9.17,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_200\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line of ad copy (Arm A: 'Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP...' vs Arm B: 'Check grocery delivery for your ZIP code before building a basket.')\",\"held_fixed\":\"Audience eligibility, platform and placement, delivery dates, media asset (`media/amazon/grocery-feeding-a-household-1075967455322605.mp4`), offer, original body copy, CTA label ('Shop Now'), and total arm spend ($790.32).\",\"finding\":\"Arm B (`ad_170`) achieved 132 confirmed fulfilled first grocery orders at a cost of $5.99 per outcome compared to Arm A (`ad_81`), which achieved 78 outcomes at $10.13 per outcome. However, Arm B's secondary metric (substitution_rate) is pending (settles on 2026-07-09, past the as_of date 2026-07-04 and decision deadline 2026-07-08).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_200\",\"detail\":\"Case request and campaign parameters for Atlanta review on 2026-07-04.\"},{\"source_id\":\"delivery_634\",\"detail\":\"Arm A (ad_81) delivery in Atlanta: $790.32 spend, 78 qualifying outcomes, $10.13 cost per outcome, substitution rate 8.85% (meets limit).\"},{\"source_id\":\"delivery_635\",\"detail\":\"Arm B (ad_170) delivery in Atlanta: $790.32 spend, 132 qualifying outcomes, $5.99 cost per outcome, substitution rate pending (settles 2026-07-09).\"},{\"source_id\":\"ab-test_200\",\"detail\":\"A/B test comparison details between ad_81 (Arm A) and ad_170 (Arm B) in Atlanta on 2026-06-19.\"}]",
+    "rationale": "The team cannot apply or roll out the proposed creative edit in Atlanta before the next flight because Arm B's (`ad_170`) secondary metric (substitution rate) is pending and does not settle until 2026-07-09, which is past both the `as_of` date (2026-07-04) and the decision deadline (2026-07-08). Consequently, `is_bookable` is false for `ad_170`. Therefore, no budget is allocated to Atlanta for this flight, leaving the entire USD 160 budget unallocated."
+  }
+}

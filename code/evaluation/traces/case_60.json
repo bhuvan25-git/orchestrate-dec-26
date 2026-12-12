@@ -1,0 +1,24 @@
+{
+  "case_id": "case_60",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_60",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_343\"},\"allocation_usd\":150.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_342\"},\"spend_usd\":373.48,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":11.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_343\"},\"spend_usd\":373.48,\"qualifying_outcomes\":40,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_344\"},\"spend_usd\":466.84,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_342\",\"detail\":\"Parbhani scope has scope_eligible true, but ad_72 failed secondary limit with invalid campaign code rate 11.0% (> 10%) and is_bookable false.\"},{\"source_id\":\"scope_343\",\"detail\":\"Nashik scope has scope_eligible true, max_spend_usd 150.0, and ad_71 is bookable with invalid campaign code rate 8.0% (<= 10%).\"},{\"source_id\":\"scope_344\",\"detail\":\"Nashik scope 344 has scope_eligible false and is_bookable false.\"},{\"source_id\":\"delivery_835\",\"detail\":\"Ad ad_71 in scope_343 delivered successful verified purchases at $9.34 cost per outcome while meeting the 10% invalid campaign code rate limit.\"}]",
+    "rationale": "Ad ad_71 in the Nashik scope (scope_343) is the only qualifying placement that is bookable, meets the invalid campaign code rate limit of 10% (at 8.0%), and has an effective max spend of $150.0. The remaining $150 budget is fully allocated to ad_71 up to its cap. Ad_72 in Parbhani (scope_342) is excluded because its secondary metric exceeded the limit (11.0% invalid campaign code rate) making it not bookable."
+  }
+}

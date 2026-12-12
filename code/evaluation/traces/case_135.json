@@ -1,0 +1,24 @@
+{
+  "case_id": "case_135",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_135",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_384\"},\"allocation_usd\":135.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_384\"},\"spend_usd\":388.88,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.38,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_384\"},\"spend_usd\":388.88,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.3,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_385\"},\"spend_usd\":388.88,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.82,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_899\",\"detail\":\"Ad ad_61 in scope_384 has the best confirmed cost per outcome ($5.72 USD) and meets secondary limit.\"},{\"source_id\":\"delivery_898\",\"detail\":\"Ad ad_58 in scope_384 has a higher cost per outcome ($7.48 USD).\"},{\"source_id\":\"outcome-report_1824\",\"detail\":\"Funnel report shows 344 announcements scheduled versus 68 confirmed outcomes for ad_61, explaining the discrepancy between initial scheduled announcements and final settled outcomes.\"}]",
+    "rationale": "The discrepancy between scheduled announcements and final results arises because not all scheduled posts successfully reach confirmed publication on both channels after settling. We allocate the remaining $135 to ad_61 in scope_384, which achieved the best confirmed cost per outcome ($5.72) while satisfying the secondary publication failure rate limit."
+  }
+}

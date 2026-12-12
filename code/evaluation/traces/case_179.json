@@ -1,0 +1,24 @@
+{
+  "case_id": "case_179",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_179",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "125",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_409\"},\"spend_usd\":870.39,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":198,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":6.0,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_409\"},\"spend_usd\":870.39,\"qualifying_outcomes\":153,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":153,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":4.0,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_410\"},\"spend_usd\":1088.01,\"qualifying_outcomes\":252,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":252,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":5.0,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_409\",\"detail\":\"Twin Cities scope eligible for Google Display mobile iOS.\"},{\"source_id\":\"scope_410\",\"detail\":\"Chicago scope not eligible (eligible: 0).\"},{\"source_id\":\"delivery_937\",\"detail\":\"Ad ad_09 in scope_409 has is_bookable: false and effective_max_spend_usd: 0.0.\"},{\"source_id\":\"delivery_938\",\"detail\":\"Ad ad_11 in scope_409 has is_bookable: false and effective_max_spend_usd: 0.0.\"}]",
+    "rationale": "No placements qualify as bookable (`is_bookable` is false for all active placements in eligible scopes), meaning there are no valid placements available to allocate budget to. Therefore, the full $125 budget remains unallocated."
+  }
+}

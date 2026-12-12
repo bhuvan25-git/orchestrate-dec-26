@@ -1,0 +1,24 @@
+{
+  "case_id": "case_38",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_38",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "145",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_329\"},\"spend_usd\":1007.36,\"qualifying_outcomes\":384,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_329\"},\"spend_usd\":1007.36,\"qualifying_outcomes\":304,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_330\"},\"spend_usd\":1259.2,\"qualifying_outcomes\":480,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":7.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_329\",\"detail\":\"Greater London scope is eligible (eligible: 1), but effective max spend for all available ad placements (`ad_67`, `ad_68`) is 0.0 USD.\"},{\"source_id\":\"scope_330\",\"detail\":\"West Midlands scope is ineligible (eligible: 0) and therefore cannot be funded.\"},{\"source_id\":\"delivery_814\",\"detail\":\"Ad variant `ad_67` has scope_eligible = true, but effective_max_spend_usd is 0.0 USD and is_bookable is false.\"},{\"source_id\":\"delivery_815\",\"detail\":\"Ad variant `ad_68` has scope_eligible = true, but effective_max_spend_usd is 0.0 USD and is_bookable is false.\"}]",
+    "rationale": "No placements are currently bookable (`is_bookable` is false and `effective_max_spend_usd` is 0.0) across any eligible scopes for campaign_15. Therefore, the full budget of $145 remains unallocated."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_75",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_75",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1102\"},\"allocation_usd\":130.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1102\"},\"spend_usd\":503.2,\"qualifying_outcomes\":40,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":17.74,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1102\"},\"spend_usd\":503.2,\"qualifying_outcomes\":40,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":16.98,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_161\",\"scope\":{\"scope_id\":\"scope_1103\"},\"spend_usd\":543.25,\"qualifying_outcomes\":70,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":17.35,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1102\",\"detail\":\"Northeast scope is eligible with a max spend of USD 130.0.\"},{\"source_id\":\"delivery_1989\",\"detail\":\"Ad ad_54 matches the signed placement note requirement for cost ownership and low-commitment 'Learn More' CTA, achieving confirmed cost per outcome of USD 12.58 and meeting the secondary no-show rate limit.\"},{\"source_id\":\"delivery_1990\",\"detail\":\"Ad ad_55 uses a 'Request a demo' CTA, violating the placement note requiring the low-commitment 'Learn More' action.\"},{\"source_id\":\"ad-limit_638\",\"detail\":\"Ad limit specifies that this awareness placement requires artwork showing team/project/key-level ownership and the low-commitment Learn More action.\"}]",
+    "rationale": "For the Northeast Ramp account demo push (scope_1102), ad_54 is selected because its copy and CTA ('Learn More') and artwork match the signed placement note and ad limit (ad-limit_638). Ad ad_55 is excluded because it uses a direct 'Request a demo' CTA instead of the required low-commitment 'Learn More' action. The visual cue of team, project, or key-level ownership breakdown must survive any refresh. Allocating the full remaining budget of USD 130.0 to ad_54 maximizes confirmed outcomes under the cost per outcome objective."
+  }
+}

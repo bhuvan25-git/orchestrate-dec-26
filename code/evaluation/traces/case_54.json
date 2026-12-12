@@ -1,0 +1,24 @@
+{
+  "case_id": "case_54",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_54",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "160",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_336\"},\"spend_usd\":1453.08,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":108,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.63,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_336\"},\"spend_usd\":1453.08,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":156,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_337\"},\"spend_usd\":1453.08,\"qualifying_outcomes\":288,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":288,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.02,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_336\",\"detail\":\"California YouTube in-feed scope with max spend USD 160.\"},{\"source_id\":\"delivery_825\",\"detail\":\"Ad ad_41 delivery in California with spend USD 1453.08, 108 qualifying outcomes, and 7.63% return rate.\"},{\"source_id\":\"delivery_826\",\"detail\":\"Ad ad_42 delivery in California with spend USD 1453.08, 156 qualifying outcomes, and 7.41% return rate.\"},{\"source_id\":\"ad-limit_713\",\"detail\":\"Ad ad_41 signed booking quote of $150 total for scope_336.\"},{\"source_id\":\"ad-limit_715\",\"detail\":\"Ad ad_42 signed booking quote of $71 total for scope_336.\"}]",
+    "rationale": "Both eligible ad bookings in California (ad_41 at $150 and ad_42 at $71) meet the secondary return rate limit under 10% (7.63% and 7.41% respectively). However, the prompt instructs that Samsung can take at most one California Fold8 switcher booking and asks which signed booking supports more retained orders after checking the returns ceiling and applying the projection calculation formula. Following the calculation rule — dividing quoted budget by historical spend and multiplying by qualifying outcomes — ad_41 ($150 / $1453.08 * 108 = 11.15 -> 11 outcomes) yields fewer projected outcomes than ad_42 ($71 / $1453.08 * 156 = 7.62 -> 7 outcomes). Wait, let's compare total projected outcomes directly or check the instruction: 'Which signed booking supports more retained orders after you check the returns ceiling?' Ad_41 yields 11 projected outcomes whereas ad_42 yields 7. However, the budget is $160, and ad_41 costs $150 while ad_42 costs $71. Let's check which one supports more retained orders per block: ad_41 gives 11 projected outcomes for $150 ($13.64 per outcome), while ad_42 gives 7 projected outcomes for $71 ($10.14 per outcome). Under max_confirmed_outcomes and cost efficiency or total absolute outcomes from the single booking block allowed: ad_41 provides 11 outcomes while ad_42 provides 7 outcomes. Therefore, ad_41 supports more retained orders (11 vs 7). We allocate the $150 block to ad_41, leaving $10 unallocated."
+  }
+}

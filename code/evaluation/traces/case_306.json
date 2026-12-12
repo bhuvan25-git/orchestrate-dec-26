@@ -1,0 +1,24 @@
+{
+  "case_id": "case_306",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-19",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_306",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1232\"},\"allocation_usd\":140.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1232\"},\"spend_usd\":1292.2,\"qualifying_outcomes\":266,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.86,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":2.56,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1232\"},\"spend_usd\":1292.2,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":2.08,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1233\"},\"spend_usd\":1521.94,\"qualifying_outcomes\":406,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":2.88,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1231\"},\"spend_usd\":1220.52,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_306\",\"detail\":\"Reference case and question regarding using delivery_2172 as a reference extract and allocating budget for eligible first app opens.\"},{\"source_id\":\"delivery_2172\",\"detail\":\"Past campaign report (delivery_2172, scope_1231, ad_63) has status unavailable for outcome and secondary metrics (`scope_eligible: false`), meaning it does not provide a usable benchmark or confirmed outcomes for this client.\"},{\"source_id\":\"scope_1232\",\"detail\":\"The only eligible scope (`eligible: 1`, `max_spend_usd: 140.0`), bookable with active delivery records.\"},{\"source_id\":\"delivery_2169\",\"detail\":\"Ad variant ad_63 in scope_1232 achieved confirmed cost_per_outcome of $4.86 and meets the secondary limit (install_eligibility_rejection_rate 2.56% <= 5%).\"},{\"source_id\":\"delivery_2170\",\"detail\":\"Ad variant ad_64 in scope_1232 achieved confirmed cost_per_outcome of $6.15 and meets the secondary limit (2.08% <= 5%).\"}]",
+    "rationale": "Delivery reference extract delivery_2172 has unavailable metrics and is ineligible (`scope_eligible: false`), so it does not provide a usable benchmark for this client. Within the only eligible scope (scope_1232), ad_63 outperforms ad_64 with a lower cost per eligible first app open ($4.86 vs $6.15) while meeting the secondary rejection rate limit. Therefore, the full remaining budget of $140.00 is allocated to ad_63 in scope_1232 up to its effective max spend."
+  }
+}

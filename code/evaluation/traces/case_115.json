@@ -1,0 +1,24 @@
+{
+  "case_id": "case_115",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_115",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "125",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_704\"},\"spend_usd\":801.44,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":128,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":1.96,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_705\"},\"spend_usd\":801.44,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":80,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":2.53,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1391\",\"detail\":\"Ad ad_09 in scope_704 has `is_bookable: false` and `effective_max_spend_usd: 0.0` due to local availability restrictions.\"},{\"source_id\":\"delivery_1392\",\"detail\":\"Ad ad_11 in scope_705 has `is_bookable: false` and `effective_max_spend_usd: 0.0` due to approved local backup capacity limits.\"}]",
+    "rationale": "No additional spend can be used for net fulfilled featured Apple units because all available placements (`delivery_1391` and `delivery_1392`) have `is_bookable: false` and an effective maximum spend of USD 0.0 due to localized inventory and capacity constraints. Therefore, the entire USD 125 budget remains unallocated."
+  }
+}

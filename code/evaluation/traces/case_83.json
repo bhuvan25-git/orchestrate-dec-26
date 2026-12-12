@@ -1,0 +1,24 @@
+{
+  "case_id": "case_83",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_83",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_356\"},\"allocation_usd\":77.0}]",
+    "unallocated_budget_usd": "78",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_356\"},\"spend_usd\":643.86,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.57,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_356\"},\"spend_usd\":764.64,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.93,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_357\"},\"spend_usd\":321.96,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":26.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":16.0,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_856\",\"detail\":\"ad_76 in scope_356 is bookable with a confirmed cost per outcome of 11.59 USD and meets secondary limit.\"},{\"source_id\":\"delivery_855\",\"detail\":\"ad_75 in scope_356 has a pending outcome status and unconfirmed outcome count (settled count zero outcomes), so we do not fund or test it further per account notes.\"},{\"source_id\":\"ad-limit_76\",\"detail\":\"ad_76 has an effective max spend cap of 77.00 USD.\"}]",
+    "rationale": "We allocate 77.00 USD to the top-performing bookable ad `ad_76` in scope `scope_356` up to its exact ad limit cap, achieving a confirmed cost per outcome of 11.59 USD. `ad_75` has a pending primary outcome status with zero settled outcomes, so per account notes we do not recommend a follow-up creative test for it. The remaining 78.00 USD of the budget is left unallocated because no other placements qualify or are bookable."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_166",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-07",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_166",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_179\",\"scope\":{\"scope_id\":\"scope_223\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_223\"},\"spend_usd\":1050.3,\"qualifying_outcomes\":99,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":8.8,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_179\",\"scope\":{\"scope_id\":\"scope_223\"},\"spend_usd\":1050.3,\"qualifying_outcomes\":225,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":8.54,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_224\"},\"spend_usd\":892.71,\"qualifying_outcomes\":270,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":8.62,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_166\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line added to ad copy (\\\"Run the required workflow before publishing your first project.\\\")\",\"held_fixed\":\"Audience eligibility, platform and placement, delivery dates, media asset (`media/lovable/tools-that-fit-15s-2671352843267916.mp4`), offer, original body copy, CTA label, and total arm spend ($1,050.30).\",\"finding\":\"Arm B (ad_179) achieved 225 verified first published projects at $4.67 per outcome with an 8.54% secondary failure rate (meeting the <=10% limit), significantly outperforming Arm A (ad_113), which achieved 99 outcomes at $10.61 per outcome with an 8.80% failure rate.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_166\",\"detail\":\"Completed A/B test comparing control ad_113 against treatment ad_179 in scope_223.\"},{\"source_id\":\"delivery_670\",\"detail\":\"Ad variant ad_179 in scope_223 delivered 225 verified outcomes at $4.67 cost per outcome with an 8.54% secondary failure rate.\"},{\"source_id\":\"scope_223\",\"detail\":\"Eligible scope in US Northeast with a max spend of USD 145.\"}]",
+    "rationale": "Based on the completed A/B test (ab-test_166), adding the opening copy line 'Run the required workflow before publishing your first project.' successfully improved performance to 225 outcomes at $4.67 per verified first published working project while keeping the verification failure rate at 8.54% (meeting the <=10% limit). We can claim this improved cost-efficiency for first-time builders and repeat the winning creative (`ad_179`) in the eligible Northeast YouTube in-feed mobile scope (`scope_223`), allocating the full remaining budget of USD 145."
+  }
+}

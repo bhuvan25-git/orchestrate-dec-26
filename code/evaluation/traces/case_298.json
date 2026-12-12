@@ -1,0 +1,24 @@
+{
+  "case_id": "case_298",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_298",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "150",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_477\"},\"spend_usd\":115.66,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_477\"},\"spend_usd\":115.66,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_477\",\"detail\":\"Scope 477 is eligible for Mumbai, but currently has no bookable ad placements (is_bookable: false, effective_max_spend_usd: 0.0).\"},{\"source_id\":\"delivery_1040\",\"detail\":\"Ad variant ad_33 in scope_477 has a pending primary metric status and cannot be funded.\"},{\"source_id\":\"delivery_1041\",\"detail\":\"Ad variant ad_34 in scope_477 has an effective max spend of 0.0 USD and is not bookable.\"}]",
+    "rationale": "We cannot commit any of the remaining $150 today because there are no bookable placements available in scope_477 (`effective_max_spend_usd` is 0.0 for both placements). Ad `ad_33` has a pending primary metric status and does not qualify, while ad `ad_34` has reached its approved spending ceiling (`effective_max_spend_usd: 0.0`). Consequently, the entire $150 remains unallocated."
+  }
+}

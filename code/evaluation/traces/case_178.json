@@ -1,0 +1,24 @@
+{
+  "case_id": "case_178",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_178",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_744\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_744\"},\"spend_usd\":320.44,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":4.76,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_744\"},\"spend_usd\":320.44,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_745\"},\"spend_usd\":320.44,\"qualifying_outcomes\":32,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.63,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_745\"},\"spend_usd\":320.44,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.29,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_746\"},\"spend_usd\":854.48,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.98,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_746\"},\"spend_usd\":605.24,\"qualifying_outcomes\":116,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_744\",\"detail\":\"Scope 744 in the Northeast is the only eligible bookable scope with max spend USD 120.\"},{\"source_id\":\"delivery_1452\",\"detail\":\"Ad variant ad_46 in scope 744 achieved cost per outcome of USD 4.71 with failed guide delivery rate of 4.76% (meeting limit <= 8%).\"},{\"source_id\":\"delivery_1453\",\"detail\":\"Ad variant ad_47 in scope 744 achieved cost per outcome of USD 8.90 with failed guide delivery rate of 6.25% (meeting limit <= 8%).\"}]",
+    "rationale": "Budget is allocated entirely to ad variant ad_46 within the only eligible and bookable scope (scope_744, Northeast mobile), as it delivered the lowest cost per confirmed unique AI factory guide download (USD 4.71 vs USD 8.90 for ad_47) while successfully meeting the secondary limit for failed guide delivery rate (4.76% <= 8%). Scope eligibility breakdown matters because only scope_744 is eligible and bookable with a non-zero max spend (USD 120), whereas other scopes are either ineligible or have a USD 0 limit."
+  }
+}

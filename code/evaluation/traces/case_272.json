@@ -1,0 +1,24 @@
+{
+  "case_id": "case_272",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_272",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_463\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_463\"},\"spend_usd\":1718.73,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":143,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.85,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_463\"},\"spend_usd\":1718.73,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":195,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":4.17,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_464\"},\"spend_usd\":1718.73,\"qualifying_outcomes\":338,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":338,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.79,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_463\",\"detail\":\"Twin Cities Instagram feed scope is eligible with max spend of USD 125.0.\"},{\"source_id\":\"delivery_1020\",\"detail\":\"ad_11 achieved 195 net fulfilled featured Apple units (gross 936 ordered, 39 late fulfillment = 4.17% rate <= 6% limit).\"},{\"source_id\":\"delivery_1019\",\"detail\":\"ad_09 achieved 143 net fulfilled featured Apple units (gross 624 ordered, 24 late fulfillment = 3.85% rate).\"}]",
+    "rationale": "The difference between gross orders and final results is driven by order cancellations, returns, and late gift fulfillments deducted after settlement. For the next $125, allocate the full budget to ad_11 in scope_463, as it delivered the highest confirmed net outcomes (195 units) while comfortably meeting the secondary limit."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_128",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_128",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"spend_usd\":814.87,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":91,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":5.49,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_145\",\"scope\":{\"scope_id\":\"scope_133\"},\"spend_usd\":814.87,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":154,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":null}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_134\"},\"spend_usd\":692.65,\"qualifying_outcomes\":189,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":189,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":4.84,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_128\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Added opening line to the existing ad copy ('Check holiday pickup availability for this Apple Watch before you order.')\",\"held_fixed\":\"Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\",\"finding\":\"Arm A (delivery_532, control) achieved 91 confirmed net fulfilled units at a spend of $814.87, passing the secondary metric limit with a late gift fulfillment rate of 5.49% (<= 6.0%, confirmed). Arm B (delivery_533, treatment) achieved 154 confirmed net fulfilled units at $814.87, but its secondary metric report is pending (settles on 2026-12-23, meets_limit: null).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_128\",\"detail\":\"A/B test comparing control ad_09 (Arm A) and treatment ad_145 (Arm B) in Twin Cities.\"},{\"source_id\":\"delivery_532\",\"detail\":\"Control delivery in Twin Cities (ad_09) with 91 confirmed outcomes and confirmed secondary metric meeting the <= 6% limit (5.49%).\"},{\"source_id\":\"delivery_533\",\"detail\":\"Treatment delivery in Twin Cities (ad_145) with 154 outcomes, but secondary metric status is pending until settlement on 2026-12-23.\"},{\"source_id\":\"scope_133\",\"detail\":\"Twin Cities eligible scope with max spend USD 125.0.\"}]",
+    "rationale": "The A/B test report shows that while Arm B (ad_145 with the proposed creative edit) achieved higher primary outcomes (154 vs. 91), its secondary metric (`late_gift_fulfillment_rate`) is pending and unconfirmed (`meets_limit: null`, settling on 2026-12-23). Because the decision deadline is 2026-12-22 and rule #3 strictly prohibits funding variants with pending secondary metrics, the team cannot apply the proposed creative edit in Twin Cities before the next flight. Therefore, the remaining $125 budget is allocated entirely to the verified qualifying control ad (ad_09 in scope_133), which successfully confirmed its secondary metric at 5.49%."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_290",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-06",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_290",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_825\"},\"allocation_usd\":80.0}]",
+    "unallocated_budget_usd": "80",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_824\"},\"spend_usd\":1167.48,\"qualifying_outcomes\":216,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":6.38,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_825\"},\"spend_usd\":1167.48,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.59,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_824\",\"detail\":\"Northeast scope has max_spend_usd 160.0 but ad_127 has effective_max_spend_usd 0.0 due to zero remaining capacity and retailer stock limitations.\"},{\"source_id\":\"scope_825\",\"detail\":\"Midwest scope has max_spend_usd 160.0 and ad_128 (ad-limit_255) is bookable with an effective_max_spend_usd of 80.0 USD.\"},{\"source_id\":\"delivery_1583\",\"detail\":\"Ad_128 in scope_825 meets secondary metric limit (7.59% substitution rate <= 10.0% limit) and has confirmed primary metric status.\"},{\"source_id\":\"ad-limit_253\",\"detail\":\"Ad-limit for ad_127 sets remaining capacity to 0 due to local retailer stock restrictions.\"},{\"source_id\":\"ad-limit_255\",\"detail\":\"Ad-limit for ad_128 approves local backup capacity up to 80.0 USD.\"}]",
+    "rationale": "Out of the total budget of 160 USD, only the Midwest scope (scope_825 / ad_128) qualifies for additional spend because the Northeast placement (scope_824 / ad_127) has an effective max spend of 0.0 USD due to localized stock constraints and zero remaining capacity. Ad_128 in the Midwest meets the secondary metric limit with a 7.59% substitution rate (below the 10% threshold) and is bookable up to an effective max spend of 80.0 USD. Therefore, 80.0 USD is allocated to ad_128, leaving 80.0 USD unallocated."
+  }
+}

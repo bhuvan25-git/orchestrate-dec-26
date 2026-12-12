@@ -1,0 +1,24 @@
+{
+  "case_id": "case_134",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_134",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_148\",\"scope\":{\"scope_id\":\"scope_142\"},\"allocation_usd\":135.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_142\"},\"spend_usd\":506.16,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":7.27,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_148\",\"scope\":{\"scope_id\":\"scope_142\"},\"spend_usd\":506.16,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.37,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":6.54,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_143\"},\"spend_usd\":430.2,\"qualifying_outcomes\":180,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.39,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":7.23,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_134\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line added to ad copy (\\\"Find a participating Secret Santa poster to start your gift claim.\\\") and CTA changed from \\\"Learn More\\\" to \\\"See Details\\\".\",\"held_fixed\":\"Audience eligibility, platform and placement (Facebook feed, Greater London), delivery dates (2026-11-25), media asset (`media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4`), offer, original body copy, and total arm spend ($506.16).\",\"finding\":\"Arm B (ad_148) achieved 150 confirmed claims at a cost per outcome of $3.37 with a rejected eligible area claim rate of 6.54% (meeting the <= 8.0% limit), significantly outperforming Arm A (ad_21), which achieved 66 confirmed claims at a cost per outcome of $7.67 with a rejected rate of 7.27%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_142\",\"detail\":\"Eligible Greater London scope with max spend USD 135.0.\"},{\"source_id\":\"delivery_547\",\"detail\":\"Ad variant ad_148 in Greater London generated 150 confirmed outcomes at $3.37 cost per outcome and 6.54% secondary metric (meeting limit).\"},{\"source_id\":\"delivery_546\",\"detail\":\"Ad variant ad_21 (control) generated 66 confirmed outcomes at $7.67 cost per outcome and 7.27% secondary metric.\"},{\"source_id\":\"ab-test_134\",\"detail\":\"Completed A/B test demonstrating the effectiveness of the creative edits in ad_148.\"}]",
+    "rationale": "We can claim that adding the instructional opening line (\"Find a participating Secret Santa poster to start your gift claim.\") alongside changing the CTA from \"Learn More\" to \"See Details\" (ad_148) substantially improved performance, more than doubling confirmed gift claims and reducing the cost per outcome from $7.67 to $3.37 in Greater London while keeping the rejected claim rate well below the 8% limit (6.54%). We can repeat this winning creative edit across eligible live scopes. Accordingly, the remaining USD 135 budget for scope_142 is allocated entirely to ad_148 up to its effective max spend of USD 135."
+  }
+}

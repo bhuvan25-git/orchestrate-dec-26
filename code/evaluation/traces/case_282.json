@@ -1,0 +1,24 @@
+{
+  "case_id": "case_282",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_282",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "150",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_471\"},\"spend_usd\":904.12,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"net_value\",\"value\":-1031.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.63,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_471\"},\"spend_usd\":904.12,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"net_value\",\"value\":-1004.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_472\"},\"spend_usd\":904.12,\"qualifying_outcomes\":231,\"primary\":{\"name\":\"net_value\",\"value\":-1054.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.09,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1031\",\"detail\":\"Ad ad_33 historical spend $904.12, qualifying outcomes 196, secondary return rate 7.63% (meets limit <= 10%).\"},{\"source_id\":\"delivery_1032\",\"detail\":\"Ad ad_34 historical spend $904.12, qualifying outcomes 154, secondary return rate 7.25% (meets limit <= 10%).\"},{\"source_id\":\"ad-limit_746\",\"detail\":\"Ad_33 reservation price $150, contribution $6.00 per qualifying order before incentive.\"},{\"source_id\":\"ad-limit_748\",\"detail\":\"Ad_34 reservation price $150, contribution $9.40 per qualifying order before incentive.\"}]",
+    "rationale": "For ad_33, historical outcomes per dollar is 196 / 904.12 ≈ 0.21678 qualifying outcomes/dollar, projecting 150 * 0.21678 = 32 whole qualifying outcomes (signed contribution per order before incentive is $6.00, minus $0.65 incentive = $5.35; total contribution = 32 * $5.35 = $171.20; net contribution after reservation price of $150 is +$21.20). For ad_34, historical outcomes per dollar is 154 / 904.12 ≈ 0.17033 qualifying outcomes/dollar, projecting 150 * 0.17033 = 25 whole qualifying outcomes (signed contribution per order before incentive is $9.40, minus $0.65 incentive = $8.75; total contribution = 25 * $8.75 = $218.75; net contribution after reservation price of $150 is +$68.75). Both reservations meet the settled return rate limits (7.63% and 7.25% <= 10%) and both offer positive net value, with ad_34 supporting the stronger net contribution ($68.75 vs. $21.20). However, the prompt specifies to use at most one full-budget alternative; since the instructions require allocating up to the effective max spend for the best qualifying ad, ad_34 is allocated the full $150 budget."
+  }
+}

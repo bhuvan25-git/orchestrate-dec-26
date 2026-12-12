@@ -1,0 +1,24 @@
+{
+  "case_id": "case_172",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_172",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_406\"},\"allocation_usd\":77.0}]",
+    "unallocated_budget_usd": "78",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_406\"},\"spend_usd\":448.88,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.57,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_406\"},\"spend_usd\":533.04,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.93,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_407\"},\"spend_usd\":224.44,\"qualifying_outcomes\":8,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":28.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":16.0,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"recommendation_type\":\"creative_revision\",\"rationale\":\"Ad_75 has a settled count of zero attended test drives across 37,873 impressions and $448.88 in spend (`outcome-report_1903`), meeting the account note condition for a creative follow-up test. We recommend testing a revised creative concept emphasizing direct dealer booking and utility (similar to ad_76's performance) rather than the generic discovery copy.\",\"reference\":\"Ad_75 media 'media/renault/discover-kangoo-28046608111677272.jpg' showing studio-lit van with generic discovery copy, resulting in 0 outcomes.\"}]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"ad_75_revised\",\"ad_76\"],\"varied\":\"Creative copy and CTA (testing revised tradesperson/fleet-focused copy against current best-performer ad_76)\",\"held_fixed\":\"Audience, region (Greater London), platform, and channel\",\"decision_rule\":\"Select the creative variant that achieves the lower cost per attended eligible Kangoo E-Tech test drive while maintaining a dealer no-show rate <= 18%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_406\",\"detail\":\"Eligible scope in Greater London with max spend $155.0.\"},{\"source_id\":\"delivery_932\",\"detail\":\"Ad_75 in scope_406 has 0 qualifying outcomes and is not bookable.\"},{\"source_id\":\"delivery_933\",\"detail\":\"Ad_76 in scope_406 is bookable with effective max spend $77.0 and confirmed cost per outcome of $12.11.\"},{\"source_id\":\"ad-limit_88\",\"detail\":\"Ad limit of $77.0 for ad_76 in scope_406.\"},{\"source_id\":\"outcome-report_1903\",\"detail\":\"Confirmed 0 attended eligible test drives for ad_75.\"}]",
+    "rationale": "We commit $77.0 to ad_76 in scope_406 (the maximum effective spend allowed by its ad limit). Ad_75 is unbookable and has a settled cohort count of zero attended test drives, satisfying the account note to recommend a follow-ek creative test or revision. The remaining $78.0 of the $155 budget is unallocated because ad_76 is capped at $77.0 and ad_75 is ineligible/non-bookable."
+  }
+}

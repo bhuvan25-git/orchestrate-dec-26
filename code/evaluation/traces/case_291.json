@@ -1,0 +1,24 @@
+{
+  "case_id": "case_291",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_291",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_475\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_475\"},\"spend_usd\":1059.52,\"qualifying_outcomes\":308,\"primary\":{\"name\":\"net_value\",\"value\":-1259.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_475\"},\"spend_usd\":1059.52,\"qualifying_outcomes\":242,\"primary\":{\"name\":\"net_value\",\"value\":-1216.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.46,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_476\"},\"spend_usd\":1059.52,\"qualifying_outcomes\":363,\"primary\":{\"name\":\"net_value\",\"value\":-1295.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.02,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1038\",\"detail\":\"Ad ad_128 in scope_475 is bookable, meets secondary limit (7.46% <= 10%), and yields higher net value due to $7.55 contribution minus $0.65 incentive.\"},{\"source_id\":\"delivery_1037\",\"detail\":\"Ad ad_127 in scope_475 is bookable and meets secondary limit (7.69% <= 10%), but has lower net value ($5.20 contribution).\"},{\"source_id\":\"ad-limit_763\",\"detail\":\"Signed account finance terms and $160 max spend capacity for ad_128.\"}]",
+    "rationale": "Between the two bookable placements for scope_475, ad_128 (`delivery_1038`) and ad_127 (`delivery_1037`), both meet the secondary limit for substitution rate (7.46% and 7.69% respectively against the 10% limit). Ad_128 offers a higher contribution per qualifying order ($7.55 minus $0.65 incentive = $6.90 net contribution per order) compared to ad_127 ($5.20 minus $0.65 = $4.55). Therefore, the full $160 budget is allocated entirely to ad_128."
+  }
+}

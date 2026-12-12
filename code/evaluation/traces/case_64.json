@@ -1,0 +1,24 @@
+{
+  "case_id": "case_64",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_64",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1089\"},\"allocation_usd\":120.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1089\"},\"spend_usd\":294.12,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.84,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1089\"},\"spend_usd\":294.12,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":6.35,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_134\",\"scope\":{\"scope_id\":\"scope_1090\"},\"spend_usd\":358.24,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.75,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1089\",\"detail\":\"Texas scope is eligible with max spend USD 120.0.\"},{\"source_id\":\"scope_1090\",\"detail\":\"New York scope is not eligible (eligible = 0).\"},{\"source_id\":\"delivery_1972\",\"detail\":\"Ad ad_132 in Texas meets secondary metric limit (publish failure rate 6.35% <= 10%) with confirmed cost per outcome of USD 8.17.\"},{\"source_id\":\"ad_132\",\"detail\":\"Uses views-without-conversions creative and copy ('3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads').\"}]",
+    "rationale": "Under scope_1089 (Texas), ad_132 is eligible, bookable, and meets the secondary metric limit (first sandbox publish failure rate of 6.35% <= 10%) with a confirmed cost per outcome of $8.17. Ad_132 satisfies the placement approval requirement to use views-without-conversions creative and copy ('3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads'). We allocate the full remaining budget of $120.0 to ad_132 up to its effective max spend of $120.0."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_88",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_88",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"allocation_usd\":81.0},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"allocation_usd\":68.0}]",
+    "unallocated_budget_usd": "17",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"spend_usd\":91.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"spend_usd\":91.0,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":8.89,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_289\"},\"spend_usd\":91.0,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":14.29,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Arm 1 (Media Floor Test)\",\"Arm 2 (Media Floor Test)\"],\"varied\":\"Media spend allocation per arm ($22 media floor each)\",\"held_fixed\":\"Creative and targeting parameters\",\"decision_rule\":\"Select the arm achieving the lower cost per confirmed eligible kit request while meeting the <=12% kit eligibility rejection rate limit.\",\"estimated_cost_usd\":50.0,\"available_for_test_usd\":17.0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_289\",\"detail\":\"New York City scope is eligible with max spend $99.0.\"},{\"source_id\":\"scope_290\",\"detail\":\"Chicago scope is eligible with max spend $68.0.\"},{\"source_id\":\"delivery_753\",\"detail\":\"Ad ad_01 in NYC is bookable with effective max spend $81.0, confirmed cost per outcome $4.33, and rejection rate 8.33% (meets limit).\"},{\"source_id\":\"delivery_754\",\"detail\":\"Ad ad_05 in Chicago is bookable with effective max spend $68.0, confirmed cost per outcome $6.07, and rejection rate 8.89% (meets limit).\"},{\"source_id\":\"delivery_755\",\"detail\":\"Ad ad_05 in NYC is not bookable because its secondary metric (rejection rate 14.29%) exceeds the 12% limit.\"},{\"source_id\":\"ad-limit_13\",\"detail\":\"Signed clearance sets ad_01 max spend to $81.0 in NYC, detailing test costs ($22 floor per arm + $6 setup = $50 total test cost).\"}]",
+    "rationale": "We approved the next bookings in New York City (ad_01) and Chicago (ad_05) up to their maximum effective spend caps ($81.0 and $68.0 respectively, totaling $149.0). The remaining budget balance is $17.0 ($166.0 total budget minus $149.0 allocated). Regarding the model-check opening test in New York City, the signed quote and setup/settlement require a total test cost of $50.0 ($22 media floor for each of the two arms plus $6 readout setup). Since the remaining balance of $17.0 is less than the required $50.0 test cost, the balance cannot buy the model-check opening test, even though it fits the January 31 result deadline."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_138",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_138",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_295\"},\"allocation_usd\":58.0}]",
+    "unallocated_budget_usd": "123",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_295\"},\"spend_usd\":112.0,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_296\"},\"spend_usd\":112.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_295\"},\"spend_usd\":112.0,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":10.17,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_295\",\"detail\":\"Greater London scope is eligible for funding.\"},{\"source_id\":\"scope_296\",\"detail\":\"West Midlands scope is eligible but has no qualifying bookable ad placement in this prompt run.\"},{\"source_id\":\"ad-limit_22\",\"detail\":\"Signed placement clearance for ad_21 in Greater London sets effective_max_spend_usd to 58.0 USD.\"},{\"source_id\":\"delivery_762\",\"detail\":\"Ad ad_21 in Greater London met the secondary metric limit and achieved a confirmed cost per outcome of 4.67 USD.\"}]",
+    "rationale": "We allocate 58.0 USD (the maximum permitted under ad-limit_22) to ad_21 in Greater London (scope_295), which meets the secondary metric limit and achieved a strong cost per confirmed outcome of $4.67. West Midlands (scope_296) has no qualifying bookable placement in the database records for this run. The remaining 123.0 USD of the 181.0 USD budget is unallocated due to placement caps and eligibility. Regarding settlement by December 13: based on the placement terms allowing two days after delivery for review, any rollout starting by December 11 will settle by December 13."
+  }
+}

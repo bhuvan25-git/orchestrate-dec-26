@@ -1,0 +1,24 @@
+{
+  "case_id": "case_245",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_245",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_449\"},\"allocation_usd\":150.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_449\"},\"spend_usd\":661.25,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"net_value\",\"value\":-728.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.63,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_449\"},\"spend_usd\":661.25,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"net_value\",\"value\":-743.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_450\"},\"spend_usd\":661.25,\"qualifying_outcomes\":165,\"primary\":{\"name\":\"net_value\",\"value\":-785.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.09,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_449\",\"detail\":\"Mumbai scope eligible with max spend USD 150.\"},{\"source_id\":\"delivery_997\",\"detail\":\"Ad ad_33 in Mumbai: spend $661.25, 90 qualifying outcomes, secondary return rate 7.63% (meets <=10% limit).\"},{\"source_id\":\"delivery_998\",\"detail\":\"Ad ad_34 in Mumbai: spend $661.25, 110 qualifying outcomes, secondary return rate 7.25% (meets <=10% limit).\"},{\"source_id\":\"ad-limit_743\",\"detail\":\"Ad ad_33 reservation terms: $150 budget, contribution $10.50 per qualifying order before incentive ($0.75), reservation price $150.\"},{\"source_id\":\"ad-limit_745\",\"detail\":\"Ad ad_34 reservation terms: $150 budget, contribution $7.40 per qualifying order before incentive ($0.75), reservation price $150.\"}]",
+    "rationale": "For ad_33 (ad_variant_id 'ad_33'), historical performance yields 90 outcomes on $661.25 spend (0.136104 outcomes per dollar). Multiplying by the $150 reservation price gives 20 whole qualifying outcomes. Net value calculation: 20 * ($10.50 - $0.75) - $150 = 20 * $9.75 - $150 = $195 - $150 = +$45.00 net value (positive). For ad_34, historical performance yields 110 outcomes on $661.25 spend (0.166351 outcomes per dollar). Multiplying by the $150 reservation price gives 24 whole qualifying outcomes. Net value calculation: 24 * ($7.40 - $0.75) - $150 = 24 * $6.65 - $150 = $159.60 - $150 = +$9.60 net value (positive). Both placements pay for themselves and generate positive net value, but ad_33 yields higher net value ($45.00 vs $9.60). Therefore, the full $150 budget is allocated to ad_33 in scope_449."
+  }
+}

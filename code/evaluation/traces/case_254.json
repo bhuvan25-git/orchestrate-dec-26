@@ -1,0 +1,24 @@
+{
+  "case_id": "case_254",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_254",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "160",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_454\"},\"spend_usd\":81.74,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.27,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_454\"},\"spend_usd\":81.74,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":8.11,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1005\",\"detail\":\"Ad ad_127 has status pending for primary metric cost_per_outcome and is not bookable (effective_max_spend_usd = 0).\"},{\"source_id\":\"delivery_1006\",\"detail\":\"Ad ad_128 has confirmed outcomes = 13 (meeting the >= 11 outcome requirement), but its effective_max_spend_usd is 0.0 (not bookable).\"}]",
+    "rationale": "We cannot allocate the $160 today. Although ad_128 achieved 13 confirmed outcomes (satisfying the requirement of at least 11 confirmed outcomes) at a cost of $6.29 per outcome with a valid substitution rate of 8.11% <= 10%, its effective max spend capacity (`effective_max_spend_usd`) is currently capped at $0.00 (`is_bookable` is false). Meanwhile, ad_127 remains pending on its primary outcome. Consequently, no eligible bookable placements are available to receive funding, leaving the full $160 unallocated."
+  }
+}

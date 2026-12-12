@@ -1,0 +1,24 @@
+{
+  "case_id": "case_241",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_241",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1186\"},\"allocation_usd\":140.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_211\",\"scope\":{\"scope_id\":\"scope_1186\"},\"spend_usd\":558.46,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1186\"},\"spend_usd\":558.46,\"qualifying_outcomes\":92,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_26\",\"scope\":{\"scope_id\":\"scope_1187\"},\"spend_usd\":602.98,\"qualifying_outcomes\":175,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.02,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_210\",\"scope_id\":\"scope_1186\",\"recommendation_type\":\"test_proposal\",\"action\":\"propose_ab_test\",\"rationale\":\"Following the successful comparison between general engineering PDF variants, propose a follow-up A/B test varying only the CTA button text ('Download' vs. 'Read the guide') on ad_210 while holding the creative asset, audience, and placement fixed.\",\"test_design\":{\"arms\":[\"arm_cta_download\",\"arm_cta_read_more\"],\"varied\":\"CTA button text\",\"held_fixed\":\"Creative image asset, ad copy, audience, placement, and landing destination\",\"decision_rule\":\"Select the CTA variant delivering lower cost per confirmed guide download while meeting the failed guide delivery rate limit <= 8%.\",\"estimated_cost_usd\":140.0,\"available_for_test_usd\":280.0,\"fits_budget\":true,\"fits_deadline\":true}}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_241\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Ad variant (ad_211 using general guide asset vs. ad_210 using financial services asset in layout presentation/handoff)\",\"held_fixed\":\"Same eligible randomized audience (scope_1186), LinkedIn mobile feed placement, delivery dates, and qualifying cohort.\",\"finding\":\"Arm_02 (ad_210) achieved superior performance with 92 confirmed downloads at $6.07 cost per outcome and a 5.88% failed delivery rate (meeting the <=8% limit). Arm_01 (delivery_2107 / ad_211) yielded 68 confirmed outcomes at $8.21 per outcome with a 5.56% failed delivery rate. Both met secondary limits, but ad_210 is the stronger performer.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1186\",\"detail\":\"Eligible US engineering audience scope with max spend USD 140.0.\"},{\"source_id\":\"ad-limit_880\",\"detail\":\"Ad limit for ad_210 with effective max spend USD 140.0 and confirmed bookable status.\"},{\"source_id\":\"delivery_2108\",\"detail\":\"Delivered ad_210 with 92 confirmed downloads, $6.07 cost per outcome, and 5.88% failed guide delivery rate.\"},{\"source_id\":\"ab-test_241\",\"detail\":\"Completed A/B test comparing delivery_2107 (ad_211) and delivery_2108 (ad_210).\"}]",
+    "rationale": "Ad_210 (`delivery_2108`) is the top-performing bookable ad in scope_1186 (`scope_1186`), achieving a confirmed cost per outcome of $6.07 and meeting the failed delivery rate limit at 5.88% (<= 8%). The remaining campaign budget of USD 140 is fully allocated to ad_210 up to its effective max spend. Completed comparison ab-test_241 evaluated ad_211 vs. ad_210, finding ad_210 superior in cost per outcome (USD 6.07 vs USD 8.21). A follow-up A/B test is proposed on ad_210 to test CTA button variations."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_244",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_244",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"allocation_usd\":140.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_146\"},\"spend_usd\":484.32,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":7.45,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"spend_usd\":484.32,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.84,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_147\"},\"spend_usd\":411.6,\"qualifying_outcomes\":186,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":7.29,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_244\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line added to ad copy ('Find out who owns each API before your next platform review.') and CTA changed from 'Download' to 'Learn More'.\",\"held_fixed\":\"Audience eligibility (`scope_146`), platform, placement, delivery dates (2026-01-16), media asset (`media/postman/api-platform-guide-908447204974668.jpg`), offer, original body copy, and total arm spend (USD 484.32).\",\"finding\":\"Arm B (ad_150) achieved 156 confirmed downloads at a cost of $3.10 per outcome and a failed delivery rate of 6.84% (meets limit <= 8.0%), outperforming Arm A (ad_24, control), which achieved 72 downloads at $6.73 per outcome and a 7.45% failed delivery rate (meets limit <= 8.0%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_244\",\"detail\":\"Campaign request details, budget ($140), and objective.\"},{\"source_id\":\"scope_146\",\"detail\":\"Eligible United States LinkedIn feed scope with max spend USD 140.0.\"},{\"source_id\":\"scope_147\",\"detail\":\"Canada scope is ineligible (`scope_eligible` = false).\"},{\"source_id\":\"delivery_553\",\"detail\":\"Ad variant ad_150 performance in scope_146: $3.10 cost per outcome, 156 confirmed downloads, failed guide delivery rate 6.84% (meets limit <= 8.0%).\"},{\"source_id\":\"ab-test_244\",\"detail\":\"A/B test comparing control ad_24 and treatment ad_150.\"}]",
+    "rationale": "Based on the completed A/B test (ab-test_244), the creative edit in ad_150 (adding the opening line 'Find out who owns each API before your next platform review.' and changing the CTA to 'Learn More') significantly improved performance, yielding 156 confirmed unique intended guide downloads at $3.10 per outcome with a 6.84% failed guide delivery rate (meeting the <=8% secondary limit). The entire remaining budget of $140.00 is allocated to ad_150 in the eligible US scope_146 up to its effective max spend limit. Scope_147 (Canada) is excluded because it is ineligible."
+  }
+}

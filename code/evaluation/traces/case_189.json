@@ -1,0 +1,24 @@
+{
+  "case_id": "case_189",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_189",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"allocation_usd\":130.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"spend_usd\":559.38,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"unit\":\"percent\",\"value\":83.33,\"status\":\"confirmed\",\"limit\":82.0,\"operator\":\">=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_415\"},\"spend_usd\":559.38,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"limit\":82.0,\"operator\":\">=\",\"meets_limit\":null}},{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_416\"},\"spend_usd\":559.38,\"qualifying_outcomes\":174,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":82.0,\"operator\":\">=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_415\",\"detail\":\"Northeast scope eligible for US campaign delivery with max spend USD 130.0.\"},{\"source_id\":\"delivery_946\",\"detail\":\"Ad variant ad_139 in scope_415 is bookable, confirmed cost per outcome ($6.66), and secondary metric meets limit at 83.33% (>= 82%).\"},{\"source_id\":\"delivery_947\",\"detail\":\"Ad variant ad_140 in scope_415 is not bookable because its secondary audit report is pending settlement.\"}]",
+    "rationale": "GitHub requested funding for the Northeast workflow with the lowest cost per verified first completion, verifying that the latest published audit meets the 82% practice-organization share threshold. Ad variant ad_140 (`delivery_947`) has a pending audit report and is not bookable, so we defer it in favor of the settled eligible alternative, ad_139 (`delivery_946`), which meets the secondary audit threshold at 83.33%. We allocate the full remaining budget of USD 130.0 to ad_139 up to its effective max spend."
+  }
+}

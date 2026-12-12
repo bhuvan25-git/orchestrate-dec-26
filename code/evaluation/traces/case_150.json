@@ -1,0 +1,24 @@
+{
+  "case_id": "case_150",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_150",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_723\"},\"allocation_usd\":62.0},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_724\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "28",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_723\"},\"spend_usd\":589.2,\"qualifying_outcomes\":184,\"primary\":{\"name\":\"net_value\",\"value\":4194.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_723\"},\"spend_usd\":589.2,\"qualifying_outcomes\":136,\"primary\":{\"name\":\"net_value\",\"value\":2946.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.45,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_724\"},\"spend_usd\":626.0,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"value\":2286.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.43,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1414\",\"detail\":\"Ad ad_50 in scope_723 generated confirmed net value of $4,194.80 with a late gift delivery rate of 5.88% (meeting limit <= 8%), max spend $62.00.\"},{\"source_id\":\"delivery_1415\",\"detail\":\"Ad ad_51 in scope_723 generated confirmed net value of $2,946.80 with a late gift delivery rate of 5.45%.\"},{\"source_id\":\"delivery_1416\",\"detail\":\"Ad ad_51 in scope_724 generated confirmed net value of $2,286.00 with a late gift delivery rate of 5.43% (meeting limit <= 8%), max spend $35.00.\"}]",
+    "rationale": "We allocate the remaining campaign budget to the best-performing eligible placements in each approved market (`scope_723` and `scope_724`) up to their effective maximum spend caps. For `scope_723` (Northeast), ad `ad_50` generated a higher confirmed net value ($4,194.80) than `ad_51` ($2,946.80) while meeting the late gift delivery limit (5.88% <= 8%), so we allocate its full cap of $62.00. For `scope_724` (Midwest), `ad_51` is the qualifying placement and we allocate its full cap of $35.00. The remaining $28.00 of the $125.00 budget cannot be allocated because individual placement spend caps (`max_spend_usd`) have been fully reached across all eligible bookable scopes."
+  }
+}

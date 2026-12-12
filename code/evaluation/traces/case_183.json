@@ -1,0 +1,24 @@
+{
+  "case_id": "case_183",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_183",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_749\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_749\"},\"spend_usd\":606.42,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"net_value\",\"value\":2825.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":3.57,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_749\"},\"spend_usd\":606.42,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"net_value\",\"value\":1577.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_750\"},\"spend_usd\":606.42,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"net_value\",\"value\":1421.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.02,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_750\"},\"spend_usd\":606.42,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"net_value\",\"value\":3449.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.55,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_751\"},\"spend_usd\":1617.0,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"net_value\",\"value\":2283.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.62,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_751\"},\"spend_usd\":1145.4,\"qualifying_outcomes\":204,\"primary\":{\"name\":\"net_value\",\"value\":4158.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.65,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_749\",\"detail\":\"Eligible scope in Northeast mobile iOS for gift buyers, with max spend USD 125.0.\"},{\"source_id\":\"delivery_1461\",\"detail\":\"Ad variant ad_50 on scope_749 generated 132 qualifying outcomes, confirmed net value of USD 2825.58, and late gift delivery rate of 3.57% meeting limit <= 8%.\"},{\"source_id\":\"delivery_1462\",\"detail\":\"Ad variant ad_51 on scope_749 generated 84 qualifying outcomes and net value of USD 1577.58, which is less efficient than ad_50.\"}]",
+    "rationale": "The next spend of USD 125 should be fully allocated to ad_50 in scope_749 because it delivers the most efficient qualified delivery for net contribution from retained eligible playsets. Specifically, ad_50 achieved 132 retained eligible orders with a confirmed net value of $2,825.58 and a late delivery rate of 3.57% (well within the 8% limit), outperforming ad_51's $1,577.58 net value. The breakdown that matters is the net contribution after accounting for returns and ad spend on retained orders that customers actually keep through the return window."
+  }
+}

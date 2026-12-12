@@ -1,0 +1,24 @@
+{
+  "case_id": "case_99",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_99",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1111\"},\"allocation_usd\":145.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1111\"},\"spend_usd\":1406.72,\"qualifying_outcomes\":252,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":4.44,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1111\"},\"spend_usd\":1406.72,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.38,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1112\"},\"spend_usd\":1656.62,\"qualifying_outcomes\":392,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.38,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1110\"},\"spend_usd\":1328.46,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_99\",\"detail\":\"Analyzed client request regarding past campaign report delivery_2004 as a benchmark and spending remaining budget for fulfilled featured multipack orders.\"},{\"source_id\":\"delivery_2004\",\"detail\":\"Reference extract delivery_2004 (scope_1110) has unavailable outcomes and primary/secondary metrics (status: unavailable), meaning it cannot serve as a direct performance benchmark for confirmed outcomes.\"},{\"source_id\":\"delivery_2001\",\"detail\":\"Ad variant ad_67 in scope_1111 is bookable with a confirmed cost per outcome of $5.58 and stock-related cancellation rate of 4.44% meeting the limit.\"},{\"source_id\":\"delivery_2002\",\"detail\":\"Ad variant ad_68 in scope_1111 is bookable with a cost per outcome of $7.18 and stock-related cancellation rate of 6.38% meeting the limit.\"},{\"source_id\":\"scope_1111\",\"detail\":\"Only scope_1111 is eligible and bookable with max_spend_usd of 145.0.\"}]",
+    "rationale": "Reference extract delivery_2004 (scope_1110) has unavailable outcomes and metrics (`status: unavailable`), so it does not provide a usable quantitative performance benchmark for fulfilled orders. Within eligible and bookable scope_1111, ad_67 delivers the superior primary metric (cost per outcome of $5.58 vs $7.18 for ad_68) while both meet the secondary stock-related cancellation rate limit (< 8%). Therefore, the full remaining budget of $145.00 is allocated to ad_67 up to its effective max spend cap."
+  }
+}

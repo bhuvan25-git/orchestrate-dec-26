@@ -1,0 +1,24 @@
+{
+  "case_id": "case_227",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_227",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_435\"},\"allocation_usd\":77.0}]",
+    "unallocated_budget_usd": "78",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_435\"},\"spend_usd\":94.21,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"net_value\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_435\"},\"spend_usd\":94.21,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"net_value\",\"value\":409.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":5.83,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_435\",\"detail\":\"Scope max spend is USD 155.0 for New York Instagram feed.\"},{\"source_id\":\"delivery_975\",\"detail\":\"Ad variant ad_123 has pending primary net value status and is not bookable (is_bookable: false).\"},{\"source_id\":\"delivery_976\",\"detail\":\"Ad variant ad_124 is bookable, confirmed with 12 qualifying outcomes and positive net value ($409.79).\"},{\"source_id\":\"ad-limit_92\",\"detail\":\"Ad limit for ad_124 caps effective max spend at USD 77.0.\"}]",
+    "rationale": "We can allocate up to USD 77.0 to ad_124 (QuietComfort Headphones) in scope_435, which is fully bookable, meets the secondary return rate limit (5.83% <= 8%), and has 12 confirmed outcomes (exceeding the 10-outcome requirement). Ad_123 is not bookable and has a pending primary status, so it cannot be funded. The remaining USD 78.0 of the $155 budget is unallocated due to ad_124's strict ad limit cap of USD 77.0 and the lack of other eligible bookable placements."
+  }
+}

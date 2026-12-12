@@ -1,0 +1,24 @@
+{
+  "case_id": "case_87",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_87",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"allocation_usd\":65.0}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_360\"},\"spend_usd\":77.87,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.38,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"spend_usd\":77.87,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.84,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_360\",\"detail\":\"Scope 360 in Seattle has a max spend of $130.00.\"},{\"source_id\":\"delivery_862\",\"detail\":\"Ad ad_12 generated 13 confirmed outcomes at a cost of $5.99 per outcome with a 7.84% uninstall rate, meeting the limit and having an effective max spend of $65.00.\"},{\"source_id\":\"delivery_861\",\"detail\":\"Ad ad_13 has a pending primary metric status (no confirmed outcomes) and cannot be funded per the rule requiring at least 11 confirmed outcomes before funding an unproven option.\"},{\"source_id\":\"ad-limit_77\",\"detail\":\"Ad ad_12 has an approved ceiling (effective max spend) of $65.00.\"}]",
+    "rationale": "We can allocate $65.00 to ad_12, which is fully bookable and meets all criteria with 13 confirmed outcomes (satisfying the requirement of at least 11 confirmed outcomes) at a cost per outcome of $5.99 and a 7.84% uninstall rate (within the <=10% limit). Ad ad_13 has a pending primary metric status and cannot be funded since it is unproven. The remaining $65.00 of the $130.00 budget is unallocated because ad_12's effective max spend is capped at $65.00 and no other placement qualifies."
+  }
+}

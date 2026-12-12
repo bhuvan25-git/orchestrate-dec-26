@@ -1,0 +1,24 @@
+{
+  "case_id": "case_111",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_111",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_370\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_370\"},\"spend_usd\":440.05,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":13.0,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_370\"},\"spend_usd\":440.05,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_371\"},\"spend_usd\":550.05,\"qualifying_outcomes\":135,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":11.0,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_878\",\"detail\":\"Ad ad_140 in scope_370 is bookable (is_bookable: true), meets the workflow verification failure rate limit of 10.0% <= 12%, and has a confirmed primary cost_per_outcome of $5.50.\"},{\"source_id\":\"delivery_877\",\"detail\":\"Ad ad_139 in scope_370 has a workflow verification failure rate of 13.0%, which exceeds the 12% limit (meets_limit: false, is_bookable: false).\"},{\"source_id\":\"scope_370\",\"detail\":\"Scope scope_370 has an eligible max spend of USD 130.0.\"}]",
+    "rationale": "Ad `ad_140` is the only qualifying and bookable placement in eligible scope `scope_370` that meets the workflow verification failure rate limit of 10.0% (<= 12%), achieving a confirmed cost per outcome of $5.50. Ad `ad_139` fails the secondary limit with a 13.0% failure rate and is not bookable. Therefore, the entire remaining budget of $130 is allocated to `ad_140` in `scope_370` up to its effective max spend cap."
+  }
+}

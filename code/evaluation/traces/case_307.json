@@ -1,0 +1,24 @@
+{
+  "case_id": "case_307",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_307",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_480\"},\"allocation_usd\":75.0}]",
+    "unallocated_budget_usd": "85",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_480\"},\"spend_usd\":1041.5,\"qualifying_outcomes\":190,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":190,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.63,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_480\"},\"spend_usd\":1041.5,\"qualifying_outcomes\":130,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":130,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_481\"},\"spend_usd\":1041.5,\"qualifying_outcomes\":240,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":240,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.02,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_480\",\"detail\":\"Target scope in California on YouTube mobile for phone switchers, eligible with $160 max spend.\"},{\"source_id\":\"ad-limit_716\",\"detail\":\"Signed indivisible booking for ad_41 in scope_480: $75 total with confirmed secondary rate 7.63% meeting the <=10% limit.\"},{\"source_id\":\"delivery_1045\",\"detail\":\"Ad ad_41 historical delivery in scope_480 generated 190 qualifying outcomes on $1041.5 spend.\"}]",
+    "rationale": "We allocate the $75 signed block for ad_41 (`delivery_1045`) in California (`scope_480`), which meets the secondary return rate limit of 7.63% (<=10%). Ad_42 is excluded because its signed block quote is $151, and allocating both would exceed the $160 total budget ($75 + $151 = $226 > $160); ad_41 delivers higher confirmed outcomes (190 vs 130) and fits cleanly within the remaining budget, leaving $85 unallocated. Projecting its outcome count: floor($75 / $1041.5 * 190) = floor(13.68) = 13 outcomes."
+  }
+}

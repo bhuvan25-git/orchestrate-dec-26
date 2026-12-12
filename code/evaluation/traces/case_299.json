@@ -1,0 +1,24 @@
+{
+  "case_id": "case_299",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-10",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_299",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_478\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_478\"},\"spend_usd\":688.24,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":12.0,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_478\"},\"spend_usd\":688.24,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_479\"},\"spend_usd\":860.3,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.39,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":11.0,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_478\",\"detail\":\"Eligible scope in US Northeast with a max spend of USD 125.0.\"},{\"source_id\":\"scope_479\",\"detail\":\"Ineligible scope (eligible=0) on the West Coast.\"},{\"source_id\":\"delivery_1042\",\"detail\":\"Ad variant ad_135 in scope_478 achieved cost_per_outcome of USD 4.47 with a first_exercise_test_failure_rate of 12.0% (meeting the <= 12% limit).\"},{\"source_id\":\"delivery_1043\",\"detail\":\"Ad variant ad_136 in scope_478 achieved cost_per_outcome of USD 5.78 with a 10.0% failure rate.\"}]",
+    "rationale": "Ad variant ad_135 in scope_478 is eligible, bookable, meets the secondary limit of 12% failure rate (at exactly 12.0%), and delivers the superior primary metric (cost per outcome of USD 4.47 vs USD 5.78 for ad_136). Therefore, the full remaining budget of USD 125.0 is allocated to ad_135 up to its effective max spend limit. Scope_479 is ineligible and receives no budget."
+  }
+}

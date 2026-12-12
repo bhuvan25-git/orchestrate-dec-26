@@ -1,0 +1,24 @@
+{
+  "case_id": "case_226",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_226",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_433\"},\"allocation_usd\":155.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_433\"},\"spend_usd\":485.05,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":19.0,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_433\"},\"spend_usd\":485.05,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":16.0,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_434\"},\"spend_usd\":606.3,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":17.0,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_973\",\"detail\":\"Ad variant ad_76 in scope_433 is bookable, meets the dealer no-show rate limit of 16% (<= 18%), and has confirmed outcomes.\"},{\"source_id\":\"delivery_972\",\"detail\":\"Ad variant ad_75 in scope_433 is not bookable and fails the secondary limit with a dealer no-show rate of 19% (> 18%).\"},{\"source_id\":\"scope_433\",\"detail\":\"Eligible scope in Greater London with a max spend of $155.0.\"}]",
+    "rationale": "Ad variant ad_76 is the only qualifying placement in scope_433 that is bookable and meets the dealer no-show rate limit of 16% (well under the 18% cap). Ad_75 fails the secondary limit (19%). Therefore, the full remaining budget of $155.0 is allocated to ad_76 up to its effective max spend."
+  }
+}

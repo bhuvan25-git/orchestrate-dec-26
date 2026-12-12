@@ -1,0 +1,24 @@
+{
+  "case_id": "case_199",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_199",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_419\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_419\"},\"spend_usd\":909.5,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"net_value\",\"value\":3250.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.34,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_419\"},\"spend_usd\":909.5,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"net_value\",\"value\":4290.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.33,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_420\"},\"spend_usd\":909.5,\"qualifying_outcomes\":310,\"primary\":{\"name\":\"net_value\",\"value\":7150.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.49,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_419\",\"detail\":\"Eligible scope in US Northeast for Instagram feed, max spend USD 125.0.\"},{\"source_id\":\"delivery_953\",\"detail\":\"Ad ad_51 in scope_419 generated net value of USD 4290.5 with 200 qualifying outcomes and 5.33% late gift delivery rate.\"},{\"source_id\":\"delivery_952\",\"detail\":\"Ad ad_50 in scope_419 generated net value of USD 3250.5 with 160 qualifying outcomes.\"}]",
+    "rationale": "The discrepancy between playset carts/orders placed and the final result (retained eligible orders) stems from returns, cancellations, and order fulfillment filtering over the return window. For the next $125 budget allocation, scope_419 is the only eligible scope. Ad `ad_51` is funded up to its effective max spend of $125 because it delivered higher net value ($4,290.50 vs. $3,250.50) and more qualifying outcomes (200 vs. 160) than `ad_50`, while comfortably meeting the late gift delivery rate limit."
+  }
+}

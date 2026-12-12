@@ -1,0 +1,24 @@
+{
+  "case_id": "case_152",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_152",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1139\"},\"allocation_usd\":150.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1139\"},\"spend_usd\":328.55,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":6.06,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1139\"},\"spend_usd\":328.55,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":6.82,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1140\"},\"spend_usd\":386.95,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.48,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1138\"},\"spend_usd\":310.3,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2043\",\"detail\":\"delivery_2043 lacks confirmed outcomes and return rate metrics, so it does not serve as a usable benchmark for this client's current campaign period.\"},{\"source_id\":\"delivery_2040\",\"detail\":\"ad_33 in scope_1139 achieved a confirmed cost per outcome of 3.29 USD with a 6.06% return rate, meeting the <=10% limit.\"},{\"source_id\":\"delivery_2041\",\"detail\":\"ad_34 in scope_1139 achieved a confirmed cost per outcome of 4.11 USD with a 6.82% return rate.\"}]",
+    "rationale": "Reference extract delivery_2043 has unconfirmed/unavailable outcomes and return metrics, meaning it does not provide a usable benchmark for current performance. For retained eligible Stack Leatherette orders, ad_33 in eligible scope_1139 is the strongest performing bookable placement with a cost of 3.29 USD per outcome and a 6.06% return rate (well below the 10% limit). We allocate the full 150.00 USD budget to ad_33 in scope_1139 up to its effective max spend."
+  }
+}

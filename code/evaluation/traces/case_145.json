@@ -1,0 +1,24 @@
+{
+  "case_id": "case_145",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_145",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_389\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_389\"},\"spend_usd\":1480.87,\"qualifying_outcomes\":221,\"primary\":{\"name\":\"net_value\",\"value\":-1922.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_389\"},\"spend_usd\":1480.87,\"qualifying_outcomes\":289,\"primary\":{\"name\":\"net_value\",\"value\":-2058.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_390\"},\"spend_usd\":1480.87,\"qualifying_outcomes\":476,\"primary\":{\"name\":\"net_value\",\"value\":-2432.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.63,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_389\",\"detail\":\"California scope is eligible with a maximum spend of $125.00.\"},{\"source_id\":\"delivery_906\",\"detail\":\"Ad ad_92 historical delivery in California: spend $1,480.87, qualifying outcomes 221, return rate 7.14% (meets limit <=10%), net value -$1,922.87.\"},{\"source_id\":\"delivery_907\",\"detail\":\"Ad ad_93 historical delivery in California: spend $1,480.87, qualifying outcomes 289, return rate 7.00% (meets limit <=10%), net value -$2,058.87.\"},{\"source_id\":\"ad-limit_749\",\"detail\":\"Ad ad_92 terms: $125 booking, contribution $28.00 per qualifying order before incentive.\"},{\"source_id\":\"ad-limit_751\",\"detail\":\"Ad ad_93 terms: $125 booking, contribution $18.00 per qualifying order before incentive.\"}]",
+    "rationale": "Both ad_92 and ad_93 met the secondary return rate limit (7.14% and 7.00% respectively against the 10% limit) in California (scope_389). For ad_92 ($125 budget, historical outcomes per dollar = 221 / 1480.87 ≈ 0.149237; 125 * 0.149237 = 18 whole outcomes): signed contribution before incentive is $28.00 - $2.00 incentive = $26.00 per order; total contribution = 18 * $26.00 = $468.00; subtracting reservation price ($125) yields a net value of $343.00. For ad_93 (historical outcomes per dollar = 289 / 1480.87 ≈ 0.195154; 125 * 0.195154 = 24 whole outcomes): signed contribution before incentive is $18.00 - $2.00 incentive = $16.00 per order; total contribution = 24 * $16.00 = $384.00; subtracting reservation price ($125) yields a net value of $259.00. Because ad_92 delivers a higher net value ($343.00 vs $259.00), the entire $125.00 budget is allocated to ad_92."
+  }
+}

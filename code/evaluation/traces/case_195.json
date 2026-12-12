@@ -1,0 +1,24 @@
+{
+  "case_id": "case_195",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_195",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1390\"},\"allocation_usd\":60.0},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1391\"},\"allocation_usd\":90.0}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1390\"},\"spend_usd\":1593.44,\"qualifying_outcomes\":320,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.98,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1391\"},\"spend_usd\":1593.44,\"qualifying_outcomes\":208,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.62,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_129\",\"scope\":{\"scope_id\":\"scope_1390\"},\"spend_usd\":1593.44,\"qualifying_outcomes\":448,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":15.38,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"recommendation_type\":\"new_creative_brief\",\"hypothesis\":\"Isolating the first-flavor shot (Salted Caramel) in the opening frame can reduce confusion and improve qualified orders while maintaining substitution rates below the 10% limit.\",\"rationale\":\"Current ads show multiple flavors or rapid transitions. A dedicated test isolating the first-flavor shot addresses the draft creative question and can be evaluated before the decision deadline.\",\"reference\":\"media/hersheys/creme-bars-6s-1071196952278470.mp4 (00:00-00:01)\"}]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"Isolate First Flavor Shot (Salted Caramel)\",\"Control (Standard Multi-Flavor Opening)\"],\"varied\":\"Opening frame and flavor focus\",\"held_fixed\":\"Platform, audience, CTA, and brand\",\"decision_rule\":\"Select the creative variant that achieves a lower cost per retained order with featured Creme Bar while keeping the substitution rate <= 10%.\",\"estimated_cost_usd\":150.0,\"available_for_test_usd\":310.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1390\",\"detail\":\"Northeast scope eligible with max spend USD 160.0.\"},{\"source_id\":\"scope_1391\",\"detail\":\"Midwest scope eligible with max spend USD 160.0.\"},{\"source_id\":\"ad-limit_506\",\"detail\":\"Ad ad_127 effective max spend USD 60.0 in scope_1390.\"},{\"source_id\":\"ad-limit_507\",\"detail\":\"Ad ad_128 effective max spend USD 90.0 in scope_1391.\"},{\"source_id\":\"delivery_2387\",\"detail\":\"Ad ad_127 confirmed cost per outcome USD 4.98 and substitution rate 7.98% (meets limit).\"},{\"source_id\":\"delivery_2388\",\"detail\":\"Ad ad_128 confirmed cost per outcome USD 7.66 and substitution rate 7.62% (meets limit).\"},{\"source_id\":\"delivery_2389\",\"detail\":\"Ad ad_129 excluded because secondary substitution rate 15.38% fails the <= 10% limit.\"}]",
+    "rationale": "To split the $160 budget across the two approved markets (Northeast `scope_1390` and Midwest `scope_1391`), we allocate $60.00 to `ad_127` in `scope_1390` (reaching its effective max spend limit) and $90.00 to `ad_128` in `scope_1391` (reaching its effective max spend limit). `ad_129` is excluded because its substitution rate of 15.38% violates the <= 10% secondary limit. This leaves $10.00 unallocated due to placement caps. The proposed creative test ('could an isolated first-flavor shot improve qualified orders?') is awaiting approval and does not affect today's rollout spend; however, a test is proposed within the testing allowance and deadline."
+  }
+}

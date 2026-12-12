@@ -1,0 +1,24 @@
+{
+  "case_id": "case_156",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_156",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_725\"},\"allocation_usd\":62.0},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_726\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "28",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_725\"},\"spend_usd\":1090.65,\"qualifying_outcomes\":187,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":187,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":2.41,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_725\"},\"spend_usd\":1090.65,\"qualifying_outcomes\":121,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":121,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.7,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_726\"},\"spend_usd\":1158.85,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":88,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.45,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_725\",\"detail\":\"Scope in Twin Cities (Instagram Stories, mobile, iOS) with max spend USD 62.0.\"},{\"source_id\":\"scope_726\",\"detail\":\"Scope in Chicago (Instagram Stories, mobile, Android) with max spend USD 35.0.\"},{\"source_id\":\"delivery_1417\",\"detail\":\"Ad ad_09 in Twin Cities generated 187 confirmed net fulfilled featured Apple units (primary metric) and meets secondary limit (2.41% <= 6.0%).\"},{\"source_id\":\"delivery_1418\",\"detail\":\"Ad ad_11 in Twin Cities generated 121 confirmed net fulfilled featured Apple units.\"},{\"source_id\":\"delivery_1419\",\"detail\":\"Ad ad_11 in Chicago generated 88 confirmed net fulfilled featured Apple units and meets secondary limit (3.45% <= 6.0%).\"},{\"source_id\":\"ad-limit_186\",\"detail\":\"Max spend cap of USD 62.0 for ad_09 in scope_725.\"},{\"source_id\":\"ad-limit_187\",\"detail\":\"Max spend cap of USD 62.0 for ad_11 in scope_725.\"}]",
+    "rationale": "In Twin Cities (`scope_725`), ad_09 outperformed ad_11 with 187 confirmed net fulfilled featured Apple units versus 121, while fully meeting the late gift fulfillment rate limit (2.41% <= 6.0%). We allocate the full available placement cap of USD 62.0 to ad_09. In Chicago (`scope_726`), ad_11 is the qualifying and bookable ad, so we allocate its maximum cap of USD 35.0. This accounts for USD 97.0 of the total USD 125.0 budget, leaving USD 28.0 unallocated due to strict scope-level spending caps (`scope_max_spend_usd`)."
+  }
+}

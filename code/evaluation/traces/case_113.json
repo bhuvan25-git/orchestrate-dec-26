@@ -1,0 +1,24 @@
+{
+  "case_id": "case_113",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_113",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_311\"},\"allocation_usd\":45.0},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_312\"},\"allocation_usd\":64.0}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_311\"},\"spend_usd\":109.0,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.43,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_312\"},\"spend_usd\":109.0,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_311\"},\"spend_usd\":109.0,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":14.75,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_58\",\"ad_62\"],\"varied\":\"Text-only workspace prompt copy (baseline 'Schedule a test post\\nOpen on the calendar' vs. 'Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.')\",\"held_fixed\":\"Scope (US Eastern, scope_311), platform, channel, and CTA\",\"decision_rule\":\"Switch to ad_62 if it maintains the publication failure rate at <= 12% while achieving a lower cost per first confirmed two-channel cross-post than ad_58.\",\"estimated_cost_usd\":48.0,\"available_for_test_usd\":65.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_311\",\"detail\":\"US Eastern scope with max spend USD 101.0.\"},{\"source_id\":\"scope_312\",\"detail\":\"US Pacific scope with max spend USD 64.0.\"},{\"source_id\":\"delivery_786\",\"detail\":\"ad_58 in US Eastern is bookable with effective max spend USD 45.0, meeting secondary limits (9.43% failure rate).\"},{\"source_id\":\"delivery_787\",\"detail\":\"ad_61 in US Pacific is bookable with effective max spend USD 64.0, meeting secondary limits (10.0% failure rate).\"},{\"source_id\":\"ad-limit_46\",\"detail\":\"Signed placement clearance capping ad_58 in US Eastern at USD 45.0.\"},{\"source_id\":\"ad_58\",\"detail\":\"Baseline text-only ad variant for US Eastern rollout.\"},{\"source_id\":\"ad_62\",\"detail\":\"Proposed text-only ad variant for testing in US Eastern.\"}]",
+    "rationale": "Allocated $45.0 to ad_58 in US Eastern (scope_311) up to its signed ad limit cap, and $64.0 to ad_61 in US Pacific (scope_312) up to its scope max spend, both of which are confirmed bookable and meet secondary failure rate limits <= 12%. This leaves $65.0 unallocated from the total $174 budget. Using the remaining balance, we propose a text-only A/B test in US Eastern comparing baseline ad_58 against text variant ad_62 with a $48 test budget across two arms ($24 each), which fully fits within the available balance and decision deadline."
+  }
+}

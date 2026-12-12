@@ -1,0 +1,24 @@
+{
+  "case_id": "case_148",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_148",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_722\"},\"allocation_usd\":60.0}]",
+    "unallocated_budget_usd": "60",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_721\"},\"spend_usd\":496.85,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_722\"},\"spend_usd\":496.85,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.73,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_721\",\"detail\":\"Northeast scope_721 placement ad_46 has an effective_max_spend_usd of 0.0 due to zero verified response capacity and is not bookable.\"},{\"source_id\":\"scope_722\",\"detail\":\"West Coast scope_722 placement ad_47 is bookable with an effective_max_spend_usd of 60.0 and meets secondary limit requirements.\"}]",
+    "rationale": "We can allocate USD 60.0 to placement ad_47 in scope_722 (West Coast), which is fully bookable with an effective max spend of USD 60.0 and meets the secondary limit of 5.73% failed guide delivery rate (<= 8%). Placement ad_46 in scope_721 (Northeast) is not bookable (`effective_max_spend_usd: 0.0`) due to updated operations approval limiting local response capacity. The remaining USD 60.0 of the USD 120.0 budget is unallocated because no further eligible, bookable capacity exists."
+  }
+}

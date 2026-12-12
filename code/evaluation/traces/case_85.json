@@ -1,0 +1,24 @@
+{
+  "case_id": "case_85",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_85",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "130",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_213\"},\"spend_usd\":476.84,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":9.47,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_174\",\"scope\":{\"scope_id\":\"scope_213\"},\"spend_usd\":476.84,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_214\"},\"spend_usd\":405.37,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.85,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_85\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Ad copy opening line (“Looking for early-access drops?...” vs “Check the PUMA app for products you can order during the drop.”).\",\"held_fixed\":\"Audience eligibility, platform and placement (Instagram feed in Colorado), delivery date (2026-10-02), media asset (media/puma/app-early-access-1829335934289583.jpg), offer, CTA label, and total arm spend.\",\"finding\":\"Arm A (ad_97) achieved a cost per fulfilled first app order of $5.68 with a 7-day uninstall rate of 9.47%, meeting the limit (<=10%) and status confirmed. Arm B (ad_174) achieved a cost per fulfilled first app order of $3.24, but its 7-day uninstall rate secondary metric status is pending (settles on 2026-10-22), meaning its limit pass/fail is null as of the 2026-10-17 cutoff.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_85\",\"detail\":\"A/B test comparing control ad_97 (Arm A) and treatment ad_174 (Arm B) in Colorado.\"},{\"source_id\":\"delivery_654\",\"detail\":\"Control delivery data for ad_97 showing confirmed primary cost per outcome of $5.68 and confirmed secondary uninstall rate of 9.47% (meets limit).\"},{\"source_id\":\"delivery_655\",\"detail\":\"Treatment delivery data for ad_174 showing cost per outcome of $3.24 but pending secondary metric status with settlement date 2026-10-22.\"},{\"source_id\":\"secondary-report_749\",\"detail\":\"Secondary metric report for ad_174 indicating seven_day_uninstall_rate is pending and does not settle until 2026-10-22 (after as_of date 2026-10-17 and decision deadline 2026-10-21).\"}]",
+    "rationale": "The team cannot apply the proposed creative edit (ad_174) in Colorado before the decision deadline of 2026-10-21 because its secondary metric (seven-day uninstall rate) is pending and does not settle until 2026-10-22. Consequently, no qualifying placement is bookable for allocation as of the 2026-10-17 cutoff, leaving the entire $130 budget unallocated."
+  }
+}

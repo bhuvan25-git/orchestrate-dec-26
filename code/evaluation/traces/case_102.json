@@ -1,0 +1,24 @@
+{
+  "case_id": "case_102",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_102",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_361\"},\"allocation_usd\":130.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_361\"},\"spend_usd\":73.99,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.38,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_361\"},\"spend_usd\":73.99,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.84,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_863\",\"detail\":\"ad_13 in scope_361 achieved 22 confirmed qualifying outcomes at $3.36 cost per outcome and met the secondary uninstall rate limit (7.38% <= 10%).\"},{\"source_id\":\"delivery_864\",\"detail\":\"ad_12 in scope_361 is capped at $65.00 spend and has 13 confirmed outcomes at $5.69 cost per outcome.\"},{\"source_id\":\"scope_361\",\"detail\":\"scope_361 max spend is $130.00.\"}]",
+    "rationale": "Yes, we can commit the full remaining $130 today to ad_13 in scope_361. Ad_13 has already proven itself with 22 confirmed first fulfilled attributed app orders (exceeding the 11 outcome requirement) at a strong cost per outcome of $3.36 while meeting the secondary uninstall rate limit of 7.38%. Ad_12 is capped at $65.00 and has a higher cost per outcome ($5.69), making ad_13 the optimal placement for the entire $130 budget."
+  }
+}

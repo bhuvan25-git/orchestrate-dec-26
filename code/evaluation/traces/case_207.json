@@ -1,0 +1,24 @@
+{
+  "case_id": "case_207",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_207",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1394\"},\"allocation_usd\":70.0},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1395\"},\"allocation_usd\":50.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1394\"},\"spend_usd\":733.8,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1395\"},\"spend_usd\":733.8,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":6.94,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"creative_type\":\"copy_and_concept\",\"recommendation\":\"Test draft variant ad_184 against ad_131 to evaluate whether placing the draft-to-publish step before the high-level benefit improves first sandbox campaign publish conversion rates.\",\"reference\":\"Draft creative question: 'should the draft-to-publish step appear before the high-level benefit?' as implemented in ad_184 ('Create a draft in the sandbox, then publish your first test campaign.\\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.') compared with ad_131.\"}]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"ad_131\",\"ad_184\"],\"varied\":\"Ad copy sequencing (putting draft-to-publish step before high-level benefit in ad_184 vs ad_131)\",\"held_fixed\":\"Visual asset (media/linkedin/designed-to-work-1117316390974202.jpg), CTA ('Learn More'), and target audience (scope_1394)\",\"decision_rule\":\"Select the variant achieving a lower cost per verified first campaign published while maintaining a publish failure rate <= 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1394\",\"detail\":\"Texas scope eligible with max spend $105.\"},{\"source_id\":\"scope_1395\",\"detail\":\"New York scope eligible with max spend $85.\"},{\"source_id\":\"ad-limit_514\",\"detail\":\"Ad ad_131 effective max spend USD 70.0 on 2026-08-24.\"},{\"source_id\":\"ad-limit_515\",\"detail\":\"Ad ad_132 effective max spend USD 50.0 on 2026-08-24.\"},{\"source_id\":\"delivery_2393\",\"detail\":\"ad_131 cost per outcome $5.82, failure rate 8.33% (meets limit), bookable.\"},{\"source_id\":\"delivery_2394\",\"detail\":\"ad_132 cost per outcome $8.15, failure rate 6.94% (meets limit), bookable.\"}]",
+    "rationale": "Both ad_131 (Texas) and ad_132 (New York) are confirmed, bookable, and meet secondary failure rate limits (8.33% and 6.94% against the 10% limit). Allocating the remaining $120 total budget up to their effective signed spend clearance caps ($70 for ad_131 and $50 for ad_132) fully exhausts the budget with 0 unallocated dollars. The proposed test evaluates ad_184 (draft-to-publish step first) against ad_131 to answer the client's creative question once approved."
+  }
+}

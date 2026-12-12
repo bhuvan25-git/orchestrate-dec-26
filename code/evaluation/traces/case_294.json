@@ -1,0 +1,24 @@
+{
+  "case_id": "case_294",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_294",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_152\",\"scope\":{\"scope_id\":\"scope_150\"},\"allocation_usd\":145.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_150\"},\"spend_usd\":621.54,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":8.57,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_152\",\"scope\":{\"scope_id\":\"scope_150\"},\"spend_usd\":621.54,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":8.66,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_151\"},\"spend_usd\":528.3,\"qualifying_outcomes\":192,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":8.51,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_294\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Added opening copy line ('Check all four devices before you start switching your household.') and changed CTA from 'Shop Now' to 'Learn More'.\",\"held_fixed\":\"Audience eligibility, platform and placement, delivery dates, media asset (`media/att/bring-your-phone-still-1448495016928983.jpg`), offer, original body copy, and total arm spend ($621.54).\",\"finding\":\"Arm B (`ad_152`) achieved a cost per qualifying household of $3.84 with 162 outcomes and a 8.66% transfer failure rate (meeting the <=10% limit), significantly outperforming Arm A (`ad_28`), which had a cost per outcome of $7.97, 78 outcomes, and an 8.57% transfer failure rate.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_294\",\"detail\":\"Campaign request details and success criteria for case_294.\"},{\"source_id\":\"scope_150\",\"detail\":\"Eligible scope in Dallas-Fort Worth with max spend USD 145.0.\"},{\"source_id\":\"delivery_559\",\"detail\":\"Delivery performance for ad_152 showing 162 outcomes at $3.84 cost per outcome and 8.66% transfer failure rate.\"},{\"source_id\":\"ab-test_294\",\"detail\":\"A/B test comparing control ad_28 and treatment ad_152 in Dallas-Fort Worth on 2026-03-01.\"}]",
+    "rationale": "Based on the completed A/B test (ab-test_294) in Dallas–Fort Worth, the account team can claim that adding the opening copy line ('Check all four devices before you start switching your household.') combined with the 'Learn More' CTA (`ad_152`) successfully improved performance, dropping cost per qualifying household from $7.97 to $3.84 while maintaining a transfer failure rate of 8.66% (well below the 10% limit). We can repeat this winning treatment variant (`ad_152`) in scope_150 by allocating the full remaining budget of $145.00 to it. Scope_151 in Houston is ineligible (eligible = 0), so no budget is allocated there."
+  }
+}

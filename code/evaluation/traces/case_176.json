@@ -1,0 +1,24 @@
+{
+  "case_id": "case_176",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-28",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_176",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1154\"},\"allocation_usd\":160.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1154\"},\"spend_usd\":1205.36,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1154\"},\"spend_usd\":1205.36,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.94,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1155\"},\"spend_usd\":1419.6,\"qualifying_outcomes\":325,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.37,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"recommendation_type\":\"copy_and_feature_integration\",\"action\":\"Introduce a messaging engagement highlight feature inspired by peer creative ad_44\",\"reference\":\"Ad ad_44 (Google Pixel peer ad) features 'Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦' in media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg, highlighting real-time messaging glowing notifications.\",\"rationale\":\"We cannot use Google Pixel as a target platform for Samsung campaign allocations, but we can adopt the engaging visual notification hook from peer ad_44 into our Fold8 group chat messaging creative to test higher engagement targets.\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1154\",\"detail\":\"California scope eligible with max_spend_usd of 160.0.\"},{\"source_id\":\"delivery_2061\",\"detail\":\"Ad variant ad_41 achieved cost_per_outcome of $6.18 with a 7.69% return rate (meeting the <=10% limit).\"},{\"source_id\":\"delivery_2062\",\"detail\":\"Ad variant ad_42 achieved cost_per_outcome of $8.43 with a 7.94% return rate.\"},{\"source_id\":\"ad_44\",\"detail\":\"Peer ad from Google Pixel showcasing messaging notification glow features.\"}]",
+    "rationale": "Ad ad_41 in scope_1154 qualifies with the lowest cost per retained Fold8 switcher order ($6.18) and meets the eligible return rate limit of 7.69% (<10%). We allocate the full remaining $160 budget to ad_41 up to its effective max spend. Google Pixel cannot be used for targeting since this is a Samsung campaign, but its messaging highlight feature from peer ad_44 inspires a new engagement-focused creative test idea."
+  }
+}

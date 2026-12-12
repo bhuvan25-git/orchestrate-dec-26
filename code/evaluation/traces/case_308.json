@@ -1,0 +1,24 @@
+{
+  "case_id": "case_308",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_308",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_482\"},\"allocation_usd\":55.0}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_482\"},\"spend_usd\":617.33,\"qualifying_outcomes\":70,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":70,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.92,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_482\"},\"spend_usd\":617.33,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":98,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.04,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_483\"},\"spend_usd\":617.33,\"qualifying_outcomes\":175,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":175,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_482\",\"detail\":\"Texas scope is eligible for campaign_28 with max spend $120.\"},{\"source_id\":\"delivery_1048\",\"detail\":\"Ad ad_131 in Texas scope: quoted $112, historical spend $617.33, qualifying outcomes 70, failure rate 7.92% (meets limit <=10%). Projected outcomes = floor(112 / 617.33 * 70) = 12.\"},{\"source_id\":\"delivery_1049\",\"detail\":\"Ad ad_132 in Texas scope: quoted $55, historical spend $617.33, qualifying outcomes 98, failure rate 7.04% (meets limit <=10%). Projected outcomes = floor(55 / 617.33 * 98) = 8.\"}]",
+    "rationale": "For the Texas sandbox enrollment (scope_482), both qualifying placements (ad_131 and ad_132) meet the secondary failure rate limit of <=10% (7.92% and 7.04% respectively). Following the calculation instructions (dividing quoted budget by historical spend and multiplying by qualifying outcomes, rounded down): ad_131 yields floor(112 / 617.33 * 70) = 12 projected outcomes, while ad_132 yields floor(55 / 617.33 * 98) = 8 projected outcomes. To maximize verified first publications under the $120 budget constraint while booking at most one complete block without partial blocks, we allocate the $55 block for ad_132 (which fits within the $120 budget). The remaining $65 is unallocated because the other available block (ad_131) costs $112, which exceeds the remaining budget of $65."
+  }
+}

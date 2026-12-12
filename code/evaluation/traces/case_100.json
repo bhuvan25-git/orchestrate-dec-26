@@ -1,0 +1,24 @@
+{
+  "case_id": "case_100",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_100",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"allocation_usd\":95.0},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1384\"},\"allocation_usd\":65.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"spend_usd\":661.71,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.98,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1384\"},\"spend_usd\":661.71,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.62,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_129\",\"scope\":{\"scope_id\":\"scope_1383\"},\"spend_usd\":661.71,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":15.38,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"recommendation_type\":\"new_creative_concept\",\"description\":\"Develop a new creative concept focusing on an isolated first-flavor shot (such as dedicated standalone framing of either Salted Caramel or Affogato) to address substitution rates and clarity.\",\"reference\":\"Draft creative question: 'could an isolated first-flavor shot improve qualified orders?'\"}]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"Mixed Flavors (Current)\",\"Isolated First-Flavor Shot\"],\"varied\":\"Opening product shot and focus (mixed introductory display vs. isolated single-flavor opening shot)\",\"held_fixed\":\"Platform, audience demographics, call to action, and overall duration\",\"decision_rule\":\"Select the creative variant that achieves a lower cost per retained order containing a Creme Bar while keeping the featured bar substitution rate at or below 10%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1383\",\"detail\":\"Northeast scope eligible with max spend USD 160.0.\"},{\"source_id\":\"scope_1384\",\"detail\":\"Midwest scope eligible with max spend USD 160.0.\"},{\"source_id\":\"delivery_2378\",\"detail\":\"Ad ad_127 in Northeast has confirmed primary cost per outcome of $4.73 and secondary substitution rate of 7.98% (meeting limit).\"},{\"source_id\":\"delivery_2379\",\"detail\":\"Ad ad_128 in Midwest has confirmed primary cost per outcome of $7.27 and secondary substitution rate of 7.62% (meeting limit).\"},{\"source_id\":\"ad-limit_494\",\"detail\":\"Ad limit for ad_127 in scope_1383 is USD 95.0.\"},{\"source_id\":\"ad-limit_495\",\"detail\":\"Ad limit for ad_128 in scope_1384 is USD 90.0.\"}]",
+    "rationale": "To split the $160 budget across the two approved markets (Northeast and Midwest), we allocate $95.00 to ad_127 in the Northeast (reaching its effective max spend limit of $95.00) and the remaining $65.00 to ad_128 in the Midwest (staying within its $90.00 max spend limit and fulfilling the total $160 budget). Both placements are confirmed, eligible, and meet the substitution rate limit of <=10% (7.98% and 7.62% respectively). Ad ad_129 is excluded due to failing the secondary limit (15.38%). The proposed creative comparison testing whether an isolated first-flavor shot improves qualified orders is currently awaiting approval and does not affect today's spend rollout."
+  }
+}

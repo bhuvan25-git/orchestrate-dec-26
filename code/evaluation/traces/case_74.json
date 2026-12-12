@@ -1,0 +1,24 @@
+{
+  "case_id": "case_74",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_74",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "160",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_352\"},\"spend_usd\":77.56,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.27,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_352\"},\"spend_usd\":77.56,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":8.11,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_352\",\"detail\":\"Scope 352 has scope_max_spend_usd set to 0.0.\"},{\"source_id\":\"delivery_848\",\"detail\":\"Ad 127 effective_max_spend_usd is 0.0, making it not bookable.\"},{\"source_id\":\"delivery_849\",\"detail\":\"Ad 128 effective_max_spend_usd is 0.0, making it not bookable.\"}]",
+    "rationale": "No budget can be committed today because all eligible placements (`ad_127` and `ad_128`) have an effective max spend of USD 0.0 (`scope_max_spend_usd` is 0.0), making `is_bookable` false across all available options. Consequently, the entire USD 160.0 budget remains unallocated."
+  }
+}

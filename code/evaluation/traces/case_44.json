@@ -1,0 +1,24 @@
+{
+  "case_id": "case_44",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_44",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1380\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1380\"},\"spend_usd\":775.1,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"net_value\",\"value\":-775.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.29,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1380\"},\"spend_usd\":775.1,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"net_value\",\"value\":-775.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.84,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1380\",\"detail\":\"Scope 1380 is eligible with a max spend of USD 125.0.\"},{\"source_id\":\"delivery_2374\",\"detail\":\"Ad ad_50 is bookable and meets the secondary limit with late delivery rate of 4.29% (limit 8.0%), yielding 200 outcomes.\"},{\"source_id\":\"delivery_2375\",\"detail\":\"Ad ad_51 is bookable and meets the secondary limit with late delivery rate of 4.84% (limit 8.0%), yielding 160 outcomes.\"}]",
+    "rationale": "To maximize net value from retained eligible units while preserving service limits, we evaluate the signed contribution per qualifying unit ($22 for ad_50 and $25 for ad_51). Ad_51 achieves a higher net contribution per unit ($25 vs $22), and both ads meet the late gift delivery rate limit (<8%). Therefore, ad_51 should lead and is allocated the full $125 budget."
+  }
+}

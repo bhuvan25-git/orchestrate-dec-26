@@ -1,0 +1,24 @@
+{
+  "case_id": "case_109",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_109",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "135",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_366\"},\"spend_usd\":271.52,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":10.32,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_366\"},\"spend_usd\":322.44,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":10.11,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_367\"},\"spend_usd\":135.76,\"qualifying_outcomes\":8,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":16.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":8.77,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_871\",\"detail\":\"Ad ad_58 in scope_366 has is_bookable: false and effective_max_spend_usd: 0.0.\"},{\"source_id\":\"delivery_872\",\"detail\":\"Ad ad_61 in scope_366 has is_bookable: false and effective_max_spend_usd: 0.0.\"},{\"source_id\":\"delivery_873\",\"detail\":\"Ad ad_58 in scope_367 has scope_eligible: false and is_bookable: false.\"}]",
+    "rationale": "The client asks whether to revise the next creative after a disappointing launch for `ad_58` (which achieved 0 qualifying outcomes and unavailable primary status in US Eastern). Following the account note, since `ad_58` has a settled count of zero in its current cohort (`delivery_871`), a follow-up creative test is recommended. However, no placements currently qualify for budget allocation as all eligible placements have `is_bookable: false` and `effective_max_spend_usd: 0.0`. Therefore, the entire budget of USD 135 remains unallocated."
+  }
+}

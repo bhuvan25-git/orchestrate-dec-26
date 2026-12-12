@@ -1,0 +1,24 @@
+{
+  "case_id": "case_76",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_76",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"allocation_usd\":135.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_353\"},\"spend_usd\":1234.08,\"qualifying_outcomes\":288,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"value\":83.33,\"status\":\"confirmed\",\"limit\":88.0,\"operator\":\">=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"spend_usd\":1234.08,\"qualifying_outcomes\":192,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"value\":88.18,\"status\":\"confirmed\",\"limit\":88.0,\"operator\":\">=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_354\"},\"spend_usd\":1234.08,\"qualifying_outcomes\":368,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":88.0,\"operator\":\">=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_353\",\"detail\":\"Greater London YouTube mobile iOS scope with max spend USD 135.0.\"},{\"source_id\":\"delivery_850\",\"detail\":\"Ad variant ad_21 in scope_353 had secondary metric approved_poster_share_of_qr_entries at 83.33%, failing the 88% limit (`meets_limit: false`) and `is_bookable: false`.\"},{\"source_id\":\"delivery_851\",\"detail\":\"Ad variant ad_23 in scope_353 achieved 88.18% approved poster share (meeting the >=88% limit), confirming `is_bookable: true` with cost per outcome of $6.43.\"}]",
+    "rationale": "For the Greater London scope (scope_353), ad variant ad_21 (`delivery_850`) achieved an approved poster share of 83.33%, which fails the required 88% limit (`meets_limit: false` and `is_bookable: false`). Ad variant ad_23 (`delivery_851`) successfully met the secondary limit with 88.18% approved poster share (`meets_limit: true`) and is bookable. Therefore, the full remaining budget of USD 135.0 is allocated to ad_23 up to its effective max spend limit."
+  }
+}

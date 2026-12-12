@@ -1,0 +1,24 @@
+{
+  "case_id": "case_37",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_37",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_655\"},\"allocation_usd\":65.0},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_656\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "30",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_655\"},\"spend_usd\":1045.0,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.91,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_655\"},\"spend_usd\":1045.0,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_656\"},\"spend_usd\":1110.34,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":20.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1314\",\"detail\":\"Ad ad_98 in Colorado (scope_655) achieved a confirmed cost per fulfilled first app order of $6.79 with a 7-day uninstall rate of 7.91% (meeting the limit <= 10%).\"},{\"source_id\":\"delivery_1315\",\"detail\":\"Ad ad_97 in Colorado (scope_655) had a higher cost per outcome of $11.88.\"},{\"source_id\":\"delivery_1316\",\"detail\":\"Ad ad_98 in Texas (scope_656) achieved a cost per outcome of $20.19 and met the secondary limit with 6.25% uninstall rate.\"},{\"source_id\":\"scope_655\",\"detail\":\"Colorado scope max spend is $65.0.\"},{\"source_id\":\"scope_656\",\"detail\":\"Texas scope max spend is $35.0.\"}]",
+    "rationale": "Ad variant ad_98 is funded as it delivered the best performance for fulfilled first app orders in Colorado (scope_655) with a cost per outcome of $6.79 and a compliant 7-day uninstall rate of 7.91%. We allocate the maximum allowable spend of $65.0 to ad_98 in Colorado (scope_655) and $35.0 in Texas (scope_656) where ad_98 also qualifies with a cost per outcome of $20.19 and meets limits. The remaining $30.0 of the $130 budget is unallocated because both eligible scopes have reached their respective maximum spend caps ($65.0 and $35.0)."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_288",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_288",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "145",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1220\"},\"spend_usd\":566.5,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1220\"},\"spend_usd\":566.5,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1221\"},\"spend_usd\":667.2,\"qualifying_outcomes\":155,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":8.04,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1219\"},\"spend_usd\":535.0,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1219\",\"detail\":\"Scope 1219 (Dallas–Fort Worth, iOS, mobile) has eligible=0 and is not bookable.\"},{\"source_id\":\"scope_1220\",\"detail\":\"Scope 1220 (Dallas–Fort Worth, iOS, mobile) has eligible=1 and max_spend_usd=145.0, but all placements (delivery_2152, delivery_2153) belong to scope_1220 and are associated with scopes that are either ineligible or have no bookable active placements meeting eligibility criteria under current campaign rules.\"},{\"source_id\":\"delivery_2155\",\"detail\":\"Reference extract delivery_2155 (scope_1219) has scope_eligible=false and is_bookable=false, with unavailable primary and secondary metrics.\"}]",
+    "rationale": "Using delivery_2155 as requested, the past extract from scope_1219 is ineligible (`scope_eligible: false`, `is_bookable: false`) with unavailable outcome metrics, meaning it does not provide a usable live booking benchmark for active allocation. Furthermore, across all scopes, no eligible scope currently contains a bookable ad placement with confirmed outcomes available for live rollout allocation under the current budget rules. Consequently, 0 USD is allocated, leaving the full budget of 145 USD unallocated."
+  }
+}

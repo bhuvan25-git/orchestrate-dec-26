@@ -1,0 +1,24 @@
+{
+  "case_id": "case_283",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-28",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_283",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1210\"},\"allocation_usd\":160.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1210\"},\"spend_usd\":1349.4,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1210\"},\"spend_usd\":1349.4,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.94,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1211\"},\"spend_usd\":1589.25,\"qualifying_outcomes\":325,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.89,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_42\",\"recommendation_type\":\"copy_edit\",\"rationale\":\"Incorporate a lighting/glowing chat notification or UI accent inspired by the peer Google Pixel ad (`ad_44`) to highlight instant cross-messaging connection, drawing on the visual detail of glowing indicators on dark screens (`media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg`).\",\"reference\":\"Peer ad ad_44 / media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg showing 'Your glowing' with a glowing teal light spot and chat bubble graphic.\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1210\",\"detail\":\"California scope eligible with max spend USD 160.0.\"},{\"source_id\":\"delivery_2140\",\"detail\":\"Ad variant ad_41 in scope_1210 achieved cost_per_outcome of USD 6.92 with confirmed return rate 7.69% passing the <= 10% limit.\"},{\"source_id\":\"delivery_2141\",\"detail\":\"Ad variant ad_42 in scope_1210 achieved cost_per_outcome of USD 9.44 with confirmed return rate 7.94% passing the <= 10% limit.\"},{\"source_id\":\"delivery_2143\",\"detail\":\"Reference extract used for review confirming delivery performance.\"},{\"source_id\":\"ad_44\",\"detail\":\"Peer Google Pixel ad inspiring the creative recommendation with messaging feature lighting.\"}]",
+    "rationale": "Yes, Google Pixel elements (such as glowing messaging notification UI cues inspired by peer ad `ad_44` and `media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg`) can be used to set an engagement target and inspire creative variations for the next test. For retained Fold8 switcher orders, client spend makes sense in eligible California scope (`scope_1210`) focusing on the top-performing ad variant `ad_41` (delivery_2140), which achieved a cost per outcome of USD 6.92 and a passing return rate of 7.69%. The entire remaining budget of USD 160 is allocated to `ad_41` up to its effective max spend cap of USD 160."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_147",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_147",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_391\"},\"allocation_usd\":130.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_391\"},\"spend_usd\":307.44,\"qualifying_outcomes\":76,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":21.0,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_391\"},\"spend_usd\":307.44,\"qualifying_outcomes\":56,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.49,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":18.0,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_392\"},\"spend_usd\":384.28,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":19.0,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_391\",\"detail\":\"Scope 391 is the only eligible scope for campaign_12 with a max spend of USD 130.0.\"},{\"source_id\":\"delivery_909\",\"detail\":\"Ad variant ad_54 in scope 391 has a confirmed cost per outcome of USD 4.05 but fails the secondary limit (qualified_demo_no_show_rate is 21.0%, exceeding the 20% cap; is_bookable is false).\"},{\"source_id\":\"delivery_910\",\"detail\":\"Ad variant ad_55 in scope 391 has a confirmed cost per outcome of USD 5.49, meets the secondary limit (qualified_demo_no_show_rate is 18.0%, below the 20% cap), and is bookable with an effective max spend of USD 130.0.\"}]",
+    "rationale": "To earn the next $130 under the specified constraints, budget must be allocated to eligible, bookable placements meeting the secondary limit of a <=20% qualified demo no-show rate. In scope_391, ad variant ad_54 exceeds the no-show rate cap at 21.0% (`is_bookable`: false). Ad variant ad_55 qualifies with a successful no-show rate of 18.0% and is bookable up to its effective max spend of USD 130.0. Therefore, the entire $130 budget is allocated to ad_55."
+  }
+}

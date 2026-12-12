@@ -1,0 +1,24 @@
+{
+  "case_id": "case_315",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_315",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_487\"},\"allocation_usd\":150.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_487\"},\"spend_usd\":85.12,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_487\"},\"spend_usd\":85.12,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1056\",\"detail\":\"Ad ad_117 in scope_487 is confirmed bookable with 20 confirmed outcomes, a cost per outcome of $4.26, and a return rate of 7.14% meeting the limit.\"},{\"source_id\":\"delivery_1057\",\"detail\":\"Ad ad_118 in scope_487 has an ad limit of $75.00, cost per outcome of $7.74, and 11 confirmed outcomes.\"},{\"source_id\":\"scope_487\",\"detail\":\"Scope max spend is $150.00.\"}]",
+    "rationale": "We can commit the remaining $150 today to ad_117 in scope_487. Ad_117 has a confirmed, superior cost per outcome of $4.26 and meets the secondary return rate limit (7.14% <= 10%), alongside 20 confirmed outcomes (surpassing the 9 outcome requirement). Ad_118 is capped at $75.00 and has a higher cost per outcome ($7.74), making ad_117 the optimal choice to exhaust the $150 budget up to the scope max spend."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_281",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_281",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "125",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_469\"},\"spend_usd\":440.28,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.16,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_469\"},\"spend_usd\":522.84,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.47,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_470\"},\"spend_usd\":220.16,\"qualifying_outcomes\":8,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":27.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":8.47,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope_id\":\"scope_469\",\"recommendation_type\":\"creative_revision\",\"rationale\":\"Ad_135 generated zero outcomes across 512 starter review opens and spent $440.28. The account note specifies to recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero. Since outcomes are confirmed at 0, revise the opening hook to focus on clearstarter test verification and code review workflow as demonstrated in media/cursor/review-agent-work-faster-1594766782215046.mp4 (00:00–00:02).\",\"reference\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4 at 00:00–00:02\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1028\",\"detail\":\"Ad variant ad_135 in scope_469 has zero qualifying outcomes with spend $440.28 and status unavailable/is_bookable false.\"},{\"source_id\":\"delivery_1029\",\"detail\":\"Ad variant ad_136 in scope_469 has is_bookable false and effective_max_spend_usd 0.0.\"},{\"source_id\":\"delivery_1030\",\"detail\":\"Ad variant ad_135 in scope_470 has scope_eligible false and is_bookable false.\"}]",
+    "rationale": "No placements qualify for budget allocation because all eligible ad variants have `is_bookable: false` and `effective_max_spend_usd: 0.0`. Ad_135 achieved a settled count of zero qualifying outcomes, satisfying the condition to recommend a creative test follow-up. Therefore, the budget remains entirely unallocated at $125.00, and a creative revision for ad_135 is recommended."
+  }
+}

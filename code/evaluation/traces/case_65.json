@@ -1,0 +1,24 @@
+{
+  "case_id": "case_65",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_65",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_347\"},\"allocation_usd\":135.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_347\"},\"spend_usd\":300.72,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.38,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_347\"},\"spend_usd\":300.72,\"qualifying_outcomes\":51,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.3,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_348\"},\"spend_usd\":300.72,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.82,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_347\",\"detail\":\"US Eastern scope is eligible with a max spend of $135.00.\"},{\"source_id\":\"scope_348\",\"detail\":\"Sydney scope is ineligible (scope_eligible = false).\"},{\"source_id\":\"delivery_840\",\"detail\":\"Ad variant ad_58 in scope_347 achieved confirmed cost per outcome of $4.36 with a publication failure rate of 9.38% (meeting the <= 12% limit).\"},{\"source_id\":\"delivery_841\",\"detail\":\"Ad variant ad_61 in scope_347 achieved confirmed cost per outcome of $5.90 with a publication failure rate of 9.30%.\"},{\"source_id\":\"outcome-report_1685\",\"detail\":\"Funnel report shows 288 announcements scheduled versus 69 confirmed cross-posts due to the 3-day settling window and publication failures.\"}]",
+    "rationale": "Announcements scheduled and final confirmed results differ because scheduled posts require a settling window and are subject to publication failures (e.g., 27 out of 288 scheduled posts failed in ad_58's delivery). The remaining $135 should be allocated entirely to ad_58 in scope_347, which is the best-performing eligible placement with a lower cost per outcome ($4.36 vs $5.90) and meets all secondary limits."
+  }
+}

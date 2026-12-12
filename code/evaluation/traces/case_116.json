@@ -1,0 +1,24 @@
+{
+  "case_id": "case_116",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_116",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_374\"},\"allocation_usd\":150.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_373\"},\"spend_usd\":586.98,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_374\"},\"spend_usd\":586.98,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_375\"},\"spend_usd\":733.68,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_883\",\"detail\":\"Ad ad_71 in scope_374 (Nashik) is bookable, meets secondary limit (invalid campaign code rate 8.0% <= 10%), and has an effective max spend of USD 150.0.\"},{\"source_id\":\"delivery_882\",\"detail\":\"Delivery delivery_882 in scope_373 (Parbhani) is not bookable (is_bookable: false, effective_max_spend_usd: 0.0).\"},{\"source_id\":\"delivery_884\",\"detail\":\"Delivery delivery_884 in scope_375 is not scope eligible (scope_eligible: false, is_bookable: false).\"}]",
+    "rationale": "We allocate the full $150 budget to ad_71 in scope_374 (Nashik) because it is the only eligible and bookable placement meeting the invalid campaign code rate limit of <=10% (achieving 8.0%) with an effective max spend cap of $150. Scope_373 has a max spend of $0.0 (not bookable), and scope_375 is not scope-eligible. Thus, all $150 is allocated to scope_374 with zero unallocated budget."
+  }
+}

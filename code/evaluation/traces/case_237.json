@@ -1,0 +1,24 @@
+{
+  "case_id": "case_237",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_237",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1181\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1181\"},\"spend_usd\":554.64,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":5.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1181\"},\"spend_usd\":554.64,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":4.55,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_18\",\"scope\":{\"scope_id\":\"scope_1182\"},\"spend_usd\":612.72,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1181\",\"detail\":\"Greater London scope eligible with max spend USD 135.0\"},{\"source_id\":\"ad-limit_674\",\"detail\":\"Ad limit for ad_23 specifying silent graphic cut and required gift promise / Cadbury Secret Santa search line in the first second.\"},{\"source_id\":\"delivery_2100\",\"detail\":\"Ad_21 delivery performance and compliance status.\"},{\"source_id\":\"delivery_2101\",\"detail\":\"Ad_23 delivery performance and compliance status.\"},{\"source_id\":\"media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4\",\"detail\":\"Visual inspection confirming the silent graphic cut opening with 'Send a free gift secretly to someone special.' and 'Search Cadbury Secret Santa'.\"}]",
+    "rationale": "Both ad_21 and ad_23 are bookable under scope_1181 (Greater London) up to their effective maximum spend of USD 135.0. However, ad_23 achieved a lower rejected eligible area claim rate (4.55% vs 5.0%) and higher clicks and efficiency within its top-performing segments. Per the signed production note (ad-limit_674), the correct bookable version is the silent graphic cut (`ad_23`, using `media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4`), which must retain the on-screen wording 'Send a free gift secretly to someone special.' and 'Search Cadbury Secret Santa' during the first seconds as verified by media inspection. Allocating the full USD 135 remaining campaign budget to `ad_23` maximizes confirmed outcomes within the cap."
+  }
+}

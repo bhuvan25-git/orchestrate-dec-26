@@ -1,0 +1,24 @@
+{
+  "case_id": "case_62",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-07",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_62",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_675\"},\"allocation_usd\":62.0}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_674\"},\"spend_usd\":447.55,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":9.72,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_675\"},\"spend_usd\":447.55,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.34,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_674\",\"detail\":\"Northeast scope has max spend of 20.0 USD.\"},{\"source_id\":\"scope_675\",\"detail\":\"West Coast scope has max spend of 75.0 USD.\"},{\"source_id\":\"ad-limit_138\",\"detail\":\"Ad 135 in Northeast has max spend capped at 0.0 USD due to local worker slot availability restrictions.\"},{\"source_id\":\"ad-limit_140\",\"detail\":\"Ad 136 in West Coast has effective max spend capped at 62.0 USD due to approved local backup capacity.\"},{\"source_id\":\"delivery_1345\",\"detail\":\"Ad 135 is not bookable (is_bookable: false).\"},{\"source_id\":\"delivery_1346\",\"detail\":\"Ad 136 is bookable (is_bookable: true) with a confirmed secondary metric meeting the limit.\"}]",
+    "rationale": "We allocated 62.0 USD to placement ad_136 in the West Coast scope (scope_675), which is the maximum allowed by its ad limit (ad-limit_140). The Northeast placement (ad_135) is ineligible and not bookable due to an updated operation approval limit of 0.0 USD (ad-limit_138). The remaining 63.0 USD of the 125.0 USD budget is unallocated because all available bookable capacity for passing agent changes before the cutoff has been fully funded up to its respective cap."
+  }
+}

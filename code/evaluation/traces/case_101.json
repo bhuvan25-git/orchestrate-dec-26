@@ -1,0 +1,24 @@
+{
+  "case_id": "case_101",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_101",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1113\"},\"allocation_usd\":135.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1113\"},\"spend_usd\":709.17,\"qualifying_outcomes\":161,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1113\"},\"spend_usd\":709.17,\"qualifying_outcomes\":161,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.17,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_106\",\"scope\":{\"scope_id\":\"scope_1114\"},\"spend_usd\":842.17,\"qualifying_outcomes\":203,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.47,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_101\",\"action\":\"refresh\",\"rationale\":\"Per the LA store ops sign-off and ad limits ('Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement'), ad_101 uses the permitted single-cup Da Hong Pao with Cap format. For the creative refresh, carry over the single served cup with cocoa dusting and ingredient inset visual element while ensuring compliance with store availability notes.\",\"reference\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg and ad-limit_653\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1113\",\"detail\":\"Los Angeles Facebook feed mobile iOS scope is eligible with max spend USD 135.0.\"},{\"source_id\":\"ad-limit_653\",\"detail\":\"Ad ad_101 is bookable up to effective_max_spend_usd 135.0, meeting the Da Hong Pao single-cup sign-off.\"},{\"source_id\":\"delivery_2006\",\"detail\":\"ad_101 achieved 161 fulfilled outcomes at USD 4.40 per outcome with a 5.17% paid pickup cancellation rate, safely meeting the <=8% limit.\"},{\"source_id\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"detail\":\"Shows the single served Da Hong Pao milk tea cup with cocoa dusting and polaroid framing.\"}]",
+    "rationale": "Based on LA store availability and placement sign-offs restricting ads to the single served Da Hong Pao with Cap format, ad_101 qualifies for placement in Los Angeles (scope_1113) with a confirmed cost per outcome of USD 4.40 and a paid pickup cancellation rate of 5.17% (meeting the <=8% limit). We allocate the full remaining budget of USD 135.0 to ad_101 up to its effective max spend. For the upcoming creative refresh, the single served cup with cocoa-topped finish and ingredient inset should carry over."
+  }
+}

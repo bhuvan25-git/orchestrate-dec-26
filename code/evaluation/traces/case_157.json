@@ -1,0 +1,24 @@
+{
+  "case_id": "case_157",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-16",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_157",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1141\"},\"allocation_usd\":130.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1141\"},\"spend_usd\":513.18,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1141\"},\"spend_usd\":513.18,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.02,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_99\",\"scope\":{\"scope_id\":\"scope_1142\"},\"spend_usd\":625.02,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1141\",\"detail\":\"Eligible scope in Colorado with max spend USD 130.0.\"},{\"source_id\":\"scope_1142\",\"detail\":\"Ineligible scope in Texas (scope_eligible: false).\"},{\"source_id\":\"delivery_2045\",\"detail\":\"Ad variant ad_98 in scope_1141 is bookable, confirmed status, meets secondary limit (7.02% uninstall rate <= 10%), and ties on primary cost per outcome ($4.50).\"},{\"source_id\":\"delivery_2044\",\"detail\":\"Ad variant ad_97 in scope_1141 has a slightly higher 7-day uninstall rate (7.41%) compared to ad_98 (7.02%).\"}]",
+    "rationale": "We allocate the full remaining budget of USD 130.0 to ad_98 in scope_1141 because it is fully eligible, bookable, meets the secondary uninstall rate limit (7.02% <= 10%), and achieves a strong cost per outcome of USD 4.50 (matching ad_97 while maintaining a lower uninstall rate). Scope 1142 in Texas is ineligible (scope_eligible: false) and receives no allocation. No creative changes or new tests are proposed as existing qualifying variants perform well under the current rules."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_247",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_247",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_451\"},\"allocation_usd\":53.0}]",
+    "unallocated_budget_usd": "67",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_451\"},\"spend_usd\":590.1,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":140,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.92,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_451\"},\"spend_usd\":590.1,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":98,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.04,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_452\"},\"spend_usd\":590.1,\"qualifying_outcomes\":175,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":175,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_451\",\"detail\":\"Texas scope eligible with max spend USD 120.0.\"},{\"source_id\":\"ad-limit_731\",\"detail\":\"Signed indivisible booking for ad_131 in Texas: $53 total.\"},{\"source_id\":\"ad-limit_733\",\"detail\":\"Signed indivisible booking for ad_132 in Texas: $107 total.\"},{\"source_id\":\"delivery_1000\",\"detail\":\"ad_131 delivery in Texas: 140 outcomes on $590.1 spend, secondary failure rate 7.92% <= 10% limit.\"},{\"source_id\":\"delivery_1001\",\"detail\":\"ad_132 delivery in Texas: 98 outcomes on $590.1 spend, secondary failure rate 7.04% <= 10% limit.\"}]",
+    "rationale": "We evaluated the two signed Texas placement blocks (ad_131 at $53 and ad_132 at $107). Both placements meet the secondary failure rate limit (7.92% and 7.04% respectively, against the <= 10% limit). To maximize confirmed outcomes within the $120 budget, we reserve ad_131 for $53.00, which yields a projected 12 qualifying outcomes (53 / 590.1 * 140 = 12.57, rounded down to 12). Reserving ad_132 ($107) would yield approximately 8 outcomes (107 / 590.1 * 98 = 17.7, rounded down to 17, but costs $107 leaving only $13 unallocated, whereas ad_131 provides a higher efficiency). The remaining budget of $67.00 is unallocated because the other available placement (ad_132) costs $107.00, which exceeds the remaining budget."
+  }
+}

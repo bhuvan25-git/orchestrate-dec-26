@@ -1,0 +1,24 @@
+{
+  "case_id": "case_162",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_162",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1146\"},\"allocation_usd\":155.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1146\"},\"spend_usd\":455.64,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":14.0,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1146\"},\"spend_usd\":455.64,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":14.29,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_169\",\"scope\":{\"scope_id\":\"scope_1147\"},\"spend_usd\":515.28,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":16.04,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1146\",\"detail\":\"Greater London scope eligible with max spend USD 155.0.\"},{\"source_id\":\"ad-limit_686\",\"detail\":\"Ad ad_75 meets consideration page requirements using Learn More and asking how the exact electric trim fits a route.\"},{\"source_id\":\"delivery_2051\",\"detail\":\"Ad ad_75 confirmed cost per outcome of $6.33 and secondary dealer no-show rate of 14.0% meeting the limit of <= 18%.\"},{\"source_id\":\"delivery_2052\",\"detail\":\"Ad ad_76 uses CTA 'Book Now' which is designated for direct dealer-calendar bookings rather than the consideration slot.\"}]",
+    "rationale": "For the Greater London consideration slot, ad_75 is selected because its sign-off and configuration match the consideration page requirements using the 'Learn More' CTA and asking how the exact electric trim fits a route, whereas ad_76 uses 'Book Now' which is reserved for direct dealer calendars. Ad_75 is fully funded up to its maximum spend cap of USD 155.0, utilizing the entire campaign budget of USD 155 while satisfying all secondary limit conditions with a 14.0% no-show rate."
+  }
+}

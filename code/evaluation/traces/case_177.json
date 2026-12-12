@@ -1,0 +1,24 @@
+{
+  "case_id": "case_177",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_177",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_408\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_408\"},\"spend_usd\":119.68,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"net_value\",\"value\":452.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.06,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_408\"},\"spend_usd\":119.68,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"net_value\",\"value\":218.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.68,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_408\",\"detail\":\"Scope 408 is eligible with max spend USD 125.0.\"},{\"source_id\":\"delivery_935\",\"detail\":\"Ad variant ad_50 is bookable with net value USD 452.32, 22 qualifying outcomes, and late gift delivery rate 6.06% <= 8%.\"},{\"source_id\":\"delivery_936\",\"detail\":\"Ad variant ad_51 has an ad limit cap of USD 62.0.\"}]",
+    "rationale": "Yes, we can commit the full remaining budget of $125 today. Ad variant ad_50 on scope_408 is fully eligible, bookable, exceeds the 11-outcome requirement with 22 confirmed outcomes, and satisfies the secondary delivery rate limit (6.06% <= 8%) while delivering USD 452.32 in net value. Ad_51 is constrained by an ad limit cap of $62.0, so the entire $125 budget is allocated to ad_50."
+  }
+}

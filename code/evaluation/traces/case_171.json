@@ -1,0 +1,24 @@
+{
+  "case_id": "case_171",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_171",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1151\"},\"allocation_usd\":145.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1151\"},\"spend_usd\":546.98,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1151\"},\"spend_usd\":546.98,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_70\",\"scope\":{\"scope_id\":\"scope_1152\"},\"spend_usd\":649.53,\"qualifying_outcomes\":161,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.79,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_68\",\"recommendation_type\":\"edit\",\"description\":\"Adjust the video timeline in 'media/red-bull/festive-plans-2-4732549503647523.mp4' (used by ad_68) so that weekend retailer availability information appears before the festive montage, satisfying placement approval requirements.\",\"reference\":\"media/red-bull/festive-plans-2-4732549503647523.mp4 (00:00-00:05)\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1151\",\"detail\":\"Greater London scope is eligible with a max spend of USD 145.0.\"},{\"source_id\":\"scope_1152\",\"detail\":\"West Midlands scope is ineligible (eligible=0).\"},{\"source_id\":\"delivery_2059\",\"detail\":\"ad_68 on scope_1151 is bookable, confirmed cost per outcome at USD 4.6, stock-related cancellation rate at 6.0% (meeting limit <= 8%).\"},{\"source_id\":\"delivery_2058\",\"detail\":\"ad_67 on scope_1151 is bookable, confirmed cost per outcome at USD 4.6, stock-related cancellation rate at 5.0%.\"}]",
+    "rationale": "Under the eligible Greater London scope (scope_1151), ad_68 qualifies with a cost per outcome of USD 4.60 and meets the secondary limit (6.0% cancellation rate <= 8%). Ad_68 should be kept visible and funded up to the max spend of USD 145.0. To meet placement approval requirements, retailer availability must appear before the festive montage in the video. West Midlands (scope_1152) is ineligible."
+  }
+}

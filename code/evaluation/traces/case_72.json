@@ -1,0 +1,24 @@
+{
+  "case_id": "case_72",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_72",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"allocation_usd\":120.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"spend_usd\":768.74,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1097\"},\"spend_usd\":768.74,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":6.9,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1098\"},\"spend_usd\":905.38,\"qualifying_outcomes\":217,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1981\",\"detail\":\"Ad variant ad_85 in scope_1097 achieved a confirmed cost per first paid delivered eligible app order of $5.23 with a delivery failure rate of 6.25% (meeting the <=10% limit).\"},{\"source_id\":\"scope_1097\",\"detail\":\"Eligible scope in Hyderabad with max spend USD 120.0.\"},{\"source_id\":\"ad_91\",\"detail\":\"Peer ad from Meesho (media/meesho/first-order-offer-953573607005202.jpg) highlighting first-order discount and free delivery/COD benefits.\"}]",
+    "rationale": "For first paid delivered eligible app orders, client spend makes sense on ad variant ad_85 within scope_1097 (Hyderabad), which achieved the best confirmed cost per outcome of $5.23 while successfully meeting the secondary delivery failure rate limit (6.25% vs 10% max). The full remaining campaign budget of USD 120 is allocated to ad_85 up to its effective max spend. Regarding Meesho, we cannot use Meesho's engagement target or platform metrics directly for Flipkart's specific conversion funnel, but peer ad ad_91 inspires highlighting clear new-user perks like free delivery and cash-on-delivery explicitly in creative copy."
+  }
+}

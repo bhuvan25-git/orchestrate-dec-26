@@ -1,0 +1,24 @@
+{
+  "case_id": "case_49",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_49",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_666\"},\"allocation_usd\":150.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_666\"},\"spend_usd\":382.88,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.59,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_667\"},\"spend_usd\":382.88,\"qualifying_outcomes\":32,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.96,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_668\"},\"spend_usd\":382.88,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":6.76,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_669\"},\"spend_usd\":382.88,\"qualifying_outcomes\":56,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.84,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_666\",\"detail\":\"Parbhani mobile scope is eligible with max spend USD 150.0 and bookable placement delivery_1335 using ad_72.\"},{\"source_id\":\"scope_668\",\"detail\":\"Nashik mobile scope is eligible with bookable placement delivery_1337 using ad_71.\"},{\"source_id\":\"delivery_1335\",\"detail\":\"Ad_72 in Parbhani achieved cost_per_outcome of USD 5.98 with 64 verified outcomes and an invalid campaign code rate of 7.59% (meeting limit <= 10%).\"},{\"source_id\":\"delivery_1337\",\"detail\":\"Ad_71 in Nashik achieved cost_per_outcome of USD 8.70 with 44 verified outcomes and an invalid campaign code rate of 6.76% (meeting limit <= 10%).\"}]",
+    "rationale": "We allocate the entire USD 150 budget to scope_666 (Parbhani mobile, ad_72), which delivers the most efficient qualified cost per outcome at USD 5.98 (64 verified purchases) while comfortably meeting the invalid campaign code rate limit of 7.59% (<=10%). Scope_668 in Nashik has a higher cost per outcome of USD 8.70. Region breakdown matters because regional targeting and device context (mobile vs desktop where desktop scopes are ineligible) directly impact visit conversion and verification efficiency."
+  }
+}

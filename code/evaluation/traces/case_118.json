@@ -1,0 +1,24 @@
+{
+  "case_id": "case_118",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-04",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_118",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "155",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_376\"},\"spend_usd\":103.95,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":6.19,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_376\"},\"spend_usd\":103.95,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.39,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":5.49,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_376\",\"detail\":\"Scope 376 has max_spend_usd set to null, but placements within have effective_max_spend_usd equal to 0.0.\"},{\"source_id\":\"delivery_885\",\"detail\":\"Ad variant ad_37 has primary status pending (qualifying outcomes null) and is not bookable (effective_max_spend_usd is 0.0).\"},{\"source_id\":\"delivery_886\",\"detail\":\"Ad variant ad_38 has 10 confirmed qualifying outcomes and meets secondary limits, but effective_max_spend_usd is 0.0 due to ad-limit_81/scope settings.\"}]",
+    "rationale": "We cannot commit the remaining $155 today because all eligible placements (`ad_37` and `ad_38`) have an `effective_max_spend_usd` of 0.0 (`is_bookable` is false), meaning no further budget can be allocated to them under current ad limits and scope constraints. Therefore, the entire $155 remains unallocated."
+  }
+}

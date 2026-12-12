@@ -1,0 +1,24 @@
+{
+  "case_id": "case_253",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_253",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_453\"},\"allocation_usd\":145.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_453\"},\"spend_usd\":104.45,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_453\"},\"spend_usd\":104.45,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.41,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_453\",\"detail\":\"Scope 453 max spend is USD 145.0.\"},{\"source_id\":\"delivery_1003\",\"detail\":\"Ad 67 achieved 22 confirmed outcomes (exceeding the 11-outcome requirement) with a cost per outcome of USD 4.75 and a stock-related cancellation rate of 6.25% (meeting the <=8% limit).\"},{\"source_id\":\"delivery_1004\",\"detail\":\"Ad 68 has an effective max spend cap of USD 72.0 and a higher cost per outcome of USD 8.03.\"}]",
+    "rationale": "Yes, we can commit the full remaining budget of $145 today. Ad 67 (`delivery_1003`) qualifies with 22 confirmed outcomes (surpassing the required 11 outcomes), a strong cost per outcome of $4.75, and a compliant stock-related cancellation rate of 6.25% (meeting the <=8% limit). We allocate the full $145.00 budget to Ad 67 up to Scope 453's max spend limit, leaving $0 unallocated."
+  }
+}

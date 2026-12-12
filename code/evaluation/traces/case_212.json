@@ -1,0 +1,24 @@
+{
+  "case_id": "case_212",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_212",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_772\"},\"allocation_usd\":77.0},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_773\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "43",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_772\"},\"spend_usd\":1233.76,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"net_value\",\"value\":3386.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_772\"},\"spend_usd\":1233.76,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"value\":6158.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_773\"},\"spend_usd\":1310.87,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"net_value\",\"value\":1923.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":4.55,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_772\",\"detail\":\"New York scope with max spend USD 77.0.\"},{\"source_id\":\"scope_773\",\"detail\":\"Massachusetts scope with max spend USD 35.0.\"},{\"source_id\":\"delivery_1497\",\"detail\":\"Ad ad_123 in New York generated confirmed net value of USD 6,158.24 and return rate 6.25% (meeting <8% limit).\"},{\"source_id\":\"delivery_1496\",\"detail\":\"Ad ad_124 in New York generated confirmed net value of USD 3,386.24 and return rate 5.56%.\"},{\"source_id\":\"delivery_1498\",\"detail\":\"Ad ad_124 in Massachusetts generated confirmed net value of USD 1,923.13 and return rate 4.55%.\"}]",
+    "rationale": "Ad variant ad_123 generated the highest net value ($6,158.24) in New York (scope_772) while meeting the return rate limit (6.25% < 8%), and is funded up to its maximum cap of $77.0. In Massachusetts (scope_773), ad_124 is the only bookable placement and is funded up to its maximum cap of $35.0. This accounts for $112.0 in total allocations against the $155.0 budget, leaving $43.0 unallocated due to strict placement max spend caps."
+  }
+}

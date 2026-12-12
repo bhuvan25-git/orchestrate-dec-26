@@ -1,0 +1,24 @@
+{
+  "case_id": "case_277",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_277",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1207\"},\"allocation_usd\":130.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1207\"},\"spend_usd\":432.9,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":10.53,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1207\"},\"spend_usd\":432.9,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":9.38,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1208\"},\"spend_usd\":509.94,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":9.17,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1206\"},\"spend_usd\":408.84,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1207\",\"detail\":\"Eligible scope in the Northeast on Facebook mobile iOS with max spend USD 130.0.\"},{\"source_id\":\"delivery_2136\",\"detail\":\"Ad variant ad_139 in scope_1207 achieved a confirmed cost per outcome of USD 4.51 and 10.53% workflow verification failure rate (meeting limit <= 12%).\"},{\"source_id\":\"delivery_2137\",\"detail\":\"Ad variant ad_140 in scope_1207 achieved a confirmed cost per outcome of USD 6.01 and 9.38% verification failure rate.\"},{\"source_id\":\"delivery_2139\",\"detail\":\"Reference extract delivery_2139 (past campaign report on scope_1206) showed outbound clicks and high engagement but outcomes were unavailable at that date, though delivery_2136/2137 provide current actionable benchmarks.\"}]",
+    "rationale": "Reference extract delivery_2139 provides historical engagement context from a past delivery, but current active performance in scope_1207 gives reliable benchmarks. Within eligible scope_1207, ad variant ad_139 outperforms ad_140 with a lower cost per confirmed outcome (USD 4.51 vs. USD 6.01) while successfully meeting the secondary limit of <= 12% failure rate (10.53%). Accordingly, the remaining campaign budget of USD 130 is fully allocated to ad_139 up to its effective max spend cap."
+  }
+}

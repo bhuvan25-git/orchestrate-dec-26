@@ -1,0 +1,24 @@
+{
+  "case_id": "case_233",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_233",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_301\"},\"allocation_usd\":96.0},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_302\"},\"allocation_usd\":75.0}]",
+    "unallocated_budget_usd": "44",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_301\"},\"spend_usd\":93.0,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.55,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_302\"},\"spend_usd\":93.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.84,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_301\"},\"spend_usd\":93.0,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":13.11,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"4-line requirement (existing)\",\"flexible/fewer lines test\"],\"varied\":\"household line eligibility requirement (switching from strictly 4 lines to allowing fewer than 4 eligible phones)\",\"held_fixed\":\"creative assets (ad_28 / ad_29), target geos (Dallas–Fort Worth), platform, and channel\",\"decision_rule\":\"Switch to the flexible-line offer if cost per qualified household is lower and the transfer failure rate remains at or below the 10% limit.\",\"estimated_cost_usd\":44.0,\"available_for_test_usd\":44.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_301\",\"detail\":\"Dallas–Fort Worth scope max spend is $114.0.\"},{\"source_id\":\"scope_302\",\"detail\":\"Houston scope max spend is $75.0.\"},{\"source_id\":\"ad-limit_31\",\"detail\":\"Dallas–Fort Worth ad_28 signed placement clearance effective max spend is $96.0.\"},{\"source_id\":\"delivery_771\",\"detail\":\"Dallas–Fort Worth ad_28 confirmed qualifying outcomes, primary cost $3.58, and secondary failure rate 7.55% (meeting <10% limit).\"},{\"source_id\":\"delivery_772\",\"detail\":\"Houston ad_29 confirmed qualifying outcomes, primary cost $4.43, and secondary failure rate 7.84% (meeting <10% limit).\"},{\"source_id\":\"delivery_773\",\"detail\":\"Dallas–Fort Worth ad_29 exceeded secondary transfer failure rate limit (13.11% > 10%), making it not bookable (`is_bookable: false`).\"}]",
+    "rationale": "We funded the approved rollout placements in Dallas–Fort Worth (ad_28 up to its $96 cap per ad-limit_31) and Houston (ad_29 up to its $75 scope cap per scope_302), totaling $171 in allocations. Dallas–Fort Worth ad_29 was excluded because its number transfer failure rate of 13.11% exceeded the 10% limit (`is_bookable: false`). The remaining $44 balance in Dallas–Fort Worth exactly meets the $32 minimum per arm for a test slot, allowing us to propose a test evaluating households with fewer than 4 eligible phones by the 2026-03-15 decision deadline."
+  }
+}

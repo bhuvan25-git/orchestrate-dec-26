@@ -1,0 +1,24 @@
+{
+  "case_id": "case_107",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_107",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"allocation_usd\":160.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_160\"},\"spend_usd\":582.48,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":8.7,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"spend_usd\":349.44,\"qualifying_outcomes\":40,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"spend_usd\":233.04,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":1.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":9.52,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_161\"},\"spend_usd\":312.72,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":8.6,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_107\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Caption prefix added to ad variant ad_156 (‘See what happens to your group chats when you switch to the Fold8.’) compared to incumbent ad_41.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market (California scope_160), channel, and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"finding\":\"Arm 01 (incumbent ad_41, delivery_573) achieved 80 outcomes at a confirmed cost per outcome of $7.28 with an eligible return rate of 8.7% (meeting the <=10% limit). Arm 02 (treatment ad_156 across delivery_574 and delivery_575) achieved 40 and 128 outcomes with costs per outcome of $8.74 and $1.82 respectively, and return rates of 8.0% and 9.52% (both meeting the <=10% limit).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_160\",\"detail\":\"California scope eligible for booking with max spend of USD 160.0.\"},{\"source_id\":\"ab-test_107\",\"detail\":\"A/B test comparing incumbent ad_41 and treatment ad_156 in California.\"},{\"source_id\":\"delivery_575\",\"detail\":\"Ad variant ad_156 achieved 128 outcomes at $1.82 cost per outcome with an 9.52% return rate meeting the secondary limit.\"}]",
+    "rationale": "Ad variant ad_156 earns the next California booking in scope_160, receiving the full $160 remaining campaign budget as it is eligible, bookable, and demonstrated superior performance ($1.82 cost per outcome in delivery_575) while comfortably meeting the return rate secondary limit (9.52% <= 10%). The strong gain from the group-chat caption modification (tested under ab-test_107) can be carried forward as the primary winning creative strategy. Texas (scope_161) is ineligible (eligible=0) and thus excluded from allocations. All paid and fulfilled switcher orders counted successfully passed the 7-day return window audit."
+  }
+}

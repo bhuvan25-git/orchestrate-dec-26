@@ -1,0 +1,24 @@
+{
+  "case_id": "case_287",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_287",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1216\"},\"allocation_usd\":150.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1216\"},\"spend_usd\":331.12,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.5,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1217\"},\"spend_usd\":331.12,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1218\"},\"spend_usd\":390.04,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.5,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1215\"},\"spend_usd\":312.76,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1216\",\"detail\":\"Scope 1216 (Parbhani, Facebook feed, iOS, mobile) is scope_eligible = true with max_spend_usd = 150.0.\"},{\"source_id\":\"delivery_2148\",\"detail\":\"Delivery 2148 for ad_72 in scope_1216 is bookable (is_bookable = true), confirmed primary metric cost_per_outcome of 5.52 USD, and meets secondary limit (invalid_campaign_code_rate 7.5% <= 10%).\"},{\"source_id\":\"delivery_2151\",\"detail\":\"Delivery 2151 referenced in the request represents an ineligible past campaign delivery report (scope_eligible = false) with unavailable outcomes, so it does not provide a valid operational benchmark or spend placement for current eligible in-store purchases.\"}]",
+    "rationale": "The past campaign delivery report referenced (delivery_2151) is from an ineligible scope (scope_1215, scope_eligible = false) with unavailable primary and secondary metrics, meaning it does not provide a usable live performance benchmark for current eligible in-store purchases. For the current active and eligible scopes, scope_1216 (Parbhani) features bookable placement `delivery_2148` (`ad_72`) with a confirmed cost per outcome of $5.52 and a valid invalid campaign code rate of 7.5% (meeting the <=10% limit). Scope_1217 (Nashik) has an eligible bookable placement (`delivery_2149`, `ad_71`) with a higher cost per outcome of $7.53. Therefore, the entire available budget of $150.00 is allocated to the most cost-effective eligible placement in scope_1216 up to its effective max spend of $150.00."
+  }
+}

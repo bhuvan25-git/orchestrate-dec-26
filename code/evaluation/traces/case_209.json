@@ -1,0 +1,24 @@
+{
+  "case_id": "case_209",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_209",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_425\"},\"allocation_usd\":130.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_425\"},\"spend_usd\":425.46,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"unit\":\"percent\",\"value\":77.5,\"status\":\"confirmed\",\"limit\":80.0,\"operator\":\">=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_425\"},\"spend_usd\":425.46,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"unit\":\"percent\",\"value\":82.5,\"status\":\"confirmed\",\"limit\":80.0,\"operator\":\">=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_426\"},\"spend_usd\":425.46,\"qualifying_outcomes\":180,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":80.0,\"operator\":\">=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_425\",\"detail\":\"Northeast US scope is eligible with a max spend of $130.00.\"},{\"source_id\":\"scope_426\",\"detail\":\"Singapore scope is ineligible for allocation.\"},{\"source_id\":\"delivery_961\",\"detail\":\"Ad ad_54 in scope_425 achieved 77.5% target company share, failing the >= 80% secondary metric limit (is_bookable: false).\"},{\"source_id\":\"delivery_962\",\"detail\":\"Ad ad_55 in scope_425 achieved 82.5% target company share, passing the >= 80% secondary metric limit (is_bookable: true) with a cost per outcome of $3.73.\"}]",
+    "rationale": "Ad ad_55 is the only bookable ad in the eligible Northeast scope (scope_425) that successfully meets the audited secondary metric limit of at least 80% target company share (achieving 82.5%), whereas ad_54 failed at 77.5%. Accordingly, the full remaining campaign budget of $130.00 has been allocated to ad_55 up to its effective max spend."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_149",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_149",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_393\"},\"allocation_usd\":120.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_393\"},\"spend_usd\":110.51,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.28,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_393\"},\"spend_usd\":110.51,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_393\",\"detail\":\"Scope 393 max spend is USD 120.0.\"},{\"source_id\":\"delivery_912\",\"detail\":\"Ad ad_131 has confirmed primary metric cost_per_outcome of 5.82 USD and meets secondary limit (7.28% failure rate <= 10%) with 19 confirmed outcomes (exceeding the requirement of 8).\"},{\"source_id\":\"delivery_913\",\"detail\":\"Ad ad_132 has a higher cost_per_outcome (11.05 USD) and an ad limit capping spend at 60.00 USD.\"}]",
+    "rationale": "Yes, we can commit the full $120 today to ad ad_131 in scope_393. Ad ad_131 is fully eligible, bookable, meets the secondary failure rate limit (7.28% <= 10%), has achieved 19 confirmed outcomes (exceeding the requirement of at least 8 confirmed outcomes), and delivers a superior cost per outcome ($5.82) compared to ad ad_132 ($11.05). Allocating the entire $120 budget up to its effective max spend leaves $0 unallocated."
+  }
+}

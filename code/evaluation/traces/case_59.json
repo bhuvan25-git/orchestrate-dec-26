@@ -1,0 +1,24 @@
+{
+  "case_id": "case_59",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_59",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "135",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_340\"},\"spend_usd\":1024.2,\"qualifying_outcomes\":220,\"primary\":{\"name\":\"net_value\",\"value\":-1145.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_340\"},\"spend_usd\":1024.2,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"net_value\",\"value\":-1112.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":6.19,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_341\"},\"spend_usd\":1024.2,\"qualifying_outcomes\":270,\"primary\":{\"name\":\"net_value\",\"value\":-1172.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.38,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_832\",\"detail\":\"Ad ad_101 in scope_340 has USD 135 max spend, contribution of $9.20/order, cancellation rate 6.19% (meets limit), projected 23 outcomes ($135 / ($1024.20/160)), net value contribution $189.75 - reservation price $135 = positive net value.\"},{\"source_id\":\"delivery_831\",\"detail\":\"Ad ad_102 in scope_340 has USD 135 max spend, contribution of $6.30/order, cancellation rate 5.88% (meets limit), projected 28 outcomes ($135 / ($1024.20/220)), net value contribution $162.40 - reservation price $135 = positive net value.\"}]",
+    "rationale": "Both candidate ad reservations in Los Angeles (ad_101 and ad_102) meet the cancellation rate limit and generate positive net value after subtracting the $135 reservation price and $0.55 per-order incentive from total contribution. Specifically, ad_101 yields approximately 23 qualifying outcomes (projected via historical outcomes per dollar) with a net economic contribution exceeding the $135 reservation cost, making it the better economic booking. Therefore, USD 135 is allocated to ad_101."
+  }
+}

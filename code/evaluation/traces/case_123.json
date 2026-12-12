@@ -1,0 +1,24 @@
+{
+  "case_id": "case_123",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_123",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_176\",\"scope\":{\"scope_id\":\"scope_217\"},\"allocation_usd\":135.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_217\"},\"spend_usd\":606.06,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":6.6,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_176\",\"scope\":{\"scope_id\":\"scope_217\"},\"spend_usd\":606.06,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":7.5,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_218\"},\"spend_usd\":515.16,\"qualifying_outcomes\":192,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":6.93,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_123\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening copy line (‘Picking up one tiramisu tea? Check which drinks your shop has available.’ added in Arm B) and CTA label (changed from no label to ‘Learn More’ in Arm B).\",\"held_fixed\":\"Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend ($606.06 each).\",\"finding\":\"Arm B (ad_176) achieved 162 qualifying fulfilled paid orders at a cost per outcome of $3.74 and a paid pickup cancellation rate of 7.5% (meeting the <=8% limit), outperforming Arm A (ad_102) which yielded 78 qualifying outcomes at a cost of $7.77 and a cancellation rate of 6.6%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_217\",\"detail\":\"Los Angeles scope eligible for budget allocation with max spend USD 135.\"},{\"source_id\":\"delivery_661\",\"detail\":\"Ad variant ad_176 delivered 162 qualifying outcomes at $3.74 cost per outcome with a confirmed secondary metric of 7.5% cancellation rate (meeting limit <=8%).\"},{\"source_id\":\"delivery_660\",\"detail\":\"Ad variant ad_102 (control) delivered 78 qualifying outcomes at $7.77 cost per outcome with a 6.6% cancellation rate.\"},{\"source_id\":\"ab-test_123\",\"detail\":\"Completed A/B test confirming the creative edits in Arm B (ad_176) significantly improved outcome efficiency.\"}]",
+    "rationale": "The account team can claim that adding the specific inventory inquiry opening line and 'Learn More' CTA label significantly improved fulfilled paid tiramisu tea orders, driving 162 orders at $3.74 per outcome in Los Angeles (ad_176) compared to 78 orders at $7.77 for the control (ad_102). We can repeat this winning creative (`ad_176`) in eligible scope `scope_217`, allocating the full remaining budget of USD 135.0 to it. Orange County (`scope_218`) is ineligible (`eligible: 0`), so no budget is allocated there."
+  }
+}

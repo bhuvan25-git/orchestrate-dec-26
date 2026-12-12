@@ -1,0 +1,24 @@
+{
+  "case_id": "case_232",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_232",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_440\"},\"allocation_usd\":67.0}]",
+    "unallocated_budget_usd": "68",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_440\"},\"spend_usd\":404.64,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_440\"},\"spend_usd\":480.52,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.94,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_441\"},\"spend_usd\":202.32,\"qualifying_outcomes\":8,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":25.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":4.35,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_440\",\"detail\":\"Los Angeles Google Display scope is eligible with a max spend of USD 135.\"},{\"source_id\":\"delivery_984\",\"detail\":\"Ad ad_101 in scope_440 is bookable with a confirmed cost per outcome of USD 10.01 and effective max spend of USD 67.0.\"},{\"source_id\":\"delivery_983\",\"detail\":\"Ad ad_102 in scope_440 has a pending outcome count (null settled outcome count of zero fulfilled paid orders) and is not bookable.\"}]",
+    "rationale": "Ad ad_101 in scope_440 is bookable with a confirmed cost per outcome of USD 10.01 and an effective max spend of USD 67.0, so we allocate USD 67.0 to it. Ad ad_102 has a settled count of zero fulfilled paid orders (pending outcome count) and is not bookable, fulfilling the condition to recommend a follow-up creative test for ad_102 if its current cohort has a settled count of zero. The remaining USD 68.0 of the USD 135 budget is unallocated because no other placements qualify."
+  }
+}

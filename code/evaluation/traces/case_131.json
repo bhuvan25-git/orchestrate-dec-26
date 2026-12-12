@@ -1,0 +1,24 @@
+{
+  "case_id": "case_131",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_131",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"spend_usd\":815.2,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":200,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":2.7,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1125\"},\"spend_usd\":815.2,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":160,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":4.0,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1126\"},\"spend_usd\":960.2,\"qualifying_outcomes\":300,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":300,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.33,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"action\":\"modify\",\"recommendation\":\"Incorporate a clear, high-contrast savings callout badge or prominent discount tag inspired by Best Buy's peer ad (`ad_10`), highlighting the exact monetary savings or price drop to drive higher conversion rates.\",\"reference\":\"Inspired by Best Buy ad `ad_10` (media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg) which features a prominent yellow price tag with clear savings text ('Save $250').\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1125\",\"detail\":\"Twin Cities scope is eligible and has an effective max spend of USD 125.0.\"},{\"source_id\":\"scope_1126\",\"detail\":\"Chicago scope is marked eligible=0 and scope_eligible=false, making it ineligible for allocation.\"},{\"source_id\":\"delivery_2021\",\"detail\":\"Ad variant `ad_09` in Twin Cities achieved 200 net fulfilled featured Apple units with a late gift fulfillment rate of 2.7% (meeting the <= 6% limit).\"},{\"source_id\":\"delivery_2022\",\"detail\":\"Ad variant `ad_11` in Twin Cities achieved 160 net fulfilled featured Apple units with a late gift fulfillment rate of 4.0%.\"},{\"source_id\":\"ad_10\",\"detail\":\"Peer ad from Best Buy featuring holiday smartwatch discounting on a yellow price tag ('Save $250').\"}]",
+    "rationale": "We cannot use Best Buy (`ad_10`, a peer ad source) to set direct engagement performance targets for Target's campaigns since peer ads cannot be funded or used as formal baseline test benchmarks in our campaign delivery system. For net fulfilled featured Apple units, spend should be concentrated entirely on the best-performing qualifying placement in the eligible Twin Cities scope (`scope_1125`), which is ad variant `ad_09` (`delivery_2021`). `ad_09` generated 200 confirmed outcomes with a safe late gift fulfillment rate of 2.7% (well below the 6% limit), outperforming `ad_11`'s 160 outcomes. The full remaining budget of USD 125 is allocated to `ad_09` up to its effective max spend cap. A creative recommendation inspired by Best Buy's clear savings badge is proposed to further boost engagement."
+  }
+}

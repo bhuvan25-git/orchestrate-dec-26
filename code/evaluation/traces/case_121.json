@@ -1,0 +1,24 @@
+{
+  "case_id": "case_121",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_121",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_319\"},\"allocation_usd\":52},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_320\"},\"allocation_usd\":70}]",
+    "unallocated_budget_usd": "62",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_319\"},\"spend_usd\":92.0,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.55,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_320\"},\"spend_usd\":92.0,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":8.16,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_319\"},\"spend_usd\":92.0,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":13.11,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"Control (ad_92 copy)\",\"Early Size Cue Test (ad_173 / ad_218 / ad_219)\"],\"varied\":\"Ad copy and CTA emphasizing early size availability cues ('Check available Air Monarch IV sizes before ordering') to reduce return rates.\",\"held_fixed\":\"Platform, channel, device, target audience, and creative imagery (Air Monarch IV product shots).\",\"decision_rule\":\"Select the arm that achieves a lower cost per retained Air Monarch IV order while maintaining an eligible return rate <= 10.0%, with each arm funded at least $27 plus a $6 setup fee.\",\"estimated_cost_usd\":60.0,\"available_for_test_usd\":62.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_319\",\"detail\":\"California scope eligible with max spend USD 91.0.\"},{\"source_id\":\"scope_320\",\"detail\":\"New York scope eligible with max spend USD 70.0.\"},{\"source_id\":\"delivery_798\",\"detail\":\"Ad ad_92 in California (scope_319) is bookable with effective max spend USD 52.0, cost per outcome $3.54, and return rate 7.55% (meeting <=10% limit).\"},{\"source_id\":\"delivery_799\",\"detail\":\"Ad ad_93 in New York (scope_320) is bookable with effective max spend USD 70.0, cost per outcome $4.84, and return rate 8.16% (meeting <=10% limit).\"},{\"source_id\":\"delivery_800\",\"detail\":\"Ad ad_93 in California (scope_319) is not bookable because return rate 13.11% exceeds the 10% limit.\"},{\"source_id\":\"ad-limit_58\",\"detail\":\"Signed placement clearance for ad_92 in scope_319 caps spend at USD 52.0.\"}]",
+    "rationale": "Approved rollout placements in California (ad_92) and New York (ad_93) are funded up to their applicable effective caps: $52 for California (limited by ad-limit_58) and $70 for New York, totaling $122. Ad_93 in California is excluded because its return rate of 13.11% fails the secondary limit of <=10%. The remaining budget of $62 is fully allocated to assess a separate test slot in California comparing size-cue copy variants against the control, satisfying the minimum $27 per arm requirement plus setup fees within budget and decision deadline constraints."
+  }
+}
