@@ -162,7 +162,7 @@ def _call_gemini_with_retry(client: genai.Client, **kwargs):
             msg = str(e)
             if attempt == 5:
                 raise
-            if "429" in msg or "RESOURCE_EXHAUSTED" in msg or "503" in msg or "500" in msg:
+            if "429" in msg or "RESOURCE_EXHAUSTED" in msg or "503" in msg or "500" in msg or "timeout" in msg.lower() or "timed out" in msg.lower():
                 time.sleep(parse_retry_delay(msg, default=delay))
                 delay = min(delay * 2, 45.0)
             else:
@@ -188,7 +188,7 @@ def run_case(
 ) -> Dict[str, Any]:
     """Run the campaign agent on a single marketing request row and return the output CSV dict."""
     if client is None:
-        client = genai.Client(api_key=GEMINI_API_KEY)
+        client = genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=60000))
 
     case_id = row["case_id"]
     campaign_id = row["campaign_id"]

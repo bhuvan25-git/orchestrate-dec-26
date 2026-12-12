@@ -15,6 +15,7 @@ if str(CODE_DIR) not in sys.path:
     sys.path.insert(0, str(CODE_DIR))
 
 from google import genai
+from google.genai import types
 
 from agent import run_case
 from config import (
@@ -123,7 +124,7 @@ def main() -> None:
     todo = [r for r in requests if r["case_id"] not in existing_rows]
     print(f"Total requests: {len(requests)}, already done: {len(existing_rows)}, todo: {len(todo)}")
 
-    client = genai.Client(api_key=GEMINI_API_KEY)
+    client = genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=60000))
     results_map: Dict[str, Dict[str, str]] = dict(existing_rows)
 
     if todo:
