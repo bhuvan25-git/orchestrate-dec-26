@@ -1,0 +1,24 @@
+{
+  "case_id": "case_497",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_497",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "145",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_581\"},\"spend_usd\":680.48,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_581\"},\"spend_usd\":680.48,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_582\"},\"spend_usd\":850.56,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_581\",\"detail\":\"Northeast scope is eligible but currently has no bookable placements (is_bookable: false).\"},{\"source_id\":\"scope_582\",\"detail\":\"West Coast scope is not eligible (eligible: 0, scope_eligible: false).\"}]",
+    "rationale": "No placements qualify for budget allocation because all available placements in eligible scopes currently have `is_bookable: false` and `effective_max_spend_usd` of 0.0. Therefore, the entire $145 budget remains unallocated."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_472",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_472",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_949\"},\"allocation_usd\":62.0},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_950\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "28",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_949\"},\"spend_usd\":553.6,\"qualifying_outcomes\":136,\"primary\":{\"name\":\"net_value\",\"value\":2982.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_949\"},\"spend_usd\":553.6,\"qualifying_outcomes\":184,\"primary\":{\"name\":\"net_value\",\"value\":4230.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.45,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_950\"},\"spend_usd\":588.16,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"value\":2323.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.43,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_949\",\"detail\":\"Northeast scope allows up to USD 62.00 spend.\"},{\"source_id\":\"scope_950\",\"detail\":\"Midwest scope allows up to USD 35.00 spend.\"},{\"source_id\":\"delivery_1767\",\"detail\":\"Ad ad_51 in scope_949 generated confirmed net value of $4,230.40 with a late gift delivery rate of 5.45% (meeting the <=8% limit).\"},{\"source_id\":\"delivery_1768\",\"detail\":\"Ad ad_51 in scope_950 generated confirmed net value of $2,323.84 with a late gift delivery rate of 5.43% (meeting the <=8% limit).\"},{\"source_id\":\"ad-limit_369\",\"detail\":\"Max spend cap for ad_51 in scope_949 is USD 62.00.\"}]",
+    "rationale": "The performance deck and delivery results credit variant ad_51 (Country Home playset) with superior net contribution across eligible scopes. In scope_949 (Northeast), ad_51 generated $4,230.40 in net value, and in scope_950 (Midwest), it generated $2,323.84, both well within the secondary limit for late gift delivery (5.45% and 5.43% against an 8% limit). We allocate the maximum available spend for ad_51 in both approved scopes ($62.00 in scope_949 and $35.00 in scope_950), totaling $97.00. The remaining $28.00 of the $125.00 budget is unallocated because the qualifying placements have reached their respective maximum spend caps."
+  }
+}

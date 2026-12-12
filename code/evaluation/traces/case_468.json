@@ -1,0 +1,32 @@
+{
+  "case_id": "case_468",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": false,
+      "errors": [
+        "Total allocation 232.0 exceeds budget_usd 155.0.",
+        "unallocated_budget_usd (0.0) must equal budget_usd - sum(allocations) = -77.0."
+      ]
+    },
+    {
+      "turn": 1,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_468",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_947\"},\"allocation_usd\":155.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_947\"},\"spend_usd\":804.1,\"qualifying_outcomes\":253,\"primary\":{\"name\":\"net_value\",\"value\":9821.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":4.76,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_948\"},\"spend_usd\":804.1,\"qualifying_outcomes\":187,\"primary\":{\"name\":\"net_value\",\"value\":7049.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":4.35,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_947\",\"detail\":\"New York scope with max spend 155 USD.\"},{\"source_id\":\"ad-limit_365\",\"detail\":\"Ad limit for ad_123 in scope_947 allowing up to 155.0 USD.\"},{\"source_id\":\"delivery_1764\",\"detail\":\"ad_123 confirmed positive net value and return rate 4.76% <= 8.0% limit.\"}]",
+    "rationale": "We allocated the client's remaining campaign budget of USD 155.0 entirely to ad_123 in scope_947 (New York), which matches its effective max spend limit of USD 155.0 and fully utilizes the budget of USD 155.0 while satisfying all return rate and net contribution criteria."
+  }
+}

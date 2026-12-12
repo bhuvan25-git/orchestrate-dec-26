@@ -1,0 +1,24 @@
+{
+  "case_id": "case_484",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_484",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_957\"},\"allocation_usd\":140.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_957\"},\"spend_usd\":796.86,\"qualifying_outcomes\":153,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":2.67,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_958\"},\"spend_usd\":796.86,\"qualifying_outcomes\":81,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":2.38,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_959\"},\"spend_usd\":796.86,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":3.07,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_960\"},\"spend_usd\":796.86,\"qualifying_outcomes\":135,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":2.63,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_957\",\"detail\":\"Scope 957 (Designated area A, mobile iOS) is eligible and bookable with max spend USD 140.\"},{\"source_id\":\"delivery_1775\",\"detail\":\"Delivery 1775 for ad_63 in scope_957 achieved the most efficient cost per eligible attributed first app open at $5.21 with secondary limit met (2.67%).\"},{\"source_id\":\"scope_959\",\"detail\":\"Scope 959 (Designated area B, mobile Android) is eligible and bookable with ad_64, but has a higher cost per outcome of $7.38.\"}]",
+    "rationale": "Allocated the full $140 budget to scope_957 (ad_63) because it delivers the most efficient qualified cost per outcome at $5.21 while successfully meeting the secondary limit of <= 5% rejection rate (2.67%). Scope_959 was less efficient at $7.38 per outcome, and desktop scopes (958, 960) are ineligible. Breakdown by device/region matters to target mobile users in designated areas where attribution and first app opens are tracked effectively."
+  }
+}

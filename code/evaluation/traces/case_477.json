@@ -1,0 +1,32 @@
+{
+  "case_id": "case_477",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": false,
+      "errors": [
+        "Allocation 57.0 for ('ad_13', 'scope_568') exceeds effective_max_spend_usd 0.0.",
+        "Total allocation 57.0 in scope scope_568 exceeds scope max_spend_usd 0.0."
+      ]
+    },
+    {
+      "turn": 1,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_477",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "130",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_568\"},\"spend_usd\":1183.49,\"qualifying_outcomes\":253,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":253,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.89,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_568\"},\"spend_usd\":1183.49,\"qualifying_outcomes\":187,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":187,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_569\"},\"spend_usd\":1183.49,\"qualifying_outcomes\":308,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":308,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.82,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_568\",\"detail\":\"Seattle scope has scope_max_spend_usd equal to 0.0.\"},{\"source_id\":\"delivery_1178\",\"detail\":\"Ad ad_13 effective_max_spend_usd is 0.0 and is_bookable is false.\"},{\"source_id\":\"delivery_1179\",\"detail\":\"Ad ad_12 effective_max_spend_usd is 0.0 and is_bookable is false.\"}]",
+    "rationale": "Although ad_13 and ad_12 meet the uninstall rate threshold, their effective max spend and scope max spend are 0.0 and they are not bookable (`is_bookable` is false). Therefore, no budget can be allocated to any placement, leaving the entire USD 130 unallocated."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_492",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_492",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_967\"},\"allocation_usd\":77.0}]",
+    "unallocated_budget_usd": "78",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_966\"},\"spend_usd\":943.32,\"qualifying_outcomes\":276,\"primary\":{\"name\":\"net_value\",\"value\":10648.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":4.76,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_967\"},\"spend_usd\":943.32,\"qualifying_outcomes\":204,\"primary\":{\"name\":\"net_value\",\"value\":7624.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":4.35,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_966\",\"detail\":\"New York scope max spend USD 155.0\"},{\"source_id\":\"scope_967\",\"detail\":\"Massachusetts scope max spend USD 125.0\"},{\"source_id\":\"ad-limit_387\",\"detail\":\"Ad ad_123 in New York has max spend USD 0.0 due to local stock/contribution availability constraints.\"},{\"source_id\":\"ad-limit_389\",\"detail\":\"Ad ad_124 in Massachusetts has an approved local backup capacity max spend of USD 77.0.\"}]",
+    "rationale": "Out of the total budget of USD 155, ad_123 in New York (`scope_966`) is not bookable due to an updated operations approval setting its max spend to USD 0.0 on June 17, 2026. In Massachusetts (`scope_967`), ad_124 is bookable with an effective max spend cap of USD 77.0. Therefore, USD 77.0 is allocated to ad_124, leaving USD 78.0 unallocated."
+  }
+}

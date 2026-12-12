@@ -1,0 +1,24 @@
+{
+  "case_id": "case_471",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-16",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_471",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_153\",\"scope\":{\"scope_id\":\"scope_152\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_152\"},\"spend_usd\":981.6,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":8.74,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_153\",\"scope\":{\"scope_id\":\"scope_152\"},\"spend_usd\":981.6,\"qualifying_outcomes\":184,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":9.2,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_153\"},\"spend_usd\":834.4,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":9.32,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_471\",\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"varied\":\"Opening caption line added: Arm A (\\\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\\\") vs. Arm B (\\\"Check your iPhone model before choosing a Stack Leatherette color. Find the Stack Leatherette case for your phone model and pick the colour that suits you.\\\").\",\"held_fixed\":\"Audience eligibility, platform, placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\",\"finding\":\"Arm B (ad_153) achieved a lower cost per retained eligible case order of $5.33 compared to Arm A (ad_33) at $8.76, while maintaining a secondary eligible case return rate of 9.20% (passing the <=10% limit). Both arms generated 112 and 184 qualifying outcomes respectively.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_152\",\"detail\":\"Mumbai scope eligible with a max spend of USD 150.0.\"},{\"source_id\":\"delivery_562\",\"detail\":\"Ad variant ad_153 in Mumbai achieved cost_per_outcome of $5.33 and eligible_case_return_rate of 9.20% (meeting limit <=10%).\"},{\"source_id\":\"ab-test_471\",\"detail\":\"Completed A/B test demonstrating ad_153 outperforms ad_33.\"}]",
+    "rationale": "The team can apply the proposed creative edit in Mumbai before the next flight, as confirmed by the completed A/B test (ab-test_471) where variant ad_153 outperformed the control with a lower cost per outcome ($5.33 vs $8.76) while keeping the return rate at 9.20% (below the 10% limit). Accordingly, the full remaining budget of USD 150 is allocated to ad_153 in Mumbai (scope_152)."
+  }
+}

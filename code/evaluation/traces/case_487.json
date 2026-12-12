@@ -1,0 +1,24 @@
+{
+  "case_id": "case_487",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_487",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "120",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_576\"},\"spend_usd\":89.35,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.52,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_576\"},\"spend_usd\":89.35,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.88,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1190\",\"detail\":\"Ad ad_01 is bookable=false and effective_max_spend_usd is 0.0.\"},{\"source_id\":\"delivery_1191\",\"detail\":\"Ad ad_05 has effective_max_spend_usd equal to 0.0 (is_bookable=false) despite having 11 confirmed outcomes and meeting the limit.\"}]",
+    "rationale": "We cannot commit the remaining $120 today because all qualifying ad placements in scope_576 have an effective maximum spend of $0.00 (`is_bookable: false`), leaving no available booking capacity. Therefore, the entire $120 budget remains unallocated."
+  }
+}

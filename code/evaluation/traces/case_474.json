@@ -1,0 +1,24 @@
+{
+  "case_id": "case_474",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_474",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_231\"},\"allocation_usd\":155.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_231\"},\"spend_usd\":642.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"net_value\",\"value\":3725.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":6.61,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_231\"},\"spend_usd\":642.32,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"value\":6749.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":7.53,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_232\"},\"spend_usd\":546.0,\"qualifying_outcomes\":216,\"primary\":{\"name\":\"net_value\",\"value\":8526.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":7.23,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_474\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening line in ad copy (Arm A: 'Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal...', Arm B: 'Check availability for the Coastal Collection open earbuds first.\\nLooking for the open-ear option?...')\",\"held_fixed\":\"Audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend ($642.32).\",\"finding\":\"Arm B (ad_182) generated $6,749.68 net value across 176 qualifying outcomes with a 7.53% return rate (meeting the <=8.0% limit), outperforming Arm A (ad_123), which generated $3,725.68 net value across 104 qualifying outcomes with a 6.61% return rate (also meeting the limit).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_474\",\"detail\":\"Analyzed A/B test comparing control ad_123 (arm_01) and treatment ad_182 (arm_02) in New York (scope_231).\"},{\"source_id\":\"delivery_682\",\"detail\":\"Ad variant ad_182 in scope_231 delivered 176 qualifying outcomes, $6,749.68 net value, and 7.53% return rate (passing <=8% limit).\"},{\"source_id\":\"scope_231\",\"detail\":\"Eligible New York scope with max spend USD 155.0.\"}]",
+    "rationale": "Yes, the team can apply the winning creative edit (ad_182) in New York before the next flight. The A/B test results from June 13, 2026, show that Arm B (ad_182) successfully outperformed Arm A (ad_123) with $6,749.68 net value and 176 qualifying outcomes while maintaining a 7.53% return rate (below the 8% limit). Accordingly, the remaining campaign budget of USD 155 is fully allocated to ad_182 in scope_231 up to its effective max spend."
+  }
+}

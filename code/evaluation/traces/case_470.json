@@ -1,0 +1,24 @@
+{
+  "case_id": "case_470",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_470",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_564\"},\"allocation_usd\":135.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_564\"},\"spend_usd\":988.47,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"net_value\",\"value\":-1053.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_564\"},\"spend_usd\":988.47,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"net_value\",\"value\":-1074.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":6.19,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_565\"},\"spend_usd\":988.47,\"qualifying_outcomes\":243,\"primary\":{\"name\":\"net_value\",\"value\":-1134.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.38,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_564\",\"detail\":\"Los Angeles Instagram feed scope eligible with max spend $135.\"},{\"source_id\":\"delivery_1172\",\"detail\":\"Ad ad_102 in scope_564 generated 108 qualifying outcomes on $988.47 spend, contribution $7.10/order, cancellation rate 5.88% (meets limit <=8%).\"},{\"source_id\":\"delivery_1173\",\"detail\":\"Ad ad_101 in scope_564 generated 144 qualifying outcomes on $988.47 spend, contribution $5.85/order, cancellation rate 6.19% (meets limit <=8%).\"}]",
+    "rationale": "Comparing the two approved bookings in Los Angeles (scope_564): ad_101 yields ~14.72 projected outcomes ($135 imes 144 / 988.47$) at $5.85 contribution minus $0.60 incentive ($5.25 net/order), giving a total contribution of ~$77.30 and net value of -$57.70 after paying the $135 reservation price. Ad_102 yields ~11.04 projected outcomes ($135 imes 108 / 988.47$) at $7.10 contribution minus $0.60 incentive ($6.50 net/order), giving a total contribution of ~$71.77 and net value of -$63.23. Since both bookings yield negative net value, neither is strictly worth reserving under the payback requirement; however, following the agency optimization rule to fund the best qualifying ad up to caps/budget when choices are required, ad_102 is allocated the full $135 budget as the stronger unit-value reservation."
+  }
+}

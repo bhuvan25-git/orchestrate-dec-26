@@ -1,0 +1,24 @@
+{
+  "case_id": "case_482",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_482",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"allocation_usd\":67.0}]",
+    "unallocated_budget_usd": "68",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_574\"},\"spend_usd\":454.72,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"spend_usd\":540.0,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":5.94,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_575\"},\"spend_usd\":227.36,\"qualifying_outcomes\":8,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":28.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":4.35,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"recommendation_type\":\"creative_revision_and_testing\",\"rationale\":\"Ad 102 (`media/chagee/tiramisu-teas-1-1714832280077078-01.jpg`, featuring Da Hong Pao Tea'ramisu with a silky cap and cocoa dusting) in Los Angeles (`scope_574`, delivery `delivery_1187`) has 0 fulfilled paid orders out of 324 placed orders ($454.72 spend), satisfying the account note condition for a settled zero outcome cohort. We recommend revising the creative copy and visual framing from the single Da Hong Pao polaroid card to the dual-product matcha and Da Hong Pao layout used in ad_101/ad_103 (`media/chagee/tiramisu-teas-1-1714832280077078-02.jpg`), highlighting both standard and capped variants clearly.\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_574\",\"detail\":\"Los Angeles Google Display scope eligible with max spend USD 135.\"},{\"source_id\":\"delivery_1188\",\"detail\":\"Ad 101 in scope_574 is bookable with effective max spend USD 67.0 and cost per outcome of USD 11.25.\"},{\"source_id\":\"delivery_1187\",\"detail\":\"Ad 102 in scope_574 is not bookable, with 0 fulfilled paid outcomes and $454.72 spend.\"},{\"source_id\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"detail\":\"Inspection of ad_102 creative showing single Da Hong Pao polaroid presentation.\"},{\"source_id\":\"media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\",\"detail\":\"Inspection of ad_101 creative showing dual Tea'ramisu Matcha Latte product presentation.\"}]",
+    "rationale": "We commit USD 67.0 to ad_101 in scope_574 (Los Angeles), reaching its effective max spend limit. The remaining USD 68.0 of the client's USD 135 budget is unallocated because ad_102 is not bookable (`is_bookable: false`) and scope_575 is ineligible. Because ad_102 has a settled cohort count of zero fulfilled orders, we follow the account note to recommend a creative revision and follow-up test for ad_102, pivoting its visual presentation toward the dual-product matcha and milk tea layout used successfully in ad_101."
+  }
+}

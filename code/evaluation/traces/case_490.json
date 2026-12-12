@@ -1,0 +1,24 @@
+{
+  "case_id": "case_490",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_490",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "204",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_317\"},\"spend_usd\":104.0,\"qualifying_outcomes\":23,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":16.0,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_318\"},\"spend_usd\":104.0,\"qualifying_outcomes\":16,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.22,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_317\"},\"spend_usd\":104.0,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":20.69,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_317\"},\"recommendation_type\":\"copy_edit\",\"headline\":\"Clarify booking cue for ad_75\",\"suggested_copy\":\"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\",\"cta\":\"Book Now\",\"reference\":\"Ad ad_75 currently uses 'Learn More' and lacks a direct booking CTA compared to ad_76.\",\"rationale\":\"Ad_75 achieved a lower CPA ($4.52) in Greater London than ad_76 ($6.50 in West Midlands), but used a softer 'Learn More' CTA and 'Discover' creative. Ad_76 uses 'Book Now' and a clearer booking copy. Updating ad_75's CTA and copy to match the clearer booking cue of ad_76 while leveraging its strong engagement baseline is expected to improve booking conversion without triggering secondary limit violations.\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_75 (Original)\",\"ad_75_updated (Clearer booking cue / 'Book Now')\"],\"varied\":\"Call-to-action ('Learn More' vs 'Book Now') and booking cue in ad copy\",\"held_fixed\":\"Creative image (discover-kangoo studio visual), target audience (Greater London, mobile iOS), and daily budget pacing\",\"decision_rule\":\"Switch rollout in Greater London to the updated ad_75 variant if it achieves a lower cost per attended test drive while maintaining the dealer no-show rate at or below the 18% limit.\",\"estimated_cost_usd\":85.0,\"available_for_test_usd\":204.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_317\",\"detail\":\"Greater London scope eligible with max spend USD 103.0.\"},{\"source_id\":\"scope_318\",\"detail\":\"West Midlands scope eligible with max spend USD 78.0.\"},{\"source_id\":\"delivery_795\",\"detail\":\"Ad ad_75 in Greater London achieved USD 4.52 CPA and 16.0% no-show rate (meets limit).\"},{\"source_id\":\"delivery_796\",\"detail\":\"Ad ad_76 in West Midlands achieved USD 6.50 CPA and 15.22% no-show rate (meets limit).\"},{\"source_id\":\"delivery_797\",\"detail\":\"Ad ad_76 in Greater London achieved USD 3.47 CPA but 20.69% no-show rate (fails secondary limit > 18%).\"},{\"source_id\":\"ad-limit_55\",\"detail\":\"Signed placement clearance for ad_75 in Greater London caps spend at USD 85.0.\"},{\"source_id\":\"campaign_brief\",\"detail\":\"Total budget USD 810, testing allowance up to USD 420, decision deadline within 4 days of cutoff.\"}]",
+    "rationale": "No rollout allocations are made directly to existing active delivery placements because the request specifically asks to recommend an A/B test of a clearer booking cue and assess a separate test slot in Greater London using the balance ($204) after rollout allocations. The available budget of $204 fully supports a proposed A/B test slot in Greater London testing a clearer booking cue on ad_75 (estimated test cost $85 within the $420 testing allowance and meeting the $28 per arm minimum). Switching would be justified if the clearer booking cue lowers the cost per attended test drive while keeping the dealer no-show rate at or below 18%, supporting the decision deadline of April 26, 2026."
+  }
+}

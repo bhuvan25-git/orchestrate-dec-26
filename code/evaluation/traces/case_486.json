@@ -1,0 +1,24 @@
+{
+  "case_id": "case_486",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_486",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_165\",\"scope\":{\"scope_id\":\"scope_183\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_183\"},\"spend_usd\":614.18,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":3.66,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_165\",\"scope\":{\"scope_id\":\"scope_183\"},\"spend_usd\":614.18,\"qualifying_outcomes\":189,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":4.35,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_184\"},\"spend_usd\":522.06,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":3.45,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_486\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Added opening line to copy (“Eligible adults can open the fantasy app to see the Battle Royale format.”) and changed CTA from “Install Now” to “Learn More”.\",\"held_fixed\":\"Audience eligibility, platform and placement, delivery dates, media asset (`media/draftkings/battle-royale-app-1697032385453118.jpg`), offer, original body copy, and total arm spend ($614.18).\",\"finding\":\"Arm B (ad_165) achieved 189 qualifying outcomes at a cost per outcome of $3.25 and a secondary rejection rate of 4.35% (meeting the <=5% limit), outperforming Arm A (ad_63), which had 91 outcomes at $6.75 per outcome and a 3.66% rejection rate. Both met secondary limits.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_486\",\"detail\":\"Confirmed A/B test comparing ad_63 (Arm A) and ad_165 (Arm B) in scope_183.\"},{\"source_id\":\"delivery_609\",\"detail\":\"Performance for ad_165 in scope_183 showing $3.25 cost per outcome and successful secondary limit compliance (4.35% rejection rate <= 5%).\"},{\"source_id\":\"scope_183\",\"detail\":\"Eligible scope in designated area A with max spend USD 140.0.\"}]",
+    "rationale": "The account team can claim that adding the descriptive opening line and changing the CTA to 'Learn More' (ad_165) successfully improved eligible attributed first app opens, cutting cost per outcome from $6.75 down to $3.25 while maintaining a compliant install eligibility rejection rate of 4.35%. This edit can be repeated across eligible Facebook feed placements targeting adults exploring their first fantasy football app. Accordingly, the full remaining budget of $140 is allocated to ad_165 in scope_183 up to its effective max spend."
+  }
+}

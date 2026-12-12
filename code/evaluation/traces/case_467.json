@@ -1,0 +1,32 @@
+{
+  "case_id": "case_467",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-03",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": false,
+      "errors": [
+        "Total allocation 195.0 exceeds budget_usd 130.0.",
+        "unallocated_budget_usd (0.0) must equal budget_usd - sum(allocations) = -65.0."
+      ]
+    },
+    {
+      "turn": 1,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_467",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_945\"},\"allocation_usd\":130.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_945\"},\"spend_usd\":1320.44,\"qualifying_outcomes\":209,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_946\"},\"spend_usd\":1320.44,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.45,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_945\",\"detail\":\"Seattle scope eligible with max spend USD 130.0.\"},{\"source_id\":\"delivery_1762\",\"detail\":\"Seattle placement ad_13 is bookable, meets secondary limit (7.41% <= 10%), and effective max spend is USD 130.0.\"},{\"source_id\":\"ad-limit_361\",\"detail\":\"Seattle ad_13 limit of USD 130.0 based on updated operations approval.\"}]",
+    "rationale": "The Seattle placement (ad_13 in scope_945) is bookable, meets the secondary limit requirement (7.41% <= 10%), and has an effective max spend of USD 130.0, which matches the total campaign budget of USD 130.0. Therefore, the entire USD 130.0 budget is allocated to ad_13 in Seattle, while Boston is excluded due to budget constraints."
+  }
+}
