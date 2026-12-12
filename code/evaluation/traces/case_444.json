@@ -1,0 +1,24 @@
+{
+  "case_id": "case_444",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_444",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_925\"},\"allocation_usd\":60.0},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_926\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "25",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_925\"},\"spend_usd\":562.73,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_925\"},\"spend_usd\":562.73,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.65,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_926\"},\"spend_usd\":597.94,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1728\",\"detail\":\"Ad variant ad_85 in scope_925 achieved the best primary cost per outcome of $3.83 with a confirmed secondary delivery failure rate of 7.65% (passing <=10%), and max spend capacity of $60.0.\"},{\"source_id\":\"delivery_1729\",\"detail\":\"Ad variant ad_86 in scope_926 achieved a confirmed secondary delivery failure rate of 7.41% (passing <=10%) with an effective max spend cap of $35.0.\"}]",
+    "rationale": "We allocate the available USD 120 budget up to each placement's effective max spend limit where delivery-level results confirm eligibility and performance. Variant ad_85 in Hyderabad (scope_925) is fully funded up to its USD 60 cap due to its superior cost per outcome ($3.83) and passing secondary delivery failure rate (7.65%). Variant ad_86 in Pune (scope_926) is fully funded up to its USD 35 cap with a passing secondary delivery failure rate (7.41%). The remaining USD 25 cannot be allocated as all qualifying bookable placements have reached their maximum spend caps."
+  }
+}

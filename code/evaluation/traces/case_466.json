@@ -1,0 +1,32 @@
+{
+  "case_id": "case_466",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": false,
+      "errors": [
+        "Allocation 125.0 for ('ad_11', 'scope_562') exceeds effective_max_spend_usd 0.0.",
+        "Total allocation 125.0 in scope scope_562 exceeds scope max_spend_usd 0.0."
+      ]
+    },
+    {
+      "turn": 1,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_466",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "125",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_562\"},\"spend_usd\":809.28,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":198,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":7.0,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_562\"},\"spend_usd\":809.28,\"qualifying_outcomes\":153,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":153,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":4.0,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_563\"},\"spend_usd\":1011.69,\"qualifying_outcomes\":252,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":252,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":5.0,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_562\",\"detail\":\"Twin Cities scope has max_spend_usd / effective_max_spend_usd equal to 0.0.\"},{\"source_id\":\"delivery_1170\",\"detail\":\"Ad variant ad_11 has an effective max spend of 0.0, making it not bookable.\"}]",
+    "rationale": "Since all eligible placements in scope_562 have an effective max spend of 0.0 ($0.00 spend cap), no budget can be allocated. Therefore, the entire $125 budget remains unallocated."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_461",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_461",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "130",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_560\"},\"spend_usd\":775.4,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_560\"},\"spend_usd\":775.4,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_561\"},\"spend_usd\":969.2,\"qualifying_outcomes\":270,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_560\",\"detail\":\"Scope 560 (Colorado, Google Display, iOS) is eligible, but all placements (delivery_1166 for ad_97 and delivery_1167 for ad_98) have effective_max_spend_usd = 0.0 and is_bookable = false.\"},{\"source_id\":\"scope_561\",\"detail\":\"Scope 561 (Texas, Google Display, Android) has scope_eligible = false and is_bookable = false.\"}]",
+    "rationale": "No qualifying ad placements are bookable (`is_bookable` is false for all available placements due to zero effective max spend limits across eligible scopes). Therefore, the entire budget of $130 remains unallocated."
+  }
+}

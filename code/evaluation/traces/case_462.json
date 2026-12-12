@@ -1,0 +1,24 @@
+{
+  "case_id": "case_462",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_462",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "125",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_938\"},\"spend_usd\":994.18,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":176,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":1.96,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_939\"},\"spend_usd\":994.18,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":110,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":2.53,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_938\",\"detail\":\"Twin Cities scope has max_spend_usd 10.0 and ad_09 effective_max_spend_usd 0.0 due to zero remaining capacity.\"},{\"source_id\":\"scope_939\",\"detail\":\"Chicago scope has scope_max_spend_usd 0.0 and ad_11 effective_max_spend_usd 0.0.\"},{\"source_id\":\"ad-limit_355\",\"detail\":\"ad_09 limit is 0.0 due to updated operations approval (local availability cannot be transferred).\"}]",
+    "rationale": "No additional spend can be used because all qualifying placements have an effective max spend of USD 0.0 (`ad-limit_355` and scope constraints), meaning `is_bookable` is false for all available placements. Therefore, the entire budget of USD 125.0 remains unallocated."
+  }
+}

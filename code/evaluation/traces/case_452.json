@@ -1,0 +1,24 @@
+{
+  "case_id": "case_452",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_452",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1296\"},\"allocation_usd\":75.0},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1297\"},\"allocation_usd\":75.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1296\"},\"spend_usd\":488.52,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1297\"},\"spend_usd\":488.52,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_73\",\"scope\":{\"scope_id\":\"scope_1298\"},\"spend_usd\":565.98,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1296\",\"detail\":\"Nashik scope (eligible, max spend USD 150, is_bookable true).\"},{\"source_id\":\"scope_1297\",\"detail\":\"Parbhani scope (eligible, max spend USD 150, is_bookable true).\"},{\"source_id\":\"scope_1298\",\"detail\":\"Nashik scope 2 (ineligible, scope_eligible false, is_bookable false).\"},{\"source_id\":\"delivery_2259\",\"detail\":\"ad_71 performance on scope_1296: cost_per_outcome USD 5.09, invalid campaign code rate 7.69% (meets limit <= 10%).\"},{\"source_id\":\"delivery_2260\",\"detail\":\"ad_72 performance on scope_1297: cost_per_outcome USD 5.09, invalid campaign code rate 8.0% (meets limit <= 10%).\"}]",
+    "rationale": "We can fund existing ads `ad_71` in scope `scope_1296` (Nashik) and `ad_72` in scope `scope_1297` (Parbhani), as both are confirmed eligible, bookable, and meet secondary rate limits. The remaining budget of USD 150 is allocated evenly across these two placements up to their effective maximum spend limits. Showing the correct parlour name first helps reduce location errors and ensures compliance with placement requirements."
+  }
+}

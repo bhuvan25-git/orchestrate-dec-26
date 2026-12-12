@@ -1,0 +1,29 @@
+{
+  "case_id": "case_442",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "steps": [
+    {
+      "turn": 0,
+      "parse_error": "Expecting property name enclosed in double quotes: line 21 column 3 (char 388)",
+      "raw_preview": "```json\n{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_13\",\n      \"scope\": {\n        \"scope_id\": \"scope_293\"\n      },\n      \"allocation_usd\": 60\n    },\n    {\n      \"ad_variant_id\": \"ad_12\",\n      \"scope\": {\n        \"scope_id\": \"scope_294\"\n      },\n      \"allocation_usd\": 60\n    }\n  ],\n  "
+    },
+    {
+      "turn": 1,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_442",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_293\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_294\"},\"allocation_usd\":60}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_293\"},\"spend_usd\":105.0,\"qualifying_outcomes\":23,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":23,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_294\"},\"spend_usd\":105.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":18,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_293\"},\"spend_usd\":105.0,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":30,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":12.07,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_293\",\"detail\":\"Seattle scope eligible for Facebook feed mobile iOS.\"},{\"source_id\":\"scope_294\",\"detail\":\"Boston scope eligible for Facebook feed mobile iOS.\"},{\"source_id\":\"delivery_759\",\"detail\":\"Seattle ad_13 confirmed 23 outcomes, $105 spend, 8.00% 7-day uninstall rate (meets limit <= 10%), effective max spend $62.\"},{\"source_id\":\"delivery_760\",\"detail\":\"Boston ad_12 confirmed 18 outcomes, $105 spend, 8.33% 7-day uninstall rate (meets limit <= 10%), effective max spend $64.\"},{\"source_id\":\"ad-limit_19\",\"detail\":\"Signed placement clearance for ad_13 in Seattle capping spend at $62.\"}]",
+    "rationale": "To maximize expected first fulfilled app orders with the $120 budget, we book the Seattle standalone option ($60 on ad_13 for 12 qualifying orders from 20 installs, 3 uninstalls) and the Boston standalone option ($60 on ad_12 for 8 qualifying orders from 20 installs, 1 uninstall), totaling $120. Both standalone placements are fully eligible, bookable, meet the 10% secondary uninstall rate limit (8.00% and 8.33%), and stay within their respective effective max spend caps ($62 and $64). The bundle option yields fewer total outcomes (17 vs 20) and cannot be prorated. Unallocated budget is $0."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_451",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_451",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1294\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1294\"},\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"net_value\",\"value\":1568.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.77,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1294\"},\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"net_value\",\"value\":1568.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.92,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_53\",\"scope\":{\"scope_id\":\"scope_1295\"},\"spend_usd\":794.32,\"qualifying_outcomes\":136,\"primary\":{\"name\":\"net_value\",\"value\":2741.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.09,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"recommendation_type\":\"new_creative_concept\",\"rationale\":\"To satisfy placement approval requirements that require shipped creative to use Cozy Cottage unboxing or gift-focused copy alongside delivery reassurance for late shoppers, we recommend launching a dedicated ad variant featuring unboxing of the Cozy Cottage alongside gift-delivery messaging.\",\"reference\":\"Case rules require Cozy Cottage unboxing or gift-focused copy under placement review.\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1294\",\"detail\":\"Eligible scope in the Northeast with max spend USD 125.0.\"},{\"source_id\":\"delivery_2256\",\"detail\":\"Ad variant ad_50 in scope_1294 is bookable, confirmed, and meets secondary limit (late gift delivery rate 5.77% <= 8%).\"},{\"source_id\":\"delivery_2257\",\"detail\":\"Ad variant ad_51 in scope_1294 is also bookable and meets secondary limit (4.92% <= 8%), but ad_50 is prioritized as it features the Cozy Cottage playset.\"}]",
+    "rationale": "We allocate the full USD 125 budget to ad_50 (`delivery_2256`) in `scope_1294`, as it is confirmed, bookable, meets the secondary delivery rate limit (5.77% <= 8%), and features the Cozy Cottage playset matching the placement guidelines. Ad_51 promotes the Country Home, and scope_1295 is ineligible (`eligible: 0`). A delivery promise callout combined with Cozy Cottage unboxing helps late gift shoppers and aligns with placement approval rules."
+  }
+}

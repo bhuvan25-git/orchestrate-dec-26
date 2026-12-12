@@ -1,0 +1,32 @@
+{
+  "case_id": "case_453",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": false,
+      "errors": [
+        "Allocation 130.0 for ('ad_98', 'scope_558') exceeds effective_max_spend_usd 0.0.",
+        "Total allocation 130.0 in scope scope_558 exceeds scope max_spend_usd 0.0."
+      ]
+    },
+    {
+      "turn": 1,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_453",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "130",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_558\"},\"spend_usd\":652.8,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.89,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":11.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_558\"},\"spend_usd\":652.8,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_559\"},\"spend_usd\":816.0,\"qualifying_outcomes\":216,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1164\",\"detail\":\"Ad variant ad_98 in scope_558 has an effective_max_spend_usd of 0.0 and is not bookable (is_bookable: false).\"},{\"source_id\":\"delivery_1163\",\"detail\":\"Ad variant ad_97 in scope_558 has an effective_max_spend_usd of 0.0 and fails the secondary limit (seven_day_uninstall_rate 11.0% > 10%).\"},{\"source_id\":\"delivery_1165\",\"detail\":\"Ad variant ad_97 in scope_559 is ineligible (scope_eligible: false, effective_max_spend_usd: 0.0).\"}]",
+    "rationale": "No qualifying placements are bookable because all eligible placements have an effective max spend of 0.0 USD. As a result, the entire $130 budget remains unallocated."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_464",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_464",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_943\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_942\"},\"spend_usd\":388.4,\"qualifying_outcomes\":76,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":76,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.28,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_942\"},\"spend_usd\":388.4,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":44,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.36,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_943\"},\"spend_usd\":388.4,\"qualifying_outcomes\":40,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":40,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.47,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_943\"},\"spend_usd\":388.4,\"qualifying_outcomes\":92,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":92,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.33,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_944\"},\"spend_usd\":1035.76,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":88,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.26,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_944\"},\"spend_usd\":733.64,\"qualifying_outcomes\":124,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":124,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":3.45,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_943\",\"detail\":\"Twin Cities desktop scope (eligible, max spend USD 125.0).\"},{\"source_id\":\"delivery_1759\",\"detail\":\"Ad variant ad_11 in scope_943 achieved 92 net fulfilled outcomes with a late gift fulfillment rate of 3.33% (meeting the <= 6% limit).\"},{\"source_id\":\"delivery_1758\",\"detail\":\"Ad variant ad_09 in scope_943 achieved 40 net fulfilled outcomes with a late gift fulfillment rate of 3.47%.\"}]",
+    "rationale": "The remaining budget of USD 125 is allocated entirely to ad variant `ad_11` within eligible scope `scope_943` (Twin Cities desktop), as it delivered 92 net fulfilled featured Apple units (confirmed) while maintaining a late gift fulfillment rate of 3.33%, easily satisfying the <= 6% secondary limit. This outperforms `ad_09` in the same scope, which yielded 40 net confirmed outcomes. Only eligible scope `scope_943` is bookable."
+  }
+}

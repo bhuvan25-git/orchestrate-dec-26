@@ -1,0 +1,24 @@
+{
+  "case_id": "case_458",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_458",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_159\",\"scope\":{\"scope_id\":\"scope_169\"},\"allocation_usd\":125.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_169\"},\"spend_usd\":728.28,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"net_value\",\"value\":1819.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_159\",\"scope\":{\"scope_id\":\"scope_169\"},\"spend_usd\":728.28,\"qualifying_outcomes\":161,\"primary\":{\"name\":\"net_value\",\"value\":3457.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":7.08,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_170\"},\"spend_usd\":619.08,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"net_value\",\"value\":4476.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.98,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_458\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Opening copy line (‘Check when the Cozy Cottage playset can arrive before ordering.’ vs ‘Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.’)\",\"held_fixed\":\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset (`media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4`), offer, original body copy, CTA label (‘Shop now’), and total arm spend ($728.28).\",\"finding\":\"Arm B (ad_159) outperformed Arm A (ad_50) on net contribution (primary metric `net_value`: $3,457.72 vs $1,819.72 with 161 vs 98 qualifying outcomes) while successfully meeting the secondary limit (`late_gift_delivery_rate` of 7.08% and 7.14%, both <= 8.0%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_458\",\"detail\":\"Client request and parameters for campaign_11 in Northeast (scope_169) with $125 budget.\"},{\"source_id\":\"scope_169\",\"detail\":\"Eligible scope in Northeast (Instagram feed, mobile iOS, age 35-44) with max spend USD 125.0.\"},{\"source_id\":\"delivery_588\",\"detail\":\"Performance for winning ad variant ad_159 generating USD 3,457.72 net value and 161 qualifying outcomes.\"},{\"source_id\":\"delivery_587\",\"detail\":\"Performance for control ad variant ad_50 generating USD 1,819.72 net value and 98 qualifying outcomes.\"},{\"source_id\":\"ab-test_458\",\"detail\":\"Completed A/B test comparing control ad_50 (Arm A) and treatment ad_159 (Arm B) in Northeast.\"},{\"source_id\":\"secondary-report_679\",\"detail\":\"Confirmed late gift delivery rate of 7.08% for ad_159 meeting the <= 8% limit.\"}]",
+    "rationale": "Yes, the team can and should apply the proposed creative edit (`ad_159`) in Northeast before the next flight. The completed A/B test (ab-test_458) demonstrates that the treatment ad (`ad_159`) successfully outperformed the control (`ad_50`) in net contribution ($3,457.72 vs $1,819.72 net value, delivering 161 vs 98 qualifying outcomes) while comfortably meeting the secondary late delivery limit (7.08% vs limit 8.0%). Accordingly, the entire $125 remaining budget for scope_169 is allocated to ad_159 up to its effective max spend cap."
+  }
+}

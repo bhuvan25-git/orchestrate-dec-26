@@ -1,0 +1,24 @@
+{
+  "case_id": "case_457",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_457",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_167\",\"scope\":{\"scope_id\":\"scope_189\"},\"allocation_usd\":150.0}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_189\"},\"spend_usd\":352.23,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":9.17,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_167\",\"scope\":{\"scope_id\":\"scope_189\"},\"spend_usd\":211.32,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_167\",\"scope\":{\"scope_id\":\"scope_189\"},\"spend_usd\":140.91,\"qualifying_outcomes\":57,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.51,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_190\"},\"spend_usd\":382.76,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.87,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":\"ab-test_457\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":\"Caption opening: arm_01 uses the original opening 'In Panchvati, Nashik? Visit the Amul Scooping Parlour...', while arm_02 adds 'Visit the Panchvati parlour in Nashik for this campaign.' before the original sentence.\",\"held_fixed\":\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\",\"finding\":\"Arm_01 (ad_71, delivery_617) achieved 48 outcomes at $7.34 cost per outcome with a 9.17% invalid campaign code rate. Arm_02 included two delivery batches (delivery_618: 24 outcomes at $8.80; delivery_619: 57 outcomes at $2.47; combined 81 outcomes at ~$4.40) with invalid code rates of 8.33% and 8.51% respectively. Both arms met the secondary limit of <= 10%. Arm_02 (ad_167) demonstrated superior efficiency overall, with delivery_619 reaching $2.47 per outcome.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_189\",\"detail\":\"Nashik scope eligible with a max spend USD of 150.0.\"},{\"source_id\":\"scope_190\",\"detail\":\"Parbhani scope ineligible (eligible: 0).\"},{\"source_id\":\"delivery_619\",\"detail\":\"Ad variant ad_167 in Nashik achieved USD 2.47 cost per outcome and 8.51% invalid code rate (meets limit <=10%).\"},{\"source_id\":\"ad-limit_706\",\"detail\":\"For the next Nashik placement (ad_167), effective max spend is USD 150.0, requiring the top 76% of the storefront photo (excluding wrong store address text) with supplied caption and CTA unchanged.\"},{\"source_id\":\"ab-test_457\",\"detail\":\"Completed A/B test comparing incumbent ad_71 and treatment ad_167.\"}]",
+    "rationale": "The Nashik pilot receipt audit and post-flight reconciliation confirmed that all arms had one valid assignment per subject, and both ad_71 and ad_167 met the secondary invalid code rate limit (<10%). Ad_167 (treatment opening) achieved superior cost efficiency (down to $2.47 per outcome in delivery_619) and can be credited fully to the new opening line. Per the signed storefront artwork clearance (ad-limit_706), funding ad_167 requires displaying only the top 76% of the common storefront photo (excluding the Sambhajinagar address text) with the supplied Nashik caption and CTA unchanged. The full $150 budget is allocated to ad_167 in scope_189 up to its effective max spend cap."
+  }
+}

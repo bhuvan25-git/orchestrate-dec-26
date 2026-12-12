@@ -1,0 +1,24 @@
+{
+  "case_id": "case_446",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_446",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_323\"},\"allocation_usd\":51.0},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_324\"},\"allocation_usd\":71.0}]",
+    "unallocated_budget_usd": "54",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_323\"},\"spend_usd\":106.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":4.17,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_324\"},\"spend_usd\":106.0,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_323\"},\"spend_usd\":106.0,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":10.71,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":false}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"reference\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg and media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\",\"recommendation\":\"Design a new creative variant featuring a larger product crop and prominent close-up framing of the oolong tiramisu drink to test whether enhanced visual prominence improves order placement and collection rates.\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Standard Crop (Ad 101 / Ad 102)\",\"Enlarged Product Crop\"],\"varied\":\"Product crop size / visual framing of the oolong tiramisu drink\",\"held_fixed\":\"Ad copy, target audience, platform, and promotional offer\",\"decision_rule\":\"Switch to the enlarged product crop variant if it lowers the cost per fulfilled featured-drink order while maintaining a paid pickup cancellation rate <= 8%.\",\"estimated_cost_usd\":54.0,\"available_for_test_usd\":54.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_323\",\"detail\":\"Los Angeles scope eligible with max spend USD 86.0.\"},{\"source_id\":\"scope_324\",\"detail\":\"Orange County scope eligible with max spend USD 71.0.\"},{\"source_id\":\"delivery_804\",\"detail\":\"Ad 102 in Los Angeles achieved confirmed cost per outcome of USD 5.05 and cancellation rate of 4.17% (meeting limit <= 8%).\"},{\"source_id\":\"delivery_805\",\"detail\":\"Ad 101 in Orange County achieved confirmed cost per outcome of USD 7.07 and cancellation rate of 6.67% (meeting limit <= 8%).\"},{\"source_id\":\"ad-limit_64\",\"detail\":\"Signed placement clearance caps Ad 102 spend in Los Angeles at USD 51.0.\"}]",
+    "rationale": "We fund the approved rollout placements up to their applicable caps: Ad 102 in Los Angeles (`scope_323`) up to its signed limit of USD 51.0 (`ad-limit_64`), and Ad 101 in Orange County (`scope_324`) up to its scope maximum of USD 71.0 (`scope_324`), totaling USD 122.0 in rollout allocations. The remaining balance of USD 54.0 from the USD 176 budget is fully allocated to fund a separate test slot in Los Angeles evaluating a larger product crop for the oolong tiramisu drink (meeting the minimum USD 27 per arm requirement across two USD 27 test arms). This test fits the available testing budget and deadline, and switches will be justified if the larger crop improves cost per fulfilled order while keeping cancellation rates <= 8%."
+  }
+}

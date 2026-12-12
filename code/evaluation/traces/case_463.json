@@ -1,0 +1,24 @@
+{
+  "case_id": "case_463",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_463",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_940\"},\"allocation_usd\":62.0},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_941\"},\"allocation_usd\":35.0}]",
+    "unallocated_budget_usd": "28",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_940\"},\"spend_usd\":662.3,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_940\"},\"spend_usd\":662.3,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.5,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_941\"},\"spend_usd\":703.7,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":4.76,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_1753\",\"detail\":\"Ad ad_92 in scope_940 achieved confirmed cost_per_outcome of 3.31 USD with 200 retained orders and 6.67% return rate.\"},{\"source_id\":\"delivery_1754\",\"detail\":\"Ad ad_93 in scope_940 achieved cost_per_outcome of 4.73 USD with 140 retained orders.\"},{\"source_id\":\"delivery_1755\",\"detail\":\"Ad ad_93 in scope_941 achieved cost_per_outcome of 6.40 USD with 110 retained orders and 4.76% return rate.\"},{\"source_id\":\"scope_940\",\"detail\":\"Scope 940 max spend is 62.0 USD.\"},{\"source_id\":\"scope_941\",\"detail\":\"Scope 941 max spend is 35.0 USD.\"}]",
+    "rationale": "We fund ad_92 in scope_940 up to its 62.0 USD maximum spend cap, as it achieved the lowest cost per retained Air Monarch IV order (3.31 USD) and met the return rate limit (6.67% vs 10% max). We also fund ad_93 in scope_941 up to its 35.0 USD maximum spend cap (6.40 USD per outcome, 4.76% return rate). This allocates 97.0 USD total, leaving 28.0 USD unallocated because all approved market limits for eligible bookable placements have been fully utilized."
+  }
+}

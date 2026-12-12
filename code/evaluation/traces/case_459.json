@@ -1,0 +1,24 @@
+{
+  "case_id": "case_459",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "steps": [
+    {
+      "turn": 0,
+      "verified": true,
+      "errors": []
+    }
+  ],
+  "final_verified": true,
+  "final_errors": [],
+  "output_row": {
+    "case_id": "case_459",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_1306\"},\"allocation_usd\":110.0}]",
+    "unallocated_budget_usd": "30",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_1306\"},\"spend_usd\":74.04,\"qualifying_outcomes\":14,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":4.65,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_1306\"},\"spend_usd\":74.04,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.38,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_1307\"},\"spend_usd\":87.21,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.26,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_1305\"},\"spend_usd\":69.93,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"unavailable\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Standard (ad_24)\",\"Accelerated (ad_24)\"],\"varied\":\"Delivery speed / sample allocation slot\",\"held_fixed\":\"PDF version, CTA, placement (Facebook feed, US mobile iOS), opening copy (ad_24)\",\"decision_rule\":\"Choose the larger sample if both fit and both meet the failed guide delivery rate limit (<= 8%).\",\"estimated_cost_usd\":28.0,\"available_for_test_usd\":140.0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"scope_1306\",\"detail\":\"US platform engineering leads scope is eligible with max spend USD 110.0.\"},{\"source_id\":\"ad-limit_701\",\"detail\":\"Ad limit details for ad_24: Standard slot starts Feb 22, costs $28 total, requires 24 users/arm (30 available), delivers 12/arm/day (2 days delivery + 2 days review = Feb 26 result date). Accelerated slot costs $22 total, requires 16 users/arm, can deliver 16/arm/day (1 day delivery + 2 days review = Feb 25 result date), but only has 13 approved unique users per arm in total.\"},{\"source_id\":\"delivery_2271\",\"detail\":\"ad_24 on scope_1306 achieved 14 confirmed downloads at $5.29 per outcome with a 4.65% failed guide delivery rate (passing <= 8%).\"}]",
+    "rationale": "Yes, the Postman team can run a meaningful opening-copy test by the February 25 readout using the accelerated slot. The standard slot requires 24 users per arm (30 available) with 2 delivery days and 2 review days, resulting in a readout date of February 26 (missing the February 25 deadline). The accelerated slot requires 16 users per arm with 1 delivery day and 2 review days starting February 22, resulting in a readout date of February 25. However, the accelerated slot only has 13 approved unique users per arm in total (below the 16 needed), making it infeasible. Therefore, no test is run, and we allocate the remaining campaign budget to the proven US general guide placement (`ad_24` on `scope_1306`) up to its $110.00 max spend cap, leaving $30.00 unallocated."
+  }
+}
